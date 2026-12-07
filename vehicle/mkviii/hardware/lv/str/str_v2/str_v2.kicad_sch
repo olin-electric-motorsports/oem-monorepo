@@ -6521,6 +6521,16 @@
 		)
 		(uuid "887285f6-1222-4373-bbda-9d1002447711")
 	)
+	(text "LEDS"
+		(exclude_from_sim no)
+		(at 250.698 128.524 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a32da595-d2c6-4191-a5e7-bf76e8699636")
+	)
 	(text "NRST Pin Protection\n(sec. 5.3.15 in datasheet)"
 		(exclude_from_sim no)
 		(at 176.276 45.72 0)
@@ -8571,18 +8581,6 @@
 		)
 		(uuid "6aa8dedb-0331-4ec6-919c-1834edfe83d4")
 	)
-	(label "LEDS"
-		(at 247.65 129.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "7dbe7a39-ea96-433c-8fb4-5dbf535a6dcb")
-	)
 	(label "CAN_TX"
 		(at 102.87 147.32 180)
 		(effects
@@ -8815,6 +8813,7 @@
 		(uuid "017a9bb2-c4b3-4c14-826c-43c3f1a291f5")
 		(property "Reference" "TP9"
 			(at 269.24 39.878 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8966,10 +8965,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "040880b9-6dde-41d4-87a0-5d7e484c5d42")
 		(property "Reference" "R16"
-			(at 203.2 77.4699 0)
+			(at 193.294 80.772 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8980,7 +8978,7 @@
 			)
 		)
 		(property "Value" "R_330"
-			(at 203.2 80.0099 0)
+			(at 191.77 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9061,7 +9059,7 @@
 		(dnp no)
 		(uuid "093a7175-3ced-4b42-a643-fab0bcc0a75f")
 		(property "Reference" "TP12"
-			(at 193.548 71.12 90)
+			(at 193.04 73.152 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9071,7 +9069,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 191.77 73.406 90)
+			(at 192.024 74.676 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10086,10 +10084,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "28eeef22-a9fd-41cf-8753-70137c2c56a8")
 		(property "Reference" "C13"
 			(at 80.01 176.5299 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10100,7 +10098,7 @@
 			)
 		)
 		(property "Value" "C_10uF"
-			(at 80.01 179.0699 0)
+			(at 78.232 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10261,6 +10259,7 @@
 		(uuid "2ccd9ed8-f729-421c-bc4a-16070e16b0c2")
 		(property "Reference" "R3"
 			(at 74.93 186.6899 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10599,10 +10598,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "30fd82bc-774e-4300-a137-878772bd79a0")
 		(property "Reference" "R2"
 			(at 257.81 151.13 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10612,7 +10611,7 @@
 			)
 		)
 		(property "Value" "R_1k"
-			(at 257.81 153.67 90)
+			(at 258.572 159.766 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10850,6 +10849,7 @@
 		(uuid "3351d4fb-6bd5-4110-9f81-e04d7d528256")
 		(property "Reference" "TP6"
 			(at 165.1 144.018 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10859,7 +10859,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 162.814 142.24 90)
+			(at 162.814 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10924,10 +10924,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "36112f1c-52fa-47cd-af9b-300c5d82079c")
 		(property "Reference" "F1"
 			(at 146.05 25.4 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10937,7 +10937,7 @@
 			)
 		)
 		(property "Value" "F_500mA_8V"
-			(at 146.05 27.94 90)
+			(at 145.542 29.464 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11429,6 +11429,7 @@
 		(uuid "45dd6e55-c686-449e-a0f9-2f82c44d4e95")
 		(property "Reference" "TP8"
 			(at 143.51 24.638 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11438,7 +11439,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 141.224 22.86 90)
+			(at 137.414 22.352 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11657,10 +11658,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "54f28d48-acd9-4064-a9cb-90e45e390676")
 		(property "Reference" "C11"
 			(at 63.5 168.9099 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11671,7 +11672,7 @@
 			)
 		)
 		(property "Value" "C_0.1uF"
-			(at 63.5 171.4499 0)
+			(at 61.468 167.894 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11828,10 +11829,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "56b1efe1-4b93-4d3c-a2b8-53d742d86a0a")
 		(property "Reference" "R17"
 			(at 207.01 68.5799 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11842,7 +11843,7 @@
 			)
 		)
 		(property "Value" "R_330"
-			(at 207.01 71.1199 0)
+			(at 203.454 65.278 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11924,6 +11925,7 @@
 		(uuid "5823aa2a-4f6b-498b-9fb6-10110d478933")
 		(property "Reference" "D6"
 			(at 231.14 140.208 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11933,7 +11935,7 @@
 			)
 		)
 		(property "Value" "D_Red_LED"
-			(at 234.442 143.256 0)
+			(at 249.174 135.636 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12250,7 +12252,8 @@
 		(dnp no)
 		(uuid "60551965-66d0-4259-8975-3ba1cbcbf860")
 		(property "Reference" "C6"
-			(at 265.43 38.0999 0)
+			(at 267.462 37.846 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12343,6 +12346,7 @@
 		(uuid "608b0b90-11fa-4bd1-8fbd-bbfcc0faf6cd")
 		(property "Reference" "D5"
 			(at 231.14 144.018 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12352,7 +12356,7 @@
 			)
 		)
 		(property "Value" "D_Red_LED"
-			(at 234.442 147.066 0)
+			(at 248.92 145.288 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12441,7 +12445,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "60e4d3c8-016a-402d-a01c-500398240379")
 		(property "Reference" "#PWR?"
 			(at 76.2 187.96 0)
@@ -12455,7 +12458,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 76.2 186.69 0)
+			(at 79.502 183.642 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12519,10 +12522,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "633fe207-c880-4057-a2da-d943118e5bc9")
 		(property "Reference" "R11"
-			(at 257.81 135.89 90)
+			(at 262.128 147.574 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12532,7 +12535,7 @@
 			)
 		)
 		(property "Value" "R_1k"
-			(at 257.81 138.43 90)
+			(at 258.572 144.526 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12688,10 +12691,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "675632b0-1d47-4b68-be42-8145697e0ea1")
 		(property "Reference" "C10"
 			(at 29.21 171.4499 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12702,7 +12705,7 @@
 			)
 		)
 		(property "Value" "C_2.2uF"
-			(at 29.21 173.9899 0)
+			(at 15.748 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13147,6 +13150,7 @@
 		(uuid "7cb01af2-367f-4769-baa3-ce30383bd1e1")
 		(property "Reference" "D4"
 			(at 231.14 159.258 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13156,7 +13160,7 @@
 			)
 		)
 		(property "Value" "D_Red_LED"
-			(at 234.442 162.306 0)
+			(at 248.92 161.036 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13402,10 +13406,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7e9a8d54-124e-46e5-bb59-c5468cb6ba8f")
 		(property "Reference" "R15"
-			(at 203.2 68.5799 0)
+			(at 194.818 67.818 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13416,7 +13419,7 @@
 			)
 		)
 		(property "Value" "R_330"
-			(at 203.2 71.1199 0)
+			(at 193.548 69.596 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13573,10 +13576,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "853a2108-35af-40f6-8158-b72e6453c320")
 		(property "Reference" "R6"
 			(at 208.28 77.4699 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13587,7 +13590,7 @@
 			)
 		)
 		(property "Value" "R_Variable"
-			(at 208.28 80.0099 0)
+			(at 205.994 80.264 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13825,7 +13828,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 134.366 31.75 0)
+			(at 133.604 32.004 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14075,10 +14078,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9b9097cc-0856-4b7b-b8ac-b67212a510ab")
 		(property "Reference" "R12"
-			(at 257.81 132.08 90)
+			(at 257.81 132.842 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14088,7 +14091,7 @@
 			)
 		)
 		(property "Value" "R_1k"
-			(at 257.81 134.62 90)
+			(at 258.064 136.144 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14601,10 +14604,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b1627c3c-e887-44df-827f-435f295ebe65")
 		(property "Reference" "L1"
 			(at 68.58 168.91 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14614,7 +14617,7 @@
 			)
 		)
 		(property "Value" "L_15uH"
-			(at 68.58 171.45 90)
+			(at 69.85 171.704 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15031,6 +15034,7 @@
 		(uuid "c150737e-a6d4-47fe-9a4c-b9de679181a9")
 		(property "Reference" "TP7"
 			(at 165.1 151.638 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15040,7 +15044,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 162.814 149.86 90)
+			(at 162.814 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15419,7 +15423,8 @@
 		(dnp no)
 		(uuid "d4b4d6d1-fa0e-4a0d-a0e1-fdb2930de4f8")
 		(property "Reference" "TP11"
-			(at 213.36 67.818 90)
+			(at 210.566 68.072 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15429,7 +15434,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 211.074 66.04 90)
+			(at 209.804 74.422 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15496,6 +15501,7 @@
 		(uuid "d67c4ca9-0c0f-489c-9de4-a2c9d39b8bfc")
 		(property "Reference" "D3"
 			(at 231.14 155.448 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15505,7 +15511,7 @@
 			)
 		)
 		(property "Value" "D_Red_LED"
-			(at 234.442 158.496 0)
+			(at 249.174 150.622 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15750,10 +15756,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "dbae0639-65bf-405e-8c58-7884c75913a4")
 		(property "Reference" "R1"
 			(at 74.93 177.7999 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15764,7 +15770,7 @@
 			)
 		)
 		(property "Value" "R_49.9k"
-			(at 74.93 180.3399 0)
+			(at 63.246 177.292 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

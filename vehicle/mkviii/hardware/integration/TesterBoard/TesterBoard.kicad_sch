@@ -1001,6 +1001,143 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "OEM:J_Molex_Header_01x02_VT"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 7.62 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "J_Molex_Header_01x02_VT"
+				(at 7.62 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "OEM:J_Molex_Header_01x02_VT - 43045-02YY_121314"
+				(at 16.51 -94.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "https://www.molex.com/pdm_docs/sd/430450612_sd.pdf"
+				(at 16.51 -194.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "CONN HEADER VERT 2POS"
+				(at -8.89 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "43045-0212"
+				(at 16.51 -794.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "ki_keywords" "43045-0212"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "J_Molex_Header_01x02_VT_1_1"
+				(rectangle
+					(start -2.54 2.54)
+					(end 2.54 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 1.27 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -1.27 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "OEM:J_PCIe_x1"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -5210,12 +5347,44 @@
 		(uuid "1ab6c0fc-8b44-40fd-a7ec-bec82ca81eba")
 	)
 	(no_connect
+		(at 111.76 43.18)
+		(uuid "3a7bb7cf-0629-4f37-8b88-c0fd8d0b61ec")
+	)
+	(no_connect
+		(at 111.76 50.8)
+		(uuid "3f2f19c8-7b2e-4920-a902-9647b94c4071")
+	)
+	(no_connect
+		(at 111.76 58.42)
+		(uuid "48038b45-2a93-470a-8384-ada650f7fbcb")
+	)
+	(no_connect
+		(at 111.76 86.36)
+		(uuid "49603ae9-cb4c-40fd-bcdb-6433b1f377dd")
+	)
+	(no_connect
+		(at 111.76 59.69)
+		(uuid "5bfe9714-6ca7-482c-8605-60d8e68b6c35")
+	)
+	(no_connect
+		(at 111.76 40.64)
+		(uuid "6a6fe441-fcec-40ba-96d1-e9418b67a855")
+	)
+	(no_connect
 		(at 194.31 25.4)
 		(uuid "70b28239-fad6-4f56-83c3-7573b5ff241d")
 	)
 	(no_connect
+		(at 111.76 48.26)
+		(uuid "7d0ccba0-35a4-4aa5-be8a-500ab78e59b1")
+	)
+	(no_connect
 		(at 194.31 27.94)
 		(uuid "8987fd14-6395-4813-871f-e101fc3a8fef")
+	)
+	(no_connect
+		(at 111.76 55.88)
+		(uuid "8ea122a5-ffec-4c84-bddf-3a27ef73b446")
 	)
 	(no_connect
 		(at 194.31 35.56)
@@ -5226,8 +5395,20 @@
 		(uuid "a57193aa-300f-4e84-ab9e-eddbd948c086")
 	)
 	(no_connect
+		(at 111.76 45.72)
+		(uuid "d341f9ff-4adf-4955-8bb8-cffdcf983be6")
+	)
+	(no_connect
+		(at 111.76 60.96)
+		(uuid "e079995e-d806-41ae-bc38-6a5ed8017256")
+	)
+	(no_connect
 		(at 194.31 33.02)
 		(uuid "e9797a3d-ec7f-47a2-ab0b-fedcbdff6fe3")
+	)
+	(no_connect
+		(at 111.76 53.34)
+		(uuid "fba2ca96-7713-49d8-8788-f1e6f7e181a7")
 	)
 	(wire
 		(pts
@@ -5871,6 +6052,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 58.42) (xy 129.54 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c00a4988-e473-4aee-ac06-185ed5804e60")
+	)
+	(wire
+		(pts
 			(xy 22.86 137.16) (xy 35.56 137.16)
 		)
 		(stroke
@@ -5928,6 +6119,16 @@
 			(type default)
 		)
 		(uuid "dbe2b846-5267-432d-8349-192445e97a12")
+	)
+	(wire
+		(pts
+			(xy 134.62 60.96) (xy 129.54 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2d89ec6-72b2-4bdc-a84b-af830fd04f4a")
 	)
 	(wire
 		(pts
@@ -6943,6 +7144,84 @@
 			(project "TesterBoard"
 				(path "/cc204771-a8d3-4012-9442-08e5d945833e"
 					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 134.62 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "09101e6c-0a94-428a-9ebb-f0c0b774d9ad")
+		(property "Reference" "#PWR038"
+			(at 134.62 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+12V"
+			(at 134.62 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 134.62 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 134.62 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa23719d-c735-4015-87ad-ccdf94e3f10b")
+		)
+		(instances
+			(project "TesterBoard"
+				(path "/cc204771-a8d3-4012-9442-08e5d945833e"
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -8590,6 +8869,102 @@
 			(project "TesterBoard"
 				(path "/cc204771-a8d3-4012-9442-08e5d945833e"
 					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OEM:J_Molex_Header_01x02_VT")
+		(at 139.7 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "584276f9-942c-45a2-8b33-e05366096b50")
+		(property "Reference" "J3"
+			(at 143.51 58.4199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "J_Molex_Header_01x02_VT"
+			(at 143.51 60.9599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "OEM:J_Molex_Header_01x02_VT - 43045-02YY_121314"
+			(at 156.21 154.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/430450612_sd.pdf"
+			(at 156.21 254.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "CONN HEADER VERT 2POS"
+			(at 130.81 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "43045-0212"
+			(at 156.21 854.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "1"
+			(uuid "3d336d02-1804-4484-86c2-f3071648b675")
+		)
+		(pin "2"
+			(uuid "f4a0ed31-c472-41ec-951e-67ecea2ba26b")
+		)
+		(instances
+			(project "TesterBoard"
+				(path "/cc204771-a8d3-4012-9442-08e5d945833e"
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -11166,6 +11541,84 @@
 			(project "TesterBoard"
 				(path "/cc204771-a8d3-4012-9442-08e5d945833e"
 					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 129.54 58.42 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "de81b997-37bb-42c2-894d-8f7f192c2f33")
+		(property "Reference" "#PWR037"
+			(at 129.54 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 129.54 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 129.54 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4f8a93b3-6b1b-4b22-862a-25632bbb34c7")
+		)
+		(instances
+			(project "TesterBoard"
+				(path "/cc204771-a8d3-4012-9442-08e5d945833e"
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)

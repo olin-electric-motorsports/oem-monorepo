@@ -6654,12 +6654,6 @@
 		(uuid "1c680ceb-4e97-4e7f-9a26-e7325e9b7d7a")
 	)
 	(junction
-		(at 262.89 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "249c30b0-6556-44c3-b1af-73d0f753028f")
-	)
-	(junction
 		(at 59.69 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7383,16 +7377,6 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 91.44) (xy 262.89 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "53d5edd8-0d6e-4386-aca0-e911382ffaf0")
-	)
-	(wire
-		(pts
 			(xy 90.17 63.5) (xy 90.17 60.96)
 		)
 		(stroke
@@ -7940,16 +7924,6 @@
 			(type default)
 		)
 		(uuid "b085ea00-d3b8-4e44-86e7-f4b53a79fbd5")
-	)
-	(wire
-		(pts
-			(xy 260.35 91.44) (xy 262.89 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b340dc40-9e59-40c0-aa7e-1148c26f2374")
 	)
 	(wire
 		(pts
@@ -10269,8 +10243,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_20k"
-			(at 74.93 189.2299 0)
+		(property "Value" "R_22.1k"
+			(at 74.93 187.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11643,6 +11617,85 @@
 			(project "str_v2"
 				(path "/83ea7245-7734-4eab-b69d-f69898e20fe1"
 					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 260.35 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "51c31ff0-27dd-4770-9dfe-3a1cd9c8c3b1")
+		(property "Reference" "#PWR?"
+			(at 266.7 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 264.16 86.3599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 260.35 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 260.35 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 260.35 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "02e50659-fc7a-422e-8aae-d3a9415ea336")
+		)
+		(instances
+			(project "str_v2"
+				(path "/83ea7245-7734-4eab-b69d-f69898e20fe1"
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -14687,7 +14740,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 260.35 86.36 0)
+		(at 260.35 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14695,10 +14748,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b4bffaf6-02b2-40c3-a055-55ed41e22ade")
 		(property "Reference" "#PWR?"
-			(at 260.35 90.17 0)
+			(at 260.35 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14709,7 +14761,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 260.35 81.28 0)
+			(at 264.16 89.662 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14719,7 +14771,7 @@
 			)
 		)
 		(property "Footprint" "Package_DFN_QFN:Diodes_UDFN3810-9_TYPE_B"
-			(at 260.35 86.36 0)
+			(at 260.35 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14730,7 +14782,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 86.36 0)
+			(at 260.35 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14741,7 +14793,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 260.35 86.36 0)
+			(at 260.35 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15769,7 +15821,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_49.9k"
+		(property "Value" "R_51k"
 			(at 63.246 177.292 0)
 			(show_name no)
 			(do_not_autoplace no)

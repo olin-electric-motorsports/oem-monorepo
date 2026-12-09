@@ -3130,6 +3130,139 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "OEM:R_4.7k_0.1W_0603"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_4.7k_0.1W"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "OEM:R_0603_1608Metric"
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "RES 4.7K OHM 1% 1/10W 0603"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "RMCF0603FT4K70"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_4.7k_0.1W_0603_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_4.7k_0.1W_0603_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "OEM:U_MCU_STM32G441KBT6_32-LQFP"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -5772,7 +5905,7 @@
 	)
 	(global_label "IMU_1_LED"
 		(shape input)
-		(at 40.64 173.99 0)
+		(at 35.56 170.18 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5782,7 +5915,29 @@
 		)
 		(uuid "18c45d79-5be5-4a7c-a787-4d8d5fb14a84")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 53.6037 173.99 0)
+			(at 48.5237 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 264.16 27.94 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "227b4591-5a12-4e5f-a497-197471ddbbd3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 270.7133 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6058,7 +6213,7 @@
 	)
 	(global_label "IMU_2_LED"
 		(shape input)
-		(at 59.69 173.99 0)
+		(at 54.61 170.18 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6068,7 +6223,7 @@
 		)
 		(uuid "81ecd417-653c-451f-b064-23d05813ee88")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 72.6537 173.99 0)
+			(at 67.5737 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6190,7 +6345,7 @@
 	)
 	(global_label "HEARTBEAT_LED"
 		(shape input)
-		(at 121.92 173.99 0)
+		(at 116.84 170.18 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6200,7 +6355,7 @@
 		)
 		(uuid "b0ed291a-83ad-4ce1-80a1-8b26c9064e40")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 139.6008 173.99 0)
+			(at 134.5208 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6212,7 +6367,7 @@
 	)
 	(global_label "CAN_LED"
 		(shape input)
-		(at 100.33 173.99 0)
+		(at 95.25 170.18 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6222,7 +6377,7 @@
 		)
 		(uuid "b69f7770-ba8b-4ed1-8eb0-e7aacb6541a6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.419 173.99 0)
+			(at 106.339 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6254,9 +6409,31 @@
 			)
 		)
 	)
+	(global_label "SCL"
+		(shape input)
+		(at 264.16 40.64 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c7b55834-6799-47fd-93e2-c0f794fffeea")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 270.6528 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "IMU_3_LED"
 		(shape input)
-		(at 80.01 173.99 0)
+		(at 74.93 170.18 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6266,7 +6443,7 @@
 		)
 		(uuid "c8944940-d3bc-4fdc-937c-c2e63b7704e0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.9737 173.99 0)
+			(at 87.8937 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6432,7 +6609,7 @@
 	)
 	(symbol
 		(lib_id "OEM:D_LED_Red_0805")
-		(at 161.29 177.8 90)
+		(at 156.21 173.99 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6441,7 +6618,7 @@
 		(fields_autoplaced yes)
 		(uuid "09856057-a440-4fb0-8edd-7919465ef227")
 		(property "Reference" "D1"
-			(at 165.1 178.1174 90)
+			(at 160.02 174.3074 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6450,7 +6627,7 @@
 			)
 		)
 		(property "Value" "D_Red_LED"
-			(at 165.1 180.6574 90)
+			(at 160.02 176.8474 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6459,7 +6636,7 @@
 			)
 		)
 		(property "Footprint" "OEM:D_0805_2012Metric"
-			(at 161.29 177.8 0)
+			(at 156.21 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6468,7 +6645,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C171KRKT.pdf"
-			(at 161.29 177.8 0)
+			(at 156.21 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6477,7 +6654,7 @@
 			)
 		)
 		(property "Description" "LED RED CLEAR SMD"
-			(at 161.29 177.8 0)
+			(at 156.21 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6486,7 +6663,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 161.29 177.8 0)
+			(at 156.21 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6495,7 +6672,7 @@
 			)
 		)
 		(property "MPN" "LTST-C171KRKT"
-			(at 161.29 177.8 0)
+			(at 156.21 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6520,7 +6697,7 @@
 	)
 	(symbol
 		(lib_id "OEM:R_1k_0.1W_0603")
-		(at 142.24 185.42 180)
+		(at 137.16 181.61 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6529,7 +6706,7 @@
 		(fields_autoplaced yes)
 		(uuid "0afe18f3-eae6-46eb-bbca-c5df8bce587f")
 		(property "Reference" "R3"
-			(at 144.78 184.1499 0)
+			(at 139.7 180.3399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6538,7 +6715,7 @@
 			)
 		)
 		(property "Value" "R_1k_0.1W"
-			(at 144.78 186.6899 0)
+			(at 139.7 182.8799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6547,7 +6724,7 @@
 			)
 		)
 		(property "Footprint" "OEM:R_0603_1608Metric"
-			(at 144.018 185.42 90)
+			(at 138.938 181.61 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6556,7 +6733,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf (or https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEYJ102V)"
-			(at 142.24 185.42 0)
+			(at 137.16 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6565,7 +6742,7 @@
 			)
 		)
 		(property "Description" "RES SMD 1K OHM 5% 1/10W 0603"
-			(at 142.24 185.42 0)
+			(at 137.16 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6574,7 +6751,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00 (or ERJ-3GEYJ102V)"
-			(at 142.24 185.42 0)
+			(at 137.16 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6666,7 +6843,7 @@
 	)
 	(symbol
 		(lib_id "OEM:R_1k_0.1W_0603")
-		(at 40.64 185.42 180)
+		(at 35.56 181.61 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6675,7 +6852,7 @@
 		(fields_autoplaced yes)
 		(uuid "10a36eb1-03f5-4eb5-b5f2-66b3531bdf4d")
 		(property "Reference" "R8"
-			(at 43.18 184.1499 0)
+			(at 38.1 180.3399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6684,7 +6861,7 @@
 			)
 		)
 		(property "Value" "R_1k_0.1W"
-			(at 43.18 186.6899 0)
+			(at 38.1 182.8799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6693,7 +6870,7 @@
 			)
 		)
 		(property "Footprint" "OEM:R_0603_1608Metric"
-			(at 42.418 185.42 90)
+			(at 37.338 181.61 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6702,7 +6879,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf (or https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEYJ102V)"
-			(at 40.64 185.42 0)
+			(at 35.56 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6711,7 +6888,7 @@
 			)
 		)
 		(property "Description" "RES SMD 1K OHM 5% 1/10W 0603"
-			(at 40.64 185.42 0)
+			(at 35.56 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6720,7 +6897,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00 (or ERJ-3GEYJ102V)"
-			(at 40.64 185.42 0)
+			(at 35.56 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7010,7 +7187,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 142.24 173.99 0)
+		(at 137.16 170.18 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7019,7 +7196,7 @@
 		(fields_autoplaced yes)
 		(uuid "1e278488-0bc4-4582-98dd-8d0aa66c0785")
 		(property "Reference" "#PWR?"
-			(at 142.24 177.8 0)
+			(at 137.16 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7028,7 +7205,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 142.24 168.91 0)
+			(at 137.16 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7036,7 +7213,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 142.24 173.99 0)
+			(at 137.16 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7045,7 +7222,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 173.99 0)
+			(at 137.16 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7054,7 +7231,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 142.24 173.99 0)
+			(at 137.16 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7153,7 +7330,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 161.29 173.99 0)
+		(at 156.21 170.18 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7162,7 +7339,7 @@
 		(fields_autoplaced yes)
 		(uuid "25d3aa7f-5366-4de6-accf-d8194b3e0bed")
 		(property "Reference" "#PWR?"
-			(at 161.29 177.8 0)
+			(at 156.21 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7171,7 +7348,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 161.29 168.91 0)
+			(at 156.21 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7179,7 +7356,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 161.29 173.99 0)
+			(at 156.21 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7188,7 +7365,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 173.99 0)
+			(at 156.21 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7197,7 +7374,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 161.29 173.99 0)
+			(at 156.21 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7352,7 +7529,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 40.64 189.23 0)
+		(at 35.56 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7361,7 +7538,7 @@
 		(fields_autoplaced yes)
 		(uuid "27a5c638-f171-4632-978f-9cd1bf7e4aa6")
 		(property "Reference" "#PWR?"
-			(at 40.64 195.58 0)
+			(at 35.56 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7370,7 +7547,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 40.64 194.31 0)
+			(at 35.56 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7378,7 +7555,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 40.64 189.23 0)
+			(at 35.56 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7387,7 +7564,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 189.23 0)
+			(at 35.56 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7396,7 +7573,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 40.64 189.23 0)
+			(at 35.56 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7550,7 +7727,7 @@
 	)
 	(symbol
 		(lib_id "OEM:D_LED_Red_0805")
-		(at 121.92 177.8 90)
+		(at 116.84 173.99 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7559,7 +7736,7 @@
 		(fields_autoplaced yes)
 		(uuid "2a11f2bd-33f1-4164-acc3-d0e86aca9c38")
 		(property "Reference" "D3"
-			(at 125.73 178.1174 90)
+			(at 120.65 174.3074 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7568,7 +7745,7 @@
 			)
 		)
 		(property "Value" "D_Red_LED"
-			(at 125.73 180.6574 90)
+			(at 120.65 176.8474 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7577,7 +7754,7 @@
 			)
 		)
 		(property "Footprint" "OEM:D_0805_2012Metric"
-			(at 121.92 177.8 0)
+			(at 116.84 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7586,7 +7763,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C171KRKT.pdf"
-			(at 121.92 177.8 0)
+			(at 116.84 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7595,7 +7772,7 @@
 			)
 		)
 		(property "Description" "LED RED CLEAR SMD"
-			(at 121.92 177.8 0)
+			(at 116.84 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7604,7 +7781,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 121.92 177.8 0)
+			(at 116.84 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7613,7 +7790,7 @@
 			)
 		)
 		(property "MPN" "LTST-C171KRKT"
-			(at 121.92 177.8 0)
+			(at 116.84 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7638,7 +7815,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 121.92 189.23 0)
+		(at 116.84 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7647,7 +7824,7 @@
 		(fields_autoplaced yes)
 		(uuid "300d233c-f599-45ca-a257-056fe1012449")
 		(property "Reference" "#PWR?"
-			(at 121.92 195.58 0)
+			(at 116.84 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7656,7 +7833,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 121.92 194.31 0)
+			(at 116.84 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7664,7 +7841,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 121.92 189.23 0)
+			(at 116.84 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7673,7 +7850,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 189.23 0)
+			(at 116.84 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7682,7 +7859,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 121.92 189.23 0)
+			(at 116.84 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7770,7 +7947,7 @@
 	)
 	(symbol
 		(lib_id "OEM:D_LED_Green_0805")
-		(at 100.33 177.8 90)
+		(at 95.25 173.99 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7779,7 +7956,7 @@
 		(fields_autoplaced yes)
 		(uuid "364f6f9c-f6b7-4ab1-b98d-d6a48a5638c6")
 		(property "Reference" "D4"
-			(at 104.14 178.1174 90)
+			(at 99.06 174.3074 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7788,7 +7965,7 @@
 			)
 		)
 		(property "Value" "D_Green_LED"
-			(at 104.14 180.6574 90)
+			(at 99.06 176.8474 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7797,7 +7974,7 @@
 			)
 		)
 		(property "Footprint" "OEM:D_0805_2012Metric"
-			(at 100.33 177.8 0)
+			(at 95.25 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7806,7 +7983,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C170KGKT.pdf"
-			(at 100.33 177.8 0)
+			(at 95.25 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7815,7 +7992,7 @@
 			)
 		)
 		(property "Description" "LED GREEN CLEAR SMD"
-			(at 100.33 177.8 0)
+			(at 95.25 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7824,7 +8001,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 100.33 177.8 0)
+			(at 95.25 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7833,7 +8010,7 @@
 			)
 		)
 		(property "MPN" "LTST-C170KGKT"
-			(at 100.33 177.8 0)
+			(at 95.25 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7858,7 +8035,7 @@
 	)
 	(symbol
 		(lib_id "OEM:D_LED_Red_0805")
-		(at 142.24 177.8 90)
+		(at 137.16 173.99 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7867,7 +8044,7 @@
 		(fields_autoplaced yes)
 		(uuid "3a83e8d0-b157-48c3-92f5-4054475d9f2d")
 		(property "Reference" "D2"
-			(at 146.05 178.1174 90)
+			(at 140.97 174.3074 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7876,7 +8053,7 @@
 			)
 		)
 		(property "Value" "D_Red_LED"
-			(at 146.05 180.6574 90)
+			(at 140.97 176.8474 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7885,7 +8062,7 @@
 			)
 		)
 		(property "Footprint" "OEM:D_0805_2012Metric"
-			(at 142.24 177.8 0)
+			(at 137.16 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7894,7 +8071,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C171KRKT.pdf"
-			(at 142.24 177.8 0)
+			(at 137.16 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7903,7 +8080,7 @@
 			)
 		)
 		(property "Description" "LED RED CLEAR SMD"
-			(at 142.24 177.8 0)
+			(at 137.16 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7912,7 +8089,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 142.24 177.8 0)
+			(at 137.16 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7921,7 +8098,7 @@
 			)
 		)
 		(property "MPN" "LTST-C171KRKT"
-			(at 142.24 177.8 0)
+			(at 137.16 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8168,6 +8345,83 @@
 		)
 	)
 	(symbol
+		(lib_id "OEM:R_4.7k_0.1W_0603")
+		(at 260.35 27.94 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "40c92347-ae5c-4bbf-86a9-ba0c20589827")
+		(property "Reference" "R9"
+			(at 260.35 21.59 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R_4.7k_0.1W"
+			(at 260.35 24.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OEM:R_0603_1608Metric"
+			(at 260.35 26.162 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf"
+			(at 260.35 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "RES 4.7K OHM 1% 1/10W 0603"
+			(at 260.35 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RMCF0603FT4K70"
+			(at 260.35 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bd86e049-5e19-446a-a016-2dfc62485c4b")
+		)
+		(pin "2"
+			(uuid "8ba9a928-8d23-4f19-b9a7-93e6df7268c8")
+		)
+		(instances
+			(project "imu"
+				(path "/ec5dd9e3-3092-4af4-bee1-94131d9ab7f8"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 29.21 30.48 0)
 		(unit 1)
@@ -8302,7 +8556,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 80.01 189.23 0)
+		(at 74.93 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8311,7 +8565,7 @@
 		(fields_autoplaced yes)
 		(uuid "4e41b51f-42e3-4799-96eb-a9054fcd3574")
 		(property "Reference" "#PWR?"
-			(at 80.01 195.58 0)
+			(at 74.93 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8320,7 +8574,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 80.01 194.31 0)
+			(at 74.93 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8328,7 +8582,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 189.23 0)
+			(at 74.93 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8337,7 +8591,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 189.23 0)
+			(at 74.93 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8346,7 +8600,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 80.01 189.23 0)
+			(at 74.93 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8501,7 +8755,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 161.29 189.23 0)
+		(at 156.21 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8510,7 +8764,7 @@
 		(fields_autoplaced yes)
 		(uuid "58be0d4b-8b2c-4624-91df-81adb6120c93")
 		(property "Reference" "#PWR?"
-			(at 161.29 195.58 0)
+			(at 156.21 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8519,7 +8773,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 161.29 194.31 0)
+			(at 156.21 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8527,7 +8781,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 161.29 189.23 0)
+			(at 156.21 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8536,7 +8790,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 189.23 0)
+			(at 156.21 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8545,7 +8799,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 161.29 189.23 0)
+			(at 156.21 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8567,7 +8821,7 @@
 	)
 	(symbol
 		(lib_id "OEM:R_1k_0.1W_0603")
-		(at 100.33 185.42 180)
+		(at 95.25 181.61 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8576,7 +8830,7 @@
 		(fields_autoplaced yes)
 		(uuid "6004786b-f3a1-4aec-969a-c8c85f40389c")
 		(property "Reference" "R5"
-			(at 102.87 184.1499 0)
+			(at 97.79 180.3399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8585,7 +8839,7 @@
 			)
 		)
 		(property "Value" "R_1k_0.1W"
-			(at 102.87 186.6899 0)
+			(at 97.79 182.8799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8594,7 +8848,7 @@
 			)
 		)
 		(property "Footprint" "OEM:R_0603_1608Metric"
-			(at 102.108 185.42 90)
+			(at 97.028 181.61 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8603,7 +8857,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf (or https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEYJ102V)"
-			(at 100.33 185.42 0)
+			(at 95.25 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8612,7 +8866,7 @@
 			)
 		)
 		(property "Description" "RES SMD 1K OHM 5% 1/10W 0603"
-			(at 100.33 185.42 0)
+			(at 95.25 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8621,7 +8875,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00 (or ERJ-3GEYJ102V)"
-			(at 100.33 185.42 0)
+			(at 95.25 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9206,7 +9460,7 @@
 	)
 	(symbol
 		(lib_id "OEM:D_LED_White_0805")
-		(at 80.01 177.8 90)
+		(at 74.93 173.99 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9215,7 +9469,7 @@
 		(fields_autoplaced yes)
 		(uuid "753c4c7f-9ae7-418a-a936-23892cd269e9")
 		(property "Reference" "D5"
-			(at 83.82 178.1174 90)
+			(at 78.74 174.3074 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9224,7 +9478,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 83.82 180.6574 90)
+			(at 78.74 176.8474 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9233,7 +9487,7 @@
 			)
 		)
 		(property "Footprint" "OEM:D_0805_2012Metric"
-			(at 80.01 177.8 0)
+			(at 74.93 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9242,7 +9496,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
-			(at 80.01 177.8 0)
+			(at 74.93 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9251,7 +9505,7 @@
 			)
 		)
 		(property "Description" "LED WHITE DIFFUSED 0805 SMD"
-			(at 80.01 177.8 0)
+			(at 74.93 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9260,7 +9514,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 80.01 177.8 0)
+			(at 74.93 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9269,7 +9523,7 @@
 			)
 		)
 		(property "MPN" "QBLP631-IW"
-			(at 80.01 177.8 0)
+			(at 74.93 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9970,7 +10224,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 100.33 189.23 0)
+		(at 95.25 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9979,7 +10233,7 @@
 		(fields_autoplaced yes)
 		(uuid "a2cae287-f9a0-42cf-afde-714e189db3e8")
 		(property "Reference" "#PWR?"
-			(at 100.33 195.58 0)
+			(at 95.25 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9988,7 +10242,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 100.33 194.31 0)
+			(at 95.25 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9996,7 +10250,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 189.23 0)
+			(at 95.25 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10005,7 +10259,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 189.23 0)
+			(at 95.25 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10014,7 +10268,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 100.33 189.23 0)
+			(at 95.25 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10185,7 +10439,7 @@
 	)
 	(symbol
 		(lib_id "OEM:D_LED_White_0805")
-		(at 40.64 177.8 90)
+		(at 35.56 173.99 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10194,7 +10448,7 @@
 		(fields_autoplaced yes)
 		(uuid "b2fc5996-96f9-4a34-ae2a-94658dbdf731")
 		(property "Reference" "D7"
-			(at 44.45 178.1174 90)
+			(at 39.37 174.3074 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10203,7 +10457,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 44.45 180.6574 90)
+			(at 39.37 176.8474 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10212,7 +10466,7 @@
 			)
 		)
 		(property "Footprint" "OEM:D_0805_2012Metric"
-			(at 40.64 177.8 0)
+			(at 35.56 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10221,7 +10475,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
-			(at 40.64 177.8 0)
+			(at 35.56 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10230,7 +10484,7 @@
 			)
 		)
 		(property "Description" "LED WHITE DIFFUSED 0805 SMD"
-			(at 40.64 177.8 0)
+			(at 35.56 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10239,7 +10493,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 40.64 177.8 0)
+			(at 35.56 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10248,7 +10502,7 @@
 			)
 		)
 		(property "MPN" "QBLP631-IW"
-			(at 40.64 177.8 0)
+			(at 35.56 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10532,8 +10786,74 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 256.54 40.64 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bc59fedd-d0ed-4c6e-8c5a-b21818c2e8eb")
+		(property "Reference" "#PWR?"
+			(at 260.35 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 252.73 40.6399 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 256.54 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 256.54 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f568fadd-aa51-493e-946e-03999548a1e3")
+		)
+		(instances
+			(project "imu"
+				(path "/ec5dd9e3-3092-4af4-bee1-94131d9ab7f8"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "OEM:D_LED_White_0805")
-		(at 59.69 177.8 90)
+		(at 54.61 173.99 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10542,7 +10862,7 @@
 		(fields_autoplaced yes)
 		(uuid "c0e2a511-e62f-4ccb-9377-e67d30101395")
 		(property "Reference" "D6"
-			(at 63.5 178.1174 90)
+			(at 58.42 174.3074 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10551,7 +10871,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 63.5 180.6574 90)
+			(at 58.42 176.8474 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10560,7 +10880,7 @@
 			)
 		)
 		(property "Footprint" "OEM:D_0805_2012Metric"
-			(at 59.69 177.8 0)
+			(at 54.61 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10569,7 +10889,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
-			(at 59.69 177.8 0)
+			(at 54.61 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10578,7 +10898,7 @@
 			)
 		)
 		(property "Description" "LED WHITE DIFFUSED 0805 SMD"
-			(at 59.69 177.8 0)
+			(at 54.61 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10587,7 +10907,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 59.69 177.8 0)
+			(at 54.61 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10596,7 +10916,7 @@
 			)
 		)
 		(property "MPN" "QBLP631-IW"
-			(at 59.69 177.8 0)
+			(at 54.61 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10764,7 +11084,7 @@
 	)
 	(symbol
 		(lib_id "OEM:R_1k_0.1W_0603")
-		(at 59.69 185.42 180)
+		(at 54.61 181.61 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10773,7 +11093,7 @@
 		(fields_autoplaced yes)
 		(uuid "c830c2c8-3ded-4bf9-834d-2d0f5f93983c")
 		(property "Reference" "R7"
-			(at 62.23 184.1499 0)
+			(at 57.15 180.3399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10782,7 +11102,7 @@
 			)
 		)
 		(property "Value" "R_1k_0.1W"
-			(at 62.23 186.6899 0)
+			(at 57.15 182.8799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10791,7 +11111,7 @@
 			)
 		)
 		(property "Footprint" "OEM:R_0603_1608Metric"
-			(at 61.468 185.42 90)
+			(at 56.388 181.61 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10800,7 +11120,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf (or https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEYJ102V)"
-			(at 59.69 185.42 0)
+			(at 54.61 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10809,7 +11129,7 @@
 			)
 		)
 		(property "Description" "RES SMD 1K OHM 5% 1/10W 0603"
-			(at 59.69 185.42 0)
+			(at 54.61 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10818,7 +11138,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00 (or ERJ-3GEYJ102V)"
-			(at 59.69 185.42 0)
+			(at 54.61 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10843,7 +11163,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 142.24 189.23 0)
+		(at 137.16 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10852,7 +11172,7 @@
 		(fields_autoplaced yes)
 		(uuid "cee6115a-96d3-4cca-b2f1-1667f64b5973")
 		(property "Reference" "#PWR?"
-			(at 142.24 195.58 0)
+			(at 137.16 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10861,7 +11181,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 142.24 194.31 0)
+			(at 137.16 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10869,7 +11189,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 142.24 189.23 0)
+			(at 137.16 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10878,7 +11198,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 189.23 0)
+			(at 137.16 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10887,7 +11207,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 142.24 189.23 0)
+			(at 137.16 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10975,8 +11295,85 @@
 		)
 	)
 	(symbol
+		(lib_id "OEM:R_4.7k_0.1W_0603")
+		(at 260.35 40.64 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d3049c92-f27d-4d7b-a84c-a43443f6e014")
+		(property "Reference" "R10"
+			(at 260.35 34.29 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R_4.7k_0.1W"
+			(at 260.35 36.83 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OEM:R_0603_1608Metric"
+			(at 260.35 38.862 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf"
+			(at 260.35 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "RES 4.7K OHM 1% 1/10W 0603"
+			(at 260.35 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RMCF0603FT4K70"
+			(at 260.35 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ddf02ea9-6da2-49e4-a507-7af436ec472b")
+		)
+		(pin "2"
+			(uuid "da8dfbb6-809b-4ce8-bb1b-4207f9bc97a8")
+		)
+		(instances
+			(project "imu"
+				(path "/ec5dd9e3-3092-4af4-bee1-94131d9ab7f8"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 59.69 189.23 0)
+		(at 54.61 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10985,7 +11382,7 @@
 		(fields_autoplaced yes)
 		(uuid "d305c99d-c90e-40ec-94d4-632884d9f143")
 		(property "Reference" "#PWR?"
-			(at 59.69 195.58 0)
+			(at 54.61 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10994,7 +11391,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 59.69 194.31 0)
+			(at 54.61 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11002,7 +11399,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 189.23 0)
+			(at 54.61 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11011,7 +11408,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 189.23 0)
+			(at 54.61 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11020,7 +11417,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 59.69 189.23 0)
+			(at 54.61 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11451,6 +11848,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 256.54 27.94 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ec0a3299-9afd-43a5-8637-44be33844cce")
+		(property "Reference" "#PWR?"
+			(at 260.35 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 252.73 27.9399 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 256.54 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 256.54 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f3d27651-ad11-4e2a-904a-d71e76c8d8d0")
+		)
+		(instances
+			(project "imu"
+				(path "/ec5dd9e3-3092-4af4-bee1-94131d9ab7f8"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 175.26 115.57 0)
 		(unit 1)
@@ -11650,7 +12113,7 @@
 	)
 	(symbol
 		(lib_id "OEM:R_1k_0.1W_0603")
-		(at 161.29 185.42 180)
+		(at 156.21 181.61 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11659,7 +12122,7 @@
 		(fields_autoplaced yes)
 		(uuid "f429ee3b-8ffe-4f0c-95bf-66bfe3658a9e")
 		(property "Reference" "R2"
-			(at 163.83 184.1499 0)
+			(at 158.75 180.3399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11668,7 +12131,7 @@
 			)
 		)
 		(property "Value" "R_1k_0.1W"
-			(at 163.83 186.6899 0)
+			(at 158.75 182.8799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11677,7 +12140,7 @@
 			)
 		)
 		(property "Footprint" "OEM:R_0603_1608Metric"
-			(at 163.068 185.42 90)
+			(at 157.988 181.61 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11686,7 +12149,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf (or https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEYJ102V)"
-			(at 161.29 185.42 0)
+			(at 156.21 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11695,7 +12158,7 @@
 			)
 		)
 		(property "Description" "RES SMD 1K OHM 5% 1/10W 0603"
-			(at 161.29 185.42 0)
+			(at 156.21 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11704,7 +12167,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00 (or ERJ-3GEYJ102V)"
-			(at 161.29 185.42 0)
+			(at 156.21 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11807,7 +12270,7 @@
 	)
 	(symbol
 		(lib_id "OEM:R_1k_0.1W_0603")
-		(at 80.01 185.42 180)
+		(at 74.93 181.61 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11816,7 +12279,7 @@
 		(fields_autoplaced yes)
 		(uuid "f741306c-2ca7-4b0b-9d6f-5e44578da7c0")
 		(property "Reference" "R6"
-			(at 82.55 184.1499 0)
+			(at 77.47 180.3399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11825,7 +12288,7 @@
 			)
 		)
 		(property "Value" "R_1k_0.1W"
-			(at 82.55 186.6899 0)
+			(at 77.47 182.8799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11834,7 +12297,7 @@
 			)
 		)
 		(property "Footprint" "OEM:R_0603_1608Metric"
-			(at 81.788 185.42 90)
+			(at 76.708 181.61 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11843,7 +12306,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf (or https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEYJ102V)"
-			(at 80.01 185.42 0)
+			(at 74.93 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11852,7 +12315,7 @@
 			)
 		)
 		(property "Description" "RES SMD 1K OHM 5% 1/10W 0603"
-			(at 80.01 185.42 0)
+			(at 74.93 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11861,7 +12324,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00 (or ERJ-3GEYJ102V)"
-			(at 80.01 185.42 0)
+			(at 74.93 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11952,7 +12415,7 @@
 	)
 	(symbol
 		(lib_id "OEM:R_1k_0.1W_0603")
-		(at 121.92 185.42 180)
+		(at 116.84 181.61 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11961,7 +12424,7 @@
 		(fields_autoplaced yes)
 		(uuid "ffec3e9a-27d0-4c31-963b-28bca944a0b1")
 		(property "Reference" "R4"
-			(at 124.46 184.1499 0)
+			(at 119.38 180.3399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11970,7 +12433,7 @@
 			)
 		)
 		(property "Value" "R_1k_0.1W"
-			(at 124.46 186.6899 0)
+			(at 119.38 182.8799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11979,7 +12442,7 @@
 			)
 		)
 		(property "Footprint" "OEM:R_0603_1608Metric"
-			(at 123.698 185.42 90)
+			(at 118.618 181.61 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11988,7 +12451,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf (or https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEYJ102V)"
-			(at 121.92 185.42 0)
+			(at 116.84 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11997,7 +12460,7 @@
 			)
 		)
 		(property "Description" "RES SMD 1K OHM 5% 1/10W 0603"
-			(at 121.92 185.42 0)
+			(at 116.84 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12006,7 +12469,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00 (or ERJ-3GEYJ102V)"
-			(at 121.92 185.42 0)
+			(at 116.84 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)

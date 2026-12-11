@@ -21,21 +21,19 @@
       )
     )
     (boundary
-      (path pcb 0  163000 -87500  72750 -87500  72750 -52250  163000 -52250
+      (path pcb 0  163000 -87500  79250 -87500  79250 -52250  163000 -52250
             163000 -87500)
     )
-    (plane GND (polygon F.Cu 0  72750 -72500  82500 -72500  82500 -80000  72750 -80000
-            72750 -72500))
-    (plane +12V (polygon F.Cu 0  72750 -60000  82500 -60000  82500 -67500  72750 -67500
-            72750 -60000))
+    (plane "Net-(U5-SW)" (polygon F.Cu 0  89068.5 -64000  89068.5 -64911.5  91393 -64911.5  91393 -65411.5
+            93893 -65411.5  93893 -59661.5  92143 -59661.5  88893 -59661.5
+            88893 -61161.5  91500 -61161.5  91500 -64000  89068.5 -64000))
     (plane +3.3V (polygon F.Cu 0  94895.6 -59661.5  94895.6 -65661.5  97895.6 -65658.7  97895.6 -68411.5
             99645.6 -68411.5  99645.6 -59661.5  94895.6 -59661.5))
     (plane GND (polygon F.Cu 0  92000 -68518.5  88500 -68518.5  88500 -66518.5  89000 -66518.5
             89000 -65018.5  90893 -65018.5  90893 -66268.5  92000 -66268.5
             92000 -68518.5))
-    (plane "Net-(U5-SW)" (polygon F.Cu 0  89068.5 -64000  89068.5 -64911.5  91393 -64911.5  91393 -65411.5
-            93893 -65411.5  93893 -59661.5  92143 -59661.5  88893 -59661.5
-            88893 -61161.5  91500 -61161.5  91500 -64000  89068.5 -64000))
+    (plane GND (polygon F.Cu 0  94500 -71500  99750 -71500  99750 -79500  94500 -79500
+            94500 -71500))
     (via "Via[0-1]_600:300_um")
     (rule
       (width 200)
@@ -44,45 +42,51 @@
     )
   )
   (placement
+    (component Capacitor_SMD:C_0603_1608Metric
+      (place C1 113250 -74750 front 0 (PN C_4.7uF))
+      (place C2 113250 -76250 front 0 (PN C_0.1uF))
+      (place C5 108025 -81018.5 front 0 (PN C_10uF))
+      (place C3 113250 -77750 front 0 (PN C_0.1uF))
+      (place C10 88475 -67411.548 front 0 (PN C_10uF))
+      (place C11 88642.956 -60411.548 front 0 (PN C_4.7uF))
+      (place C15 97080.806 -78860.594 front 0 (PN C_30pF))
+    )
+    (component OEM:J_Programming_Pin_Header_Keyed
+      (place J2 103975 -61478.5 front 0 (PN J_Programming_Pin_Header))
+    )
+    (component Capacitor_SMD:C_0603_1608Metric::1
+      (place C9 120000 -77000 front -90 (PN C_0.1uF))
+      (place C7 123500 -73250 front -90 (PN C_0.1uF))
+      (place C8 121500 -77000 front -90 (PN C_1uF))
+    )
     (component Capacitor_SMD:C_1206_3216Metric
+      (place C13 97250 -67411.548 front 0 (PN C_22uF))
       (place C12 92500 -67411.548 front 0 (PN C_22uF))
     )
-    (component Capacitor_SMD:C_0603_1608Metric
-      (place C10 88475 -67411.548 front 0 (PN C_10uF))
+    (component "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+      (place U2 117500 -64750 front 0 (PN "MCP2561-E_SN"))
+    )
+    (component Resistor_SMD:R_0603_1608Metric
+      (place R1 121995 -64855 front -90 (PN R_120))
     )
     (component "OEM:IND_BOURNS_SRR5018 (L_3.9uH_2A_55m_SMD)"
       (place L1 94392.956 -62661.548 front 0 (PN L_3.9uH))
     )
-    (component "Package_TO_SOT_SMD:SOT-23-6"
-      (place U5 88780.456 -64461.548 front 0 (PN "3.3V Buck"))
-    )
-    (component Capacitor_SMD:C_0603_1608Metric::1
-      (place C11 88642.956 -60411.548 front 0 (PN C_4.7uF))
-    )
-    (component Capacitor_SMD:C_1206_3216Metric::1
-      (place C13 97250 -67411.548 front 0 (PN C_22uF))
-    )
     (component "Package_QFP:LQFP-32_7x7mm_P0.8mm"
       (place U1 105250 -75000 front 0 (PN STM32G441KBT6))
     )
-    (component Capacitor_SMD:C_0603_1608Metric::2
-      (place C14 96725 -73750 front 180 (PN C_30pF))
-      (place C4 105025 -81018.5 front 180 (PN C_1uF))
-    )
-    (component Capacitor_SMD:C_0603_1608Metric::3
-      (place C15 96725 -80250 front 0 (PN C_30pF))
-    )
     (component "OEM:FA238160000MBC0 (X_16MHz_18pF_SMD - FA-238_16.0000MB-C0)"
-      (place X1 96825 -77050 front 0 (PN X_16MHz_18pF))
+      (place X1 97180.806 -75660.594 front 0 (PN X_16MHz_18pF))
     )
-    (component Capacitor_SMD:C_0603_1608Metric::4
+    (component Capacitor_SMD:C_0603_1608Metric::2
       (place C6 112995 -64750 front 90 (PN C_0.1uF))
     )
-    (component "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-      (place U2 117500 -64750 front 0 (PN "CAN Transciever"))
+    (component Capacitor_SMD:C_0603_1608Metric::3
+      (place C4 105025 -81018.5 front 180 (PN C_1uF))
+      (place C14 97080.806 -72360.594 front 180 (PN C_30pF))
     )
-    (component Resistor_SMD:R_0603_1608Metric
-      (place R1 121995 -64855 front -90 (PN R_120))
+    (component "OEM:J_Molex_Header_01x02_VT - 43045-02YY_121314"
+      (place J3 86630 -76355 front 180 (PN J_Molex_Header_01x02_VT))
     )
     (component "OEM:U_SPI-IO-Xpndr_MCP23S17-E_SO_SOIC-28"
       (place U3 131825 -69500 front 0 (PN "MCP23S17-E_SO"))
@@ -90,89 +94,101 @@
     (component OEM:J_PCIe_x1
       (place J1 154300 -78881.5 front -90 (PN J_PCIe_x1))
     )
-    (component OEM:J_Programming_Pin_Header_Keyed
-      (place J2 103975 -61478.5 front 0 (PN "Programming Header"))
-    )
-    (component Capacitor_SMD:C_0603_1608Metric::5
-      (place C1 114000 -74750 front 0 (PN C_4.7uF))
-      (place C2 114000 -76250 front 0 (PN C_0.1uF))
-      (place C5 108025 -81018.5 front 0 (PN C_10uF))
-      (place C3 114000 -77750 front 0 (PN C_0.1uF))
-    )
-    (component Capacitor_SMD:C_0603_1608Metric::6
-      (place C9 120950 -77003 front -90 (PN C_0.1uF))
-      (place C7 124450 -73253 front -90 (PN C_0.1uF))
-      (place C8 122450 -77003 front -90 (PN C_1uF))
+    (component "Package_TO_SOT_SMD:SOT-23-6"
+      (place U5 88780.456 -64461.548 front 0 (PN "AP63203WU-7"))
     )
     (component "Package_TO_SOT_SMD:SOT-23-5"
-      (place U4 121700 -73253 front 90 (PN TLV70450DBVR))
+      (place U4 120750 -73250 front 90 (PN TLV70450DBVR))
     )
   )
   (library
-    (image Capacitor_SMD:C_1206_3216Metric
-      (outline (polygon signal 0  2295 -1145  -2295 -1145  -2295 1145  2295 1145))
-      (outline (path signal 100  -1600 800  1600 800  1600 -800  -1600 -800  -1600 800))
-      (outline (path signal 120  -711.252 910  711.252 910))
-      (outline (path signal 120  -711.252 -910  711.252 -910))
-      (pin RoundRect[T]Pad_1150.000000x1800.000000_250.951000_um_0.000000_0 2 1475 0)
-      (pin RoundRect[T]Pad_1150.000000x1800.000000_250.951000_um_0.000000_0 1 -1475 0)
-    )
     (image Capacitor_SMD:C_0603_1608Metric
       (outline (polygon signal 0  1475 -725  -1475 -725  -1475 725  1475 725))
-      (outline (path signal 100  -800 400  800 400  800 -400  -800 -400  -800 400))
       (outline (path signal 120  -140.58 510  140.58 510))
       (outline (path signal 120  -140.58 -510  140.58 -510))
-      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 2 775 0)
+      (outline (path signal 100  -800 400  800 400  800 -400  -800 -400  -800 400))
       (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 1 -775 0)
+      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 2 775 0)
+    )
+    (image OEM:J_Programming_Pin_Header_Keyed
+      (outline (polygon signal 0  4315 -6845  -1765 -6845  -1765 1765  4315 1765))
+      (outline (path signal 120  -1380 1380  0 1380))
+      (outline (path signal 120  -1380 0  -1380 1380))
+      (outline (path signal 120  -1380 -1270  -1380 -6460))
+      (outline (path signal 120  -1380 -1270  1270 -1270))
+      (outline (path signal 120  -1380 -6460  3920 -6460))
+      (outline (path signal 120  1270 1380  3920 1380))
+      (outline (path signal 120  1270 -1270  1270 1380))
+      (outline (path signal 120  3920 1380  3920 -6460))
+      (outline (path signal 100  -1270 0  0 1270))
+      (outline (path signal 100  -1270 -6350  -1270 0))
+      (outline (path signal 100  0 1270  3810 1270))
+      (outline (path signal 100  3810 1270  3810 -6350))
+      (outline (path signal 100  3810 -6350  -1270 -6350))
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 0 0)
+      (pin Round[A]Pad_1700.000000_um 2 2540 0)
+      (pin Round[A]Pad_1700.000000_um 3 0 -2540)
+      (pin Round[A]Pad_1700.000000_um 4 0 -5080)
+      (pin Round[A]Pad_1700.000000_um 5 2540 -5080)
+    )
+    (image Capacitor_SMD:C_0603_1608Metric::1
+      (outline (polygon signal 0  1475 725  1475 -725  -1475 -725  -1475 725))
+      (outline (path signal 120  -140.58 -510  140.58 -510))
+      (outline (path signal 120  -140.58 510  140.58 510))
+      (outline (path signal 100  -800 400  -800 -400  800 -400  800 400  -800 400))
+      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 1 -775 0)
+      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 2 775 0)
+    )
+    (image Capacitor_SMD:C_1206_3216Metric
+      (outline (polygon signal 0  2295 -1145  -2295 -1145  -2295 1145  2295 1145))
+      (outline (path signal 120  -711.252 910  711.252 910))
+      (outline (path signal 120  -711.252 -910  711.252 -910))
+      (outline (path signal 100  -1600 800  1600 800  1600 -800  -1600 -800  -1600 800))
+      (pin RoundRect[T]Pad_1150.000000x1800.000000_250.951000_um_0.000000_0 1 -1475 0)
+      (pin RoundRect[T]Pad_1150.000000x1800.000000_250.951000_um_0.000000_0 2 1475 0)
+    )
+    (image "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+      (outline (polygon signal 0  2195 2455  3695 2455  3695 -2455  2195 -2455  2195 -2695
+            -2195 -2695  -2195 -2455  -3695 -2455  -3695 2455  -2195 2455
+            -2195 2695  2195 2695))
+      (outline (path signal 120  -2060 2560  2060 2560))
+      (outline (path signal 120  -2060 2465  -2060 2560))
+      (outline (path signal 120  -2060 -2560  -2060 -2465))
+      (outline (path signal 120  2060 2560  2060 2465))
+      (outline (path signal 120  2060 -2465  2060 -2560))
+      (outline (path signal 120  2060 -2560  -2060 -2560))
+      (pin RoundRect[T]Pad_1950.000000x600.000000_150.571000_um_0.000000_0 1 -2475 1905)
+      (pin RoundRect[T]Pad_1950.000000x600.000000_150.571000_um_0.000000_0 2 -2475 635)
+      (pin RoundRect[T]Pad_1950.000000x600.000000_150.571000_um_0.000000_0 3 -2475 -635)
+      (pin RoundRect[T]Pad_1950.000000x600.000000_150.571000_um_0.000000_0 4 -2475 -1905)
+      (pin RoundRect[T]Pad_1950.000000x600.000000_150.571000_um_0.000000_0 5 2475 -1905)
+      (pin RoundRect[T]Pad_1950.000000x600.000000_150.571000_um_0.000000_0 6 2475 -635)
+      (pin RoundRect[T]Pad_1950.000000x600.000000_150.571000_um_0.000000_0 7 2475 635)
+      (pin RoundRect[T]Pad_1950.000000x600.000000_150.571000_um_0.000000_0 8 2475 1905)
+    )
+    (image Resistor_SMD:R_0603_1608Metric
+      (outline (polygon signal 0  1475 725  1475 -725  -1475 -725  -1475 725))
+      (outline (path signal 120  -237.258 -522.5  237.258 -522.5))
+      (outline (path signal 120  -237.258 522.5  237.258 522.5))
+      (outline (path signal 100  -800 412.5  -800 -412.5  800 -412.5  800 412.5  -800 412.5))
+      (pin RoundRect[T]Pad_800.000000x950.000000_200.761000_um_0.000000_0 1 -825 0)
+      (pin RoundRect[T]Pad_800.000000x950.000000_200.761000_um_0.000000_0 2 825 0)
     )
     (image "OEM:IND_BOURNS_SRR5018 (L_3.9uH_2A_55m_SMD)"
       (outline (polygon signal 0  3297 -3297  -3297 -3297  -3297 3297  3297 3297))
-      (outline (path signal 25.4  -2971.8 0  -2971.8 0  -2971.8 0))
-      (outline (path signal 25.4  -3048 3048  -3048 -3048))
-      (outline (path signal 25.4  -3048 -3048  3048 -3048))
-      (outline (path signal 25.4  3048 3048  -3048 3048))
-      (outline (path signal 25.4  3048 -3048  3048 3048))
       (outline (path signal 152.4  -3175 3175  -3175 -3175))
       (outline (path signal 152.4  -3175 -3175  3175 -3175))
       (outline (path signal 152.4  3175 3175  -3175 3175))
       (outline (path signal 152.4  3175 -3175  3175 3175))
-      (pin Rect[T]Pad_2006.600000x5308.600000_um 2 1752.6 0)
+      (outline (path signal 25.4  -3048 3048  -3048 -3048))
+      (outline (path signal 25.4  -3048 -3048  3048 -3048))
+      (outline (path signal 25.4  3048 3048  -3048 3048))
+      (outline (path signal 25.4  3048 -3048  3048 3048))
+      (outline (path signal 25.4  -2971.8 0  -2971.8 0  -2971.8 0))
       (pin Rect[T]Pad_2006.600000x5308.600000_um 1 -1752.6 0)
+      (pin Rect[T]Pad_2006.600000x5308.600000_um 2 1752.6 0)
       (keepout "" (polygon F.Cu 0  -698.5 2997.2  698.5 2997.2  698.5 -2997.2  -698.5 -2997.2
             -698.5 2997.2))
-    )
-    (image "Package_TO_SOT_SMD:SOT-23-6"
-      (outline (polygon signal 0  1045 1495  2045 1495  2045 -1495  1045 -1495  1045 -1695
-            -1045 -1695  -1045 -1495  -2045 -1495  -2045 1495  -1045 1495
-            -1045 1695  1045 1695))
-      (outline (path signal 120  -910 1560  910 1560))
-      (outline (path signal 120  -910 1510  -910 1560))
-      (outline (path signal 120  -910 -1560  -910 -1510))
-      (outline (path signal 120  910 1560  910 1510))
-      (outline (path signal 120  910 -1510  910 -1560))
-      (outline (path signal 120  910 -1560  -910 -1560))
-      (pin RoundRect[T]Pad_1325.000000x600.000000_150.571000_um_0.000000_0 6 1137.5 950)
-      (pin RoundRect[T]Pad_1325.000000x600.000000_150.571000_um_0.000000_0 5 1137.5 0)
-      (pin RoundRect[T]Pad_1325.000000x600.000000_150.571000_um_0.000000_0 4 1137.5 -950)
-      (pin RoundRect[T]Pad_1325.000000x600.000000_150.571000_um_0.000000_0 3 -1137.5 -950)
-      (pin RoundRect[T]Pad_1325.000000x600.000000_150.571000_um_0.000000_0 2 -1137.5 0)
-      (pin RoundRect[T]Pad_1325.000000x600.000000_150.571000_um_0.000000_0 1 -1137.5 950)
-    )
-    (image Capacitor_SMD:C_0603_1608Metric::1
-      (outline (polygon signal 0  1475 -725  -1475 -725  -1475 725  1475 725))
-      (outline (path signal 120  -140.58 -510  140.58 -510))
-      (outline (path signal 120  -140.58 510  140.58 510))
-      (outline (path signal 100  -800 400  800 400  800 -400  -800 -400  -800 400))
-      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 1 -775 0)
-      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 2 775 0)
-    )
-    (image Capacitor_SMD:C_1206_3216Metric::1
-      (outline (polygon signal 0  2295 -1145  -2295 -1145  -2295 1145  2295 1145))
-      (outline (path signal 120  -711.252 -910  711.252 -910))
-      (outline (path signal 120  -711.252 910  711.252 910))
-      (outline (path signal 100  -1600 800  1600 800  1600 -800  -1600 -800  -1600 800))
-      (pin RoundRect[T]Pad_1150.000000x1800.000000_250.951000_um_0.000000_0 1 -1475 0)
-      (pin RoundRect[T]Pad_1150.000000x1800.000000_250.951000_um_0.000000_0 2 1475 0)
     )
     (image "Package_QFP:LQFP-32_7x7mm_P0.8mm"
       (outline (polygon signal 0  3295 3745  3745 3745  3745 3295  5175 3295  5175 -3295
@@ -220,22 +236,6 @@
       (pin RoundRect[T]Pad_500.000000x1500.000000_125.476000_um_0.000000_0 31 -2000 4175)
       (pin RoundRect[T]Pad_500.000000x1500.000000_125.476000_um_0.000000_0 32 -2800 4175)
     )
-    (image Capacitor_SMD:C_0603_1608Metric::2
-      (outline (polygon signal 0  -1475 725  1475 725  1475 -725  -1475 -725))
-      (outline (path signal 120  -140.58 -510  140.58 -510))
-      (outline (path signal 120  -140.58 510  140.58 510))
-      (outline (path signal 100  -800 400  800 400  800 -400  -800 -400  -800 400))
-      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 1 -775 0)
-      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 2 775 0)
-    )
-    (image Capacitor_SMD:C_0603_1608Metric::3
-      (outline (polygon signal 0  1475 -725  -1475 -725  -1475 725  1475 725))
-      (outline (path signal 100  -800 400  800 400  800 -400  -800 -400  -800 400))
-      (outline (path signal 120  -140.58 -510  140.58 -510))
-      (outline (path signal 120  -140.58 510  140.58 510))
-      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 2 775 0)
-      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 1 -775 0)
-    )
     (image "OEM:FA238160000MBC0 (X_16MHz_18pF_SMD - FA-238_16.0000MB-C0)"
       (outline (polygon signal 0  2795 -2395  -2795 -2395  -2795 2395  2795 2395))
       (outline (path signal 100  1600 -1250  1600 1250))
@@ -257,40 +257,42 @@
       (pin Rect[T]Pad_1200.000000x1400.000000_um (rotate 90) 2 1100 -800)
       (pin Rect[T]Pad_1200.000000x1400.000000_um (rotate 90) 1 -1100 -800)
     )
-    (image Capacitor_SMD:C_0603_1608Metric::4
+    (image Capacitor_SMD:C_0603_1608Metric::2
       (outline (polygon signal 0  -1475 -725  -1475 725  1475 725  1475 -725))
-      (outline (path signal 100  -800 400  -800 -400  800 -400  800 400  -800 400))
       (outline (path signal 120  -140.58 510  140.58 510))
       (outline (path signal 120  -140.58 -510  140.58 -510))
-      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 2 775 0)
+      (outline (path signal 100  -800 400  -800 -400  800 -400  800 400  -800 400))
       (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 1 -775 0)
+      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 2 775 0)
     )
-    (image "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-      (outline (polygon signal 0  2195 2455  3695 2455  3695 -2455  2195 -2455  2195 -2695
-            -2195 -2695  -2195 -2455  -3695 -2455  -3695 2455  -2195 2455
-            -2195 2695  2195 2695))
-      (outline (path signal 120  -2060 -2560  -2060 -2465))
-      (outline (path signal 120  2060 -2560  -2060 -2560))
-      (outline (path signal 120  2060 -2465  2060 -2560))
-      (outline (path signal 120  -2060 2465  -2060 2560))
-      (outline (path signal 120  -2060 2560  2060 2560))
-      (outline (path signal 120  2060 2560  2060 2465))
-      (pin RoundRect[T]Pad_1950.000000x600.000000_150.571000_um_0.000000_0 8 2475 1905)
-      (pin RoundRect[T]Pad_1950.000000x600.000000_150.571000_um_0.000000_0 7 2475 635)
-      (pin RoundRect[T]Pad_1950.000000x600.000000_150.571000_um_0.000000_0 6 2475 -635)
-      (pin RoundRect[T]Pad_1950.000000x600.000000_150.571000_um_0.000000_0 5 2475 -1905)
-      (pin RoundRect[T]Pad_1950.000000x600.000000_150.571000_um_0.000000_0 4 -2475 -1905)
-      (pin RoundRect[T]Pad_1950.000000x600.000000_150.571000_um_0.000000_0 3 -2475 -635)
-      (pin RoundRect[T]Pad_1950.000000x600.000000_150.571000_um_0.000000_0 2 -2475 635)
-      (pin RoundRect[T]Pad_1950.000000x600.000000_150.571000_um_0.000000_0 1 -2475 1905)
+    (image Capacitor_SMD:C_0603_1608Metric::3
+      (outline (polygon signal 0  -1475 725  1475 725  1475 -725  -1475 -725))
+      (outline (path signal 120  -140.58 -510  140.58 -510))
+      (outline (path signal 120  -140.58 510  140.58 510))
+      (outline (path signal 100  -800 400  800 400  800 -400  -800 -400  -800 400))
+      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 1 -775 0)
+      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 2 775 0)
     )
-    (image Resistor_SMD:R_0603_1608Metric
-      (outline (polygon signal 0  1475 725  1475 -725  -1475 -725  -1475 725))
-      (outline (path signal 100  -800 412.5  -800 -412.5  800 -412.5  800 412.5  -800 412.5))
-      (outline (path signal 120  -237.258 -522.5  237.258 -522.5))
-      (outline (path signal 120  -237.258 522.5  237.258 522.5))
-      (pin RoundRect[T]Pad_800.000000x950.000000_200.761000_um_0.000000_0 2 825 0)
-      (pin RoundRect[T]Pad_800.000000x950.000000_200.761000_um_0.000000_0 1 -825 0)
+    (image "OEM:J_Molex_Header_01x02_VT - 43045-02YY_121314"
+      (outline (polygon signal 0  -4840 6865  4840 6865  4840 -4435  -4840 -4435))
+      (outline (path signal 127  5000 -500  4000 0))
+      (outline (path signal 127  5000 500  5000 -500))
+      (outline (path signal 127  4000 0  5000 500))
+      (outline (path signal 127  3575 -3170  -3575 -3170))
+      (outline (path signal 127  -3575 5600  3575 5600))
+      (outline (path signal 127  5000 -500  4000 0))
+      (outline (path signal 127  5000 500  5000 -500))
+      (outline (path signal 127  4000 0  5000 500))
+      (outline (path signal 127  3575 -3170  -3575 -3170))
+      (outline (path signal 127  3575 5600  3575 -3170))
+      (outline (path signal 127  -3575 -3170  -3575 5600))
+      (outline (path signal 127  -3575 5600  3575 5600))
+      (pin Rect[A]Pad_1520.000000x1520.000000_um 1 0 0)
+      (pin Round[A]Pad_1520.000000_um 2 0 3000)
+      (keepout "" (circle F.Cu 1520 -3000 3940))
+      (keepout "" (circle B.Cu 1520 -3000 3940))
+      (keepout "" (circle F.Cu 1520 3000 3940))
+      (keepout "" (circle B.Cu 1520 3000 3940))
     )
     (image "OEM:U_SPI-IO-Xpndr_MCP23S17-E_SO_SOIC-28"
       (outline (polygon signal 0  5845 -9195  -5845 -9195  -5845 9195  5845 9195))
@@ -397,42 +399,22 @@
       (keepout "" (circle F.Cu 2900 -11650 -6500))
       (keepout "" (circle B.Cu 2900 -11650 -6500))
     )
-    (image OEM:J_Programming_Pin_Header_Keyed
-      (outline (polygon signal 0  4315 -6845  -1765 -6845  -1765 1765  4315 1765))
-      (outline (path signal 100  3810 -6350  -1270 -6350))
-      (outline (path signal 100  3810 1270  3810 -6350))
-      (outline (path signal 100  0 1270  3810 1270))
-      (outline (path signal 100  -1270 -6350  -1270 0))
-      (outline (path signal 100  -1270 0  0 1270))
-      (outline (path signal 120  3920 1380  3920 -6460))
-      (outline (path signal 120  1270 -1270  1270 1380))
-      (outline (path signal 120  1270 1380  3920 1380))
-      (outline (path signal 120  -1380 -6460  3920 -6460))
-      (outline (path signal 120  -1380 -1270  1270 -1270))
-      (outline (path signal 120  -1380 -1270  -1380 -6460))
-      (outline (path signal 120  -1380 0  -1380 1380))
-      (outline (path signal 120  -1380 1380  0 1380))
-      (pin Round[A]Pad_1700.000000_um 5 2540 -5080)
-      (pin Round[A]Pad_1700.000000_um 4 0 -5080)
-      (pin Round[A]Pad_1700.000000_um 3 0 -2540)
-      (pin Round[A]Pad_1700.000000_um 2 2540 0)
-      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 0 0)
-    )
-    (image Capacitor_SMD:C_0603_1608Metric::5
-      (outline (polygon signal 0  1475 -725  -1475 -725  -1475 725  1475 725))
-      (outline (path signal 120  -140.58 510  140.58 510))
-      (outline (path signal 120  -140.58 -510  140.58 -510))
-      (outline (path signal 100  -800 400  800 400  800 -400  -800 -400  -800 400))
-      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 1 -775 0)
-      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 2 775 0)
-    )
-    (image Capacitor_SMD:C_0603_1608Metric::6
-      (outline (polygon signal 0  1475 725  1475 -725  -1475 -725  -1475 725))
-      (outline (path signal 120  -140.58 -510  140.58 -510))
-      (outline (path signal 120  -140.58 510  140.58 510))
-      (outline (path signal 100  -800 400  -800 -400  800 -400  800 400  -800 400))
-      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 1 -775 0)
-      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 2 775 0)
+    (image "Package_TO_SOT_SMD:SOT-23-6"
+      (outline (polygon signal 0  1045 1495  2045 1495  2045 -1495  1045 -1495  1045 -1695
+            -1045 -1695  -1045 -1495  -2045 -1495  -2045 1495  -1045 1495
+            -1045 1695  1045 1695))
+      (outline (path signal 120  -910 1560  910 1560))
+      (outline (path signal 120  -910 1510  -910 1560))
+      (outline (path signal 120  -910 -1560  -910 -1510))
+      (outline (path signal 120  910 1560  910 1510))
+      (outline (path signal 120  910 -1510  910 -1560))
+      (outline (path signal 120  910 -1560  -910 -1560))
+      (pin RoundRect[T]Pad_1325.000000x600.000000_150.571000_um_0.000000_0 1 -1137.5 950)
+      (pin RoundRect[T]Pad_1325.000000x600.000000_150.571000_um_0.000000_0 2 -1137.5 0)
+      (pin RoundRect[T]Pad_1325.000000x600.000000_150.571000_um_0.000000_0 3 -1137.5 -950)
+      (pin RoundRect[T]Pad_1325.000000x600.000000_150.571000_um_0.000000_0 4 1137.5 -950)
+      (pin RoundRect[T]Pad_1325.000000x600.000000_150.571000_um_0.000000_0 5 1137.5 0)
+      (pin RoundRect[T]Pad_1325.000000x600.000000_150.571000_um_0.000000_0 6 1137.5 950)
     )
     (image "Package_TO_SOT_SMD:SOT-23-5"
       (outline (polygon signal 0  1045 395  1045 -395  2045 -395  2045 -1495  1045 -1495
@@ -454,6 +436,11 @@
     (padstack Round[A]Pad_1200.000000_um
       (shape (circle F.Cu 1200))
       (shape (circle B.Cu 1200))
+      (attach off)
+    )
+    (padstack Round[A]Pad_1520.000000_um
+      (shape (circle F.Cu 1520))
+      (shape (circle B.Cu 1520))
       (attach off)
     )
     (padstack Round[A]Pad_1700.000000_um
@@ -536,6 +523,11 @@
       (shape (rect F.Cu -600 -700 600 700))
       (attach off)
     )
+    (padstack Rect[A]Pad_1520.000000x1520.000000_um
+      (shape (rect F.Cu -760 -760 760 760))
+      (shape (rect B.Cu -760 -760 760 760))
+      (attach off)
+    )
     (padstack Rect[A]Pad_1700.000000x1700.000000_um
       (shape (rect F.Cu -850 -850 850 850))
       (shape (rect B.Cu -850 -850 850 850))
@@ -549,35 +541,36 @@
   )
   (network
     (net +3.3V
-      (pins L1-2 U5-1 C13-2 U1-1 U1-15 U1-17 J2-3 C1-1 C2-1 C5-1 C3-1 C4-1)
+      (pins C1-1 J2-3 C2-1 C13-2 L1-2 C5-1 C3-1 U1-1 U1-15 U1-17 C4-1 U5-1)
     )
     (net GND
-      (pins C12-1 C10-2 U5-4 U1-14 U1-16 U1-32 C14-2 C15-2 X1-4 X1-2 C6-2 U2-8 U2-2
-        U3-10 J1-A3 J1-B4 J2-2 C1-2 C9-2 C2-2 C5-2 C3-2 C4-2 C7-1 C8-2 U4-1 U4-4 U4-5)
+      (pins C1-2 J2-2 C9-2 C2-2 U2-2 U2-8 C5-2 C3-2 U1-14 U1-16 U1-32 C10-2 X1-4 X1-2
+        C6-2 C4-2 C7-1 J3-2 U3-10 C8-2 C12-1 C15-2 C14-2 J1-A3 J1-B4 U5-4 U4-1 U4-4
+        U4-5)
     )
     (net /SWDIO
-      (pins U1-23 J2-1)
+      (pins J2-1 U1-23)
     )
     (net /NRST
-      (pins U1-4 J2-4)
+      (pins J2-4 U1-4)
     )
     (net /SWCLK
-      (pins U1-24 J2-5)
+      (pins J2-5 U1-24)
     )
     (net +12V
-      (pins C10-1 U5-3 U5-2 J1-A1 J1-A2 C9-1 U4-2)
+      (pins C9-1 C10-1 J3-1 J1-A1 J1-A2 U5-2 U5-3 U4-2)
     )
     (net "Net-(C12-Pad2)"
-      (pins C12-2 C13-1)
+      (pins C13-1 C12-2)
     )
     (net /CAN_TX
-      (pins U1-22 U2-1)
+      (pins U2-1 U1-22)
     )
     (net +5V
-      (pins C6-1 U2-3 U3-11 J1-B5 C7-2 C8-1 U4-3)
+      (pins U2-3 C6-1 C7-2 U3-11 C8-1 J1-B5 U4-3)
     )
     (net /CAN_RX
-      (pins U1-21 U2-4)
+      (pins U2-4 U1-21)
     )
     (net "unconnected-(U2-SPLIT-Pad5)"
       (pins U2-5)
@@ -589,13 +582,13 @@
       (pins U2-7 R1-1 J1-A4)
     )
     (net "Net-(U5-SW)"
-      (pins L1-1 U5-5 C11-2)
+      (pins L1-1 C11-2 U5-5)
     )
     (net "Net-(U1-PF0-OSC_IN)"
-      (pins U1-2 C14-1 X1-3)
+      (pins U1-2 X1-3 C14-1)
     )
     (net "Net-(U1-PF1-OSC_OUT)"
-      (pins U1-3 C15-1 X1-1)
+      (pins U1-3 X1-1 C15-1)
     )
     (net "unconnected-(U1-(TIM2_ETR{slash}TIM2_CH1{slash}GPIO_EXTI0{slash}ADC2_IN1{slash}ADC1_IN1)PA0*-Pad5)"
       (pins U1-5)
@@ -721,7 +714,7 @@
       (pins U3-28 J1-B9)
     )
     (net "Net-(U5-BST)"
-      (pins U5-6 C11-1)
+      (pins C11-1 U5-6)
     )
     (net /SHDN_IN
       (pins J1-A17 J1-A18)
@@ -766,7 +759,5 @@
     )
   )
   (wiring
-    (wire (path F.Cu 200  87868 -61461.5  87868 -60411.5)(net "Net-(U5-BST)")(type route))
-    (wire (path F.Cu 200  89918 -63511.5  87868 -61461.5)(net "Net-(U5-BST)")(type route))
   )
 )

@@ -1819,6 +1819,12 @@
 		(uuid "db3f772b-ae47-4afc-afda-5d5f7f33a6dd")
 	)
 	(junction
+		(at 177.8 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "33bad13d-c73c-48ae-98d9-56be6c8ef854")
+	)
+	(junction
 		(at 167.64 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1855,16 +1861,20 @@
 		(uuid "a8baf485-6e53-4b05-8fda-3a02b2962208")
 	)
 	(junction
-		(at 177.8 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ac0b9733-00d6-43dd-99c8-b1a51772c538")
-	)
-	(junction
 		(at 148.59 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c2fc53ec-8164-4f32-ba03-11694f57925b")
+	)
+	(wire
+		(pts
+			(xy 194.31 92.71) (xy 187.96 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02b119d7-8c06-43f0-8845-15830fc6d439")
 	)
 	(wire
 		(pts
@@ -1878,13 +1888,13 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 87.63) (xy 177.8 92.71)
+			(xy 180.34 92.71) (xy 177.8 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0d7fedf4-bf01-4a17-a75a-84589ca2240e")
+		(uuid "135bfd1c-2bfa-4be3-adda-a74b17cb542e")
 	)
 	(wire
 		(pts
@@ -1948,16 +1958,6 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 77.47) (xy 177.8 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "53d124a9-188f-47a5-8520-e652142c96e7")
-	)
-	(wire
-		(pts
 			(xy 142.24 100.33) (xy 148.59 100.33)
 		)
 		(stroke
@@ -1985,6 +1985,16 @@
 			(type default)
 		)
 		(uuid "77059b60-fe86-4b7b-8892-703580c3d979")
+	)
+	(wire
+		(pts
+			(xy 194.31 90.17) (xy 194.31 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f26e9c1-1fd6-42fd-9a7b-c7f0c2c9a2de")
 	)
 	(wire
 		(pts
@@ -2171,7 +2181,7 @@
 	)
 	(symbol
 		(lib_id "OEM:F_1.5A_63V_1206")
-		(at 177.8 83.82 0)
+		(at 184.15 92.71 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2182,29 +2192,27 @@
 		(fields_autoplaced yes)
 		(uuid "21c8f839-eed7-479f-9740-ace1186fc382")
 		(property "Reference" "F601"
-			(at 180.34 82.55 0)
+			(at 184.15 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "F_1.5A_63V"
-			(at 180.34 85.09 0)
+			(at 184.15 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
-			(at 176.022 83.82 90)
+			(at 184.15 94.488 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2215,7 +2223,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.littelfuse.com/assetdocs/fuse-466-datasheet?assetguid=dbe9bcd7-6072-4adf-bf5b-d33e52a6b90f"
-			(at 177.8 83.82 0)
+			(at 184.15 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2226,7 +2234,7 @@
 			)
 		)
 		(property "Description" "FUSE BRD MNT 1.5A 63VAC/VDC 1206"
-			(at 177.8 83.82 0)
+			(at 184.15 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2237,7 +2245,7 @@
 			)
 		)
 		(property "MPN" "046601.5NR"
-			(at 177.8 83.82 0)
+			(at 184.15 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2330,84 +2338,6 @@
 		)
 		(pin "1"
 			(uuid "48b2175c-b474-4162-ae28-c25992da84f5")
-		)
-		(instances
-			(project "motherboard-pcie"
-				(path "/8f26d479-2c33-489f-a4df-6bb31c904ceb/49f65041-3556-467e-8e61-372347630a95"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 177.8 77.47 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3b0d3c28-d278-4774-86fe-ab92394eeecf")
-		(property "Reference" "#PWR?"
-			(at 177.8 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 177.8 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 177.8 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 177.8 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 177.8 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "240bc3c2-5998-456e-9c8e-171ca23d6899")
 		)
 		(instances
 			(project "motherboard-pcie"
@@ -2660,6 +2590,84 @@
 			(project "motherboard-pcie"
 				(path "/8f26d479-2c33-489f-a4df-6bb31c904ceb/49f65041-3556-467e-8e61-372347630a95"
 					(reference "L_601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 194.31 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a8c98809-78ab-48f0-b54c-7c4054c08d19")
+		(property "Reference" "#PWR?"
+			(at 194.31 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 194.31 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 194.31 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "738b7cf5-c19a-4e34-adaa-d349aa46339a")
+		)
+		(instances
+			(project "motherboard-pcie"
+				(path "/8f26d479-2c33-489f-a4df-6bb31c904ceb/49f65041-3556-467e-8e61-372347630a95"
+					(reference "#PWR?")
 					(unit 1)
 				)
 			)

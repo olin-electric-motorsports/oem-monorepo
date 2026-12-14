@@ -1552,7 +1552,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+3.3V"
+		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -1577,7 +1577,7 @@
 					)
 				)
 			)
-			(property "Value" "+3.3V"
+			(property "Value" "+3V3"
 				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1609,7 +1609,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1631,7 +1631,7 @@
 					)
 				)
 			)
-			(symbol "+3.3V_0_1"
+			(symbol "+3V3_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -1669,7 +1669,7 @@
 					)
 				)
 			)
-			(symbol "+3.3V_1_1"
+			(symbol "+3V3_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -1888,6 +1888,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 93.98) (xy 184.15 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f1f8a91-e973-4873-bf08-6860bc88e863")
+	)
+	(wire
+		(pts
 			(xy 97.79 93.98) (xy 102.87 93.98)
 		)
 		(stroke
@@ -1938,23 +1948,13 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 81.28) (xy 184.15 83.82)
+			(xy 199.39 91.44) (xy 199.39 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6dd42a2a-0a29-423a-9fb7-6660d35e886c")
-	)
-	(wire
-		(pts
-			(xy 184.15 91.44) (xy 184.15 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74cc7ab4-ba61-4810-b5dc-580c0b95a7c6")
 	)
 	(wire
 		(pts
@@ -1975,6 +1975,16 @@
 			(type default)
 		)
 		(uuid "84fdae8e-6b78-4f79-969d-2c8f7ea80543")
+	)
+	(wire
+		(pts
+			(xy 195.58 93.98) (xy 199.39 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "881fe0b8-24b7-41d3-988a-195ba96d3c0b")
 	)
 	(wire
 		(pts
@@ -2775,7 +2785,7 @@
 	)
 	(symbol
 		(lib_id "OEM:F_1.5A_63V_1206")
-		(at 184.15 87.63 0)
+		(at 191.77 93.98 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2786,29 +2796,27 @@
 		(fields_autoplaced yes)
 		(uuid "8e27c1f2-647d-4dce-b552-cb9192f4fe0a")
 		(property "Reference" "F901"
-			(at 186.69 86.36 0)
+			(at 191.77 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "F_1.5A_63V"
-			(at 186.69 88.9 0)
+			(at 191.77 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
-			(at 182.372 87.63 90)
+			(at 191.77 95.758 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2819,7 +2827,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.littelfuse.com/assetdocs/fuse-466-datasheet?assetguid=dbe9bcd7-6072-4adf-bf5b-d33e52a6b90f"
-			(at 184.15 87.63 0)
+			(at 191.77 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2830,7 +2838,7 @@
 			)
 		)
 		(property "Description" "FUSE BRD MNT 1.5A 63VAC/VDC 1206"
-			(at 184.15 87.63 0)
+			(at 191.77 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2841,7 +2849,7 @@
 			)
 		)
 		(property "MPN" "046601.5NR"
-			(at 184.15 87.63 0)
+			(at 191.77 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2959,8 +2967,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 184.15 81.28 0)
+		(lib_id "power:+3V3")
+		(at 199.39 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2969,9 +2977,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b6e45fc9-0ba6-407d-bdb8-3b846ee5c6d4")
+		(uuid "b4966d63-128b-4475-8d2a-cee679ab596f")
 		(property "Reference" "#PWR?"
-			(at 184.15 85.09 0)
+			(at 199.39 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2981,8 +2989,8 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 184.15 76.2 0)
+		(property "Value" "+3V3"
+			(at 199.39 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2992,7 +3000,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 184.15 81.28 0)
+			(at 199.39 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3003,7 +3011,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.15 81.28 0)
+			(at 199.39 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3013,8 +3021,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 184.15 81.28 0)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 199.39 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3025,7 +3033,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "70a7b404-37ab-4686-b192-09eae3fd2769")
+			(uuid "2947ef45-6a7e-444a-b8d5-4274c00df41f")
 		)
 		(instances
 			(project "motherboard-pcie"

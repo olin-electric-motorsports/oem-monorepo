@@ -1567,7 +1567,7 @@
 	)
 	(rectangle
 		(start 92.075 104.14)
-		(end 154.305 171.45)
+		(end 156.845 171.45)
 		(stroke
 			(width 0)
 			(type default)
@@ -1773,6 +1773,10 @@
 		(uuid "46945fa8-20df-4f10-abc0-edd2bbf95170")
 	)
 	(no_connect
+		(at 139.7 118.11)
+		(uuid "47357452-6aa6-4789-99b7-485117029ced")
+	)
+	(no_connect
 		(at 102.87 82.55)
 		(uuid "47e742b1-6948-454d-b325-44db4a3dea33")
 	)
@@ -1791,10 +1795,6 @@
 	(no_connect
 		(at 139.7 153.67)
 		(uuid "4e2a532d-48d1-4a7f-88e6-c6dba1bca5bc")
-	)
-	(no_connect
-		(at 139.7 156.21)
-		(uuid "4eb96694-93ba-4cfc-9407-1c3f7d65a226")
 	)
 	(no_connect
 		(at 63.5 41.91)
@@ -1897,6 +1897,10 @@
 		(uuid "6fb2ff11-7660-45aa-89f9-19b809f9b5ba")
 	)
 	(no_connect
+		(at 139.7 120.65)
+		(uuid "740c3d4d-c157-483c-bc58-9b5c5240b004")
+	)
+	(no_connect
 		(at 104.14 156.21)
 		(uuid "77a00e1a-5308-41b8-9b96-7eb6205e19f3")
 	)
@@ -1911,6 +1915,10 @@
 	(no_connect
 		(at 66.04 147.32)
 		(uuid "7e28a2ee-b7b9-4b4f-84e2-fef0630fff80")
+	)
+	(no_connect
+		(at 139.7 113.03)
+		(uuid "7f4cc9c6-a32c-418d-bfd7-6e15ade26ab1")
 	)
 	(no_connect
 		(at 138.43 72.39)
@@ -1959,10 +1967,6 @@
 	(no_connect
 		(at 104.14 138.43)
 		(uuid "8cc7e222-8cb3-4da5-901f-2e1314a6eb6b")
-	)
-	(no_connect
-		(at 139.7 166.37)
-		(uuid "8d289d9c-35f3-466d-b518-c229b7278f8b")
 	)
 	(no_connect
 		(at 30.48 137.16)
@@ -2035,6 +2039,10 @@
 	(no_connect
 		(at 138.43 57.15)
 		(uuid "c44c258a-b6c9-48b0-84e8-b23f81a827e2")
+	)
+	(no_connect
+		(at 139.7 123.19)
+		(uuid "c45eb3ed-83c5-476b-8b31-3a81cab1e032")
 	)
 	(no_connect
 		(at 66.04 121.92)
@@ -2177,17 +2185,6 @@
 		)
 		(uuid "0668623b-a032-4f0b-9a19-e2de839aec1c")
 	)
-	(hierarchical_label "IMU_R_3_SIG"
-		(shape input)
-		(at 139.7 125.73 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "078f7e47-7ced-4768-81ce-2262a546331a")
-	)
 	(hierarchical_label "GND"
 		(shape input)
 		(at 205.74 62.23 0)
@@ -2199,9 +2196,9 @@
 		)
 		(uuid "0e034c87-b95e-4925-bdfa-9f8f1b3cb79b")
 	)
-	(hierarchical_label "IMU_R_2_SIG"
+	(hierarchical_label "IMU_R_STA_SIG"
 		(shape input)
-		(at 139.7 120.65 0)
+		(at 139.7 156.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2243,9 +2240,9 @@
 		)
 		(uuid "15644ba8-e416-474a-8fbe-0aafce652825")
 	)
-	(hierarchical_label "IMU_L_2_SIG"
+	(hierarchical_label "IMU_L_STA_SIG"
 		(shape input)
-		(at 139.7 118.11 0)
+		(at 139.7 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2485,17 +2482,6 @@
 		)
 		(uuid "7a41410a-7a93-4ded-b32a-f98bcc89bef7")
 	)
-	(hierarchical_label "IMU_L_3_SIG"
-		(shape input)
-		(at 139.7 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8692e539-6d11-4b1d-b165-d745ec354d1c")
-	)
 	(hierarchical_label "3V3"
 		(shape input)
 		(at 102.87 31.75 180)
@@ -2705,9 +2691,9 @@
 		)
 		(uuid "ee8c7c35-dc34-4bfd-9b1b-00cc822efc36")
 	)
-	(hierarchical_label "IMU_R_1_SIG"
+	(hierarchical_label "IMU_R_STL_SIG"
 		(shape input)
-		(at 139.7 115.57 0)
+		(at 139.7 166.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2738,9 +2724,9 @@
 		)
 		(uuid "ff340b2b-11d8-444a-a186-5c5b247f2547")
 	)
-	(hierarchical_label "IMU_L_1_SIG"
+	(hierarchical_label "IMU_L_STL_SIG"
 		(shape input)
-		(at 139.7 113.03 0)
+		(at 139.7 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)

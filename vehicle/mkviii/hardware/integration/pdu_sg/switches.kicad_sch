@@ -217,17 +217,191 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "OEM:G5Q-1A4-DC5"
+		(symbol "OEM:D_Zener_18V_5W_DO214AA"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Zener_18V_5W"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "OEM:D_Zener_18V_5W_DO214AA - DIOM5336X262N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.mccsemi.com/pdf/Products/SMBJ5338B-SMBJ5388B(SMB).pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "DIODE ZENER 18V 5W DO214AA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "SMBJ5355B-TP"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Zener_18V_5W_DO214AA_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Zener_18V_5W_DO214AA_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "OEM:K_SPST-NO_10A_5V_TH"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "K"
-				(at 8.89 3.81 0)
+				(at 11.43 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -237,8 +411,8 @@
 					(justify left)
 				)
 			)
-			(property "Value" "G5Q-1A4-DC5"
-				(at -10.16 -3.81 0)
+			(property "Value" "K_10A_5V"
+				(at 11.43 1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -248,7 +422,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "footprints:Relay_SPST_OMRON-G5Q-1A4_OEM"
+			(property "Footprint" "OEM:G5Q1A4DC5 (K_SPST-NO_10A_5V_TH - G5Q-1A4-DC5)"
 				(at 11.43 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -260,8 +434,8 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "https://omronfs.omron.com/en_US/ecb/products/pdf/en-g5q.pdf"
-				(at 11.43 -8.89 0)
+			(property "Datasheet" "https://www.mouser.com/datasheet/3/39/1/J155-E1.pdf"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -269,10 +443,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Description" "Relay 12V 10A 5V coil"
+			(property "Description" "RELAY GEN PURPOSE SPST 10A 5V"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -294,7 +467,7 @@
 					)
 				)
 			)
-			(property "MFN" "Omron"
+			(property "ki_keywords" "1P1T 1-Form-A single pole throw NO"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -305,7 +478,7 @@
 					)
 				)
 			)
-			(property "DKPN" "Z3632-ND"
+			(property "ki_fp_filters" "Relay?SPST*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -316,65 +489,10 @@
 					)
 				)
 			)
-			(property "NewDesigns" "YES"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Stocked" "Tray"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Package" "G5Q (Custom)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Style" "THT"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Relay?SPDT?OMRON?G5Q*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "G5Q-1A4-DC5_0_0"
+			(symbol "K_SPST-NO_10A_5V_TH_0_0"
 				(polyline
 					(pts
-						(xy 2.54 3.81) (xy 2.54 5.08)
+						(xy 7.62 5.08) (xy 7.62 2.54) (xy 6.985 3.175) (xy 7.62 3.81)
 					)
 					(stroke
 						(width 0)
@@ -385,10 +503,10 @@
 					)
 				)
 			)
-			(symbol "G5Q-1A4-DC5_0_1"
+			(symbol "K_SPST-NO_10A_5V_TH_0_1"
 				(rectangle
 					(start -10.16 5.08)
-					(end 7.62 -5.08)
+					(end 10.16 -5.08)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -482,58 +600,10 @@
 				)
 				(polyline
 					(pts
-						(xy 0.635 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
 						(xy 1.905 0) (xy 2.54 0)
 					)
 					(stroke
 						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 3.175 3.175) (xy 2.54 3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 5.08 2.54)
-					)
-					(stroke
-						(width 0.508)
 						(type default)
 					)
 					(fill
@@ -552,10 +622,34 @@
 						(type none)
 					)
 				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 3.175 3.81)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 5.08 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 			)
-			(symbol "G5Q-1A4-DC5_1_1"
+			(symbol "K_SPST-NO_10A_5V_TH_1_1"
 				(pin passive line
-					(at -5.08 -7.62 90)
+					(at -5.08 7.62 270)
 					(length 2.54)
 					(name ""
 						(effects
@@ -573,7 +667,7 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 -7.62 90)
+					(at 5.08 -7.62 90)
 					(length 2.54)
 					(name ""
 						(effects
@@ -591,7 +685,7 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 7.62 270)
+					(at 7.62 7.62 270)
 					(length 2.54)
 					(name ""
 						(effects
@@ -609,7 +703,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 7.62 270)
+					(at -5.08 -7.62 90)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1232,624 +1326,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "OEM:SMBJ5355B-TP"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SMBJ5355B-TP"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "footprints:DO-214AA"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.mccsemi.com/pdf/Products/SMBJ5338B-SMBJ5388B(SMB).pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Zener diode 18V 5W 5%"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "SMBJ5355B-TP"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MFN" "Micro Commercial Co"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "DKPN" "SMBJ5355B-TPMSCT-ND"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "NewDesigns" "YES"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Stocked" "Tape"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Package" "DO-214AA"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Style" "SMD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SMBJ5355B-TP_0_1"
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SMBJ5355B-TP_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "OEM:SSM3K333R"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "SSM3K333R"
-				(at 5.08 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "OEM:SOT-23F"
-				(at 5.08 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "${OEM_DIR}/parts/datasheets/toshiba_SSM3K333R.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "N-MOSFET transistor 30V 6A 5V drive"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "SSM3K333R,LF"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MFN" "Toshiba"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "DKPN" "SSM3K333RLFDKR-ND"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Package" "SOT-23"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "NewDesigns" "YES"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Stocked" "Digi-Reel"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Style" "SMD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SSM3K333R_0_1"
-				(polyline
-					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 2.286) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508) (xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27) (xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SSM3K333R_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+5V"
 			(power global)
 			(pin_numbers
@@ -2188,7 +1664,7 @@
 		(uuid "813cb0ce-dd9c-4196-a9bd-5289965f2700")
 	)
 	(junction
-		(at 86.36 81.28)
+		(at 86.36 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a7fc7fb6-9e4c-4f06-a59a-8d3ede695f11")
@@ -2200,7 +1676,7 @@
 		(uuid "c4b4b28c-6859-4e45-8aa2-4801d8220c37")
 	)
 	(junction
-		(at 135.89 81.28)
+		(at 135.89 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c6cf3073-1718-446d-9fce-cf90df95e04c")
@@ -2239,7 +1715,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 81.28) (xy 135.89 93.98)
+			(xy 135.89 78.74) (xy 135.89 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2249,7 +1725,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 81.28) (xy 86.36 81.28)
+			(xy 54.61 78.74) (xy 86.36 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2359,7 +1835,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 81.28) (xy 135.89 81.28)
+			(xy 86.36 78.74) (xy 135.89 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2509,7 +1985,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 81.28) (xy 171.45 81.28)
+			(xy 135.89 78.74) (xy 171.45 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2569,7 +2045,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 81.28) (xy 39.37 81.28)
+			(xy 34.29 76.2) (xy 39.37 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2769,7 +2245,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 81.28) (xy 86.36 92.71)
+			(xy 86.36 78.74) (xy 86.36 92.71)
 		)
 		(stroke
 			(width 0)
@@ -2789,7 +2265,7 @@
 	)
 	(hierarchical_label "12V_COOLING_IN"
 		(shape input)
-		(at 34.29 81.28 180)
+		(at 34.29 76.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2800,7 +2276,7 @@
 	)
 	(hierarchical_label "12V_COOLING_OUT"
 		(shape output)
-		(at 171.45 81.28 0)
+		(at 171.45 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2918,10 +2394,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "024ccbf7-d9b4-4343-a71a-b60a3704c016")
 		(property "Reference" "R52"
-			(at 163.83 115.57 90)
+			(at 163.83 119.888 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2931,7 +2406,7 @@
 			)
 		)
 		(property "Value" "R_1k"
-			(at 163.83 118.11 90)
+			(at 163.83 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2984,17 +2459,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 163.83 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "d0c241c4-6e41-427a-9a82-bdab928d267a")
 		)
@@ -3005,6 +2469,96 @@
 			(project "lv_pdu"
 				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b/274f2a7d-9ef4-4697-bff3-5b66b8c117c6"
 					(reference "R52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OEM:D_Zener_18V_5W_DO214AA")
+		(at 46.99 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0bb7e867-42b2-493e-a067-6ed9b110cfbc")
+		(property "Reference" "D10"
+			(at 46.99 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Zener_18V_5W"
+			(at 46.99 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OEM:D_Zener_18V_5W_DO214AA - DIOM5336X262N"
+			(at 46.99 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mccsemi.com/pdf/Products/SMBJ5338B-SMBJ5388B(SMB).pdf"
+			(at 46.99 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DIODE ZENER 18V 5W DO214AA"
+			(at 46.99 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMBJ5355B-TP"
+			(at 46.99 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "07f018b0-56a0-45e8-a068-914db052f0c3")
+		)
+		(pin "2"
+			(uuid "a88caead-5a90-4079-8a4b-d3c5e3a802bd")
+		)
+		(instances
+			(project "lv_pdu"
+				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b/274f2a7d-9ef4-4697-bff3-5b66b8c117c6"
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -3100,7 +2654,7 @@
 		(dnp no)
 		(uuid "1c818d27-962f-4cbf-a625-a70862e5be41")
 		(property "Reference" "R62"
-			(at 240.03 138.43 90)
+			(at 240.03 134.112 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3110,7 +2664,7 @@
 			)
 		)
 		(property "Value" "R_1k"
-			(at 240.03 135.89 90)
+			(at 240.03 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3163,17 +2717,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 240.03 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "2526a6dd-5e4d-4458-9230-b038b4d25062")
 		)
@@ -3190,162 +2733,6 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:SMBJ5355B-TP")
-		(at 46.99 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2e5a3660-f6f6-49cd-9f99-251871c3430c")
-		(property "Reference" "DI1"
-			(at 46.609 102.6922 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SMBJ5355B-TP"
-			(at 46.609 100.1522 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "OEM:D_Zener_18V_5W_DO214AA - DIOM5336X262N"
-			(at 44.45 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.mccsemi.com/pdf/Products/SMBJ5338B-SMBJ5388B(SMB).pdf"
-			(at 46.99 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 46.99 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFN" "Micro Commercial Co"
-			(at 52.07 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "MPN" "SMBJ5355B-TP"
-			(at 49.53 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "DKPN" "SMBJ5355B-TPMSCT-ND"
-			(at 46.99 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "NewDesigns" "YES"
-			(at 46.99 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stocked" "Tape"
-			(at 46.99 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "DO-214AA"
-			(at 46.99 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Style" "SMD"
-			(at 46.99 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "40984767-dca6-47bf-8175-de7454288740")
-		)
-		(pin "2"
-			(uuid "0cc13dc2-c538-42e1-9e06-76dac2a5be12")
-		)
-		(instances
-			(project "lv_pdu"
-				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b/274f2a7d-9ef4-4697-bff3-5b66b8c117c6"
-					(reference "DI1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "OEM:Q_NMOS_30V_6A_SOT-23F")
 		(at 88.9 110.49 0)
 		(mirror y)
@@ -3356,10 +2743,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3cfbbb44-b7cf-4cc2-b184-f01ed02db9ba")
 		(property "Reference" "Q4"
-			(at 82.55 109.2199 0)
+			(at 83.82 108.585 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3369,8 +2755,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SSM3K333R"
-			(at 82.55 111.7599 0)
+		(property "Value" "SSM3K333R,LF"
+			(at 83.82 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3413,17 +2799,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "package/gullwing"
-			(at 88.9 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "a60c17ee-5e4c-4855-ad49-bbd3eb81bd8a")
 		)
@@ -3454,7 +2829,7 @@
 		(dnp no)
 		(uuid "45df03bc-af50-4150-bc64-80a3f3ac2590")
 		(property "Reference" "R53"
-			(at 240.03 106.68 90)
+			(at 240.03 102.362 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3464,7 +2839,7 @@
 			)
 		)
 		(property "Value" "R_1k"
-			(at 240.03 104.14 90)
+			(at 240.03 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3507,17 +2882,6 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00 (or ERJ-3GEYJ102V)"
-			(at 240.03 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 240.03 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3632,10 +2996,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "55b1ec58-b12e-49a5-9e96-068d67c94df1")
 		(property "Reference" "Q5"
-			(at 142.24 110.4899 0)
+			(at 143.51 109.855 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3645,8 +3008,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SSM3K333R"
-			(at 142.24 113.0299 0)
+		(property "Value" "SSM3K333R,LF"
+			(at 143.51 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3679,17 +3042,6 @@
 			)
 		)
 		(property "Description" "MOSFET N CH 30V 6A 2-3Z1A"
-			(at 148.59 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "package/gullwing"
 			(at 148.59 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3979,7 +3331,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:G5Q-1A4-DC5")
+		(lib_id "OEM:K_SPST-NO_10A_5V_TH")
 		(at 46.99 83.82 90)
 		(unit 1)
 		(body_style 1)
@@ -3990,26 +3342,28 @@
 		(dnp no)
 		(uuid "696298d6-255d-43b2-b0bd-962c4028ca75")
 		(property "Reference" "K1"
-			(at 46.99 73.025 90)
+			(at 43.18 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "G5Q-1A4-DC5"
-			(at 46.99 75.057 90)
+		(property "Value" "K_10A_5V"
+			(at 45.72 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "OEM:G5Q1A4DC24 (K_SPST-NO_10A_12V_TH - G5Q-1A4-DC12)"
+		(property "Footprint" "OEM:G5Q1A4DC5 (K_SPST-NO_10A_5V_TH - G5Q-1A4-DC5)"
 			(at 48.26 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4021,19 +3375,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://omronfs.omron.com/en_US/ecb/products/pdf/en-g5q.pdf"
-			(at 55.88 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/39/1/J155-E1.pdf"
 			(at 46.99 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -4044,73 +3386,18 @@
 				)
 			)
 		)
-		(property "MFN" "Omron"
-			(at 33.02 62.23 0)
+		(property "Description" "RELAY GEN PURPOSE SPST 10A 5V"
+			(at 46.99 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "MPN" "G5Q-1A4 DC5"
-			(at 35.56 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "DKPN" "Z3632-ND"
-			(at 46.99 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "NewDesigns" "YES"
-			(at 46.99 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stocked" "Tray"
-			(at 46.99 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "G5Q (Custom)"
-			(at 46.99 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Style" "THT"
 			(at 46.99 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -4152,28 +3439,25 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7035e4d1-41cd-4a27-8165-bc9ac0c2fda3")
 		(property "Reference" "R47"
-			(at 88.9 95.2499 0)
+			(at 88.392 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "R_1k"
-			(at 88.9 97.7899 0)
+			(at 86.36 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -4220,17 +3504,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 86.36 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "524f4bfd-8569-4e7a-a611-6138495909fc")
 		)
@@ -4256,10 +3529,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "713b74fa-bcff-4a40-ba0d-85636938ba5e")
 		(property "Reference" "R49"
-			(at 104.14 114.3 90)
+			(at 104.14 118.618 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4269,7 +3541,7 @@
 			)
 		)
 		(property "Value" "R_1k"
-			(at 104.14 116.84 90)
+			(at 104.14 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4312,17 +3584,6 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00 (or ERJ-3GEYJ102V)"
-			(at 104.14 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 104.14 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -5266,10 +4527,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9408b9ca-690a-4a8f-a7de-aac88b65a234")
 		(property "Reference" "Q6"
-			(at 215.9 90.1699 0)
+			(at 217.17 89.535 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5279,8 +4539,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SSM3K333R"
-			(at 215.9 92.7099 0)
+		(property "Value" "SSM3K333R,LF"
+			(at 217.17 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5313,17 +4573,6 @@
 			)
 		)
 		(property "Description" "MOSFET N CH 30V 6A 2-3Z1A"
-			(at 222.25 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "package/gullwing"
 			(at 222.25 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -5622,28 +4871,25 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b7ba3c52-4d7d-460d-9dd4-d83c76c7251b")
 		(property "Reference" "R63"
-			(at 143.51 96.5199 0)
+			(at 143.002 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "R_1k"
-			(at 143.51 99.0599 0)
+			(at 140.97 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -5690,17 +4936,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 140.97 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "5ec3b1c9-c6f1-4a2e-9863-303db30a9864")
 		)
@@ -5726,28 +4961,25 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c06aeb8b-bd75-45d1-8a28-4ba9f7b520c8")
 		(property "Reference" "R48"
-			(at 100.33 95.2499 0)
+			(at 99.822 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "R_1k"
-			(at 100.33 97.7899 0)
+			(at 97.79 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -5784,17 +5016,6 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00 (or ERJ-3GEYJ102V)"
-			(at 97.79 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 97.79 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -6167,7 +5388,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:SSM3K333R")
+		(lib_id "OEM:Q_NMOS_30V_6A_SOT-23F")
 		(at 62.23 93.98 0)
 		(mirror y)
 		(unit 1)
@@ -6179,7 +5400,7 @@
 		(dnp no)
 		(uuid "ed791528-31b3-4080-b1fe-01c655747cbc")
 		(property "Reference" "Q8"
-			(at 66.802 96.266 0)
+			(at 57.15 92.075 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6189,8 +5410,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SSM3K333R"
-			(at 72.898 98.806 0)
+		(property "Value" "SSM3K333R,LF"
+			(at 57.15 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6201,20 +5422,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
-			(at 57.15 95.885 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "${OEM_DIR}/parts/datasheets/toshiba_SSM3K333R.pdf"
-			(at 57.15 92.075 0)
+			(at 57.15 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6222,10 +5430,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/105/1/6D62190F2E76D58532DB25403AB4F650F25B6580F37A84A2AFAB7A89D257D933.pdf"
 			(at 62.23 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -6236,84 +5443,7 @@
 				)
 			)
 		)
-		(property "MFN" "Toshiba"
-			(at 49.53 84.455 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "MPN" "SSM3K333R,LF"
-			(at 52.07 86.995 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "DKPN" "SSM3K333RLFDKR-ND"
-			(at 62.23 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "SOT-23"
-			(at 62.23 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "NewDesigns" "YES"
-			(at 62.23 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stocked" "Digi-Reel"
-			(at 62.23 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Style" "SMD"
-			(at 62.23 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "package/gullwing"
+		(property "Description" "MOSFET N CH 30V 6A 2-3Z1A"
 			(at 62.23 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -6355,25 +5485,23 @@
 		(dnp no)
 		(uuid "efeae8d0-e713-469c-bd35-dae06c3cc2a4")
 		(property "Reference" "R50"
-			(at 133.35 96.5199 0)
+			(at 133.858 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "R_1k"
-			(at 133.35 99.0599 0)
+			(at 135.89 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -6420,17 +5548,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 135.89 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "f6821012-faa4-4841-a824-4a8c0d8f5f4a")
 		)
@@ -6457,10 +5574,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f041f345-49de-4853-ab81-f42f29ea50f5")
 		(property "Reference" "Q7"
-			(at 215.9 121.9199 0)
+			(at 217.17 121.285 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6470,8 +5586,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SSM3K333R"
-			(at 215.9 124.4599 0)
+		(property "Value" "SSM3K333R,LF"
+			(at 217.17 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6504,17 +5620,6 @@
 			)
 		)
 		(property "Description" "MOSFET N CH 30V 6A 2-3Z1A"
-			(at 222.25 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "package/gullwing"
 			(at 222.25 123.19 0)
 			(hide yes)
 			(show_name no)

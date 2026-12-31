@@ -5,7 +5,7 @@
 	(uuid "7071792e-f38f-442b-9439-3688340c5528")
 	(paper "A4")
 	(lib_symbols
-		(symbol "OEM:C_0.1uF_0-20V_0603"
+		(symbol "OEM:C_0.1uF_20-100V_0603"
 			(pin_numbers
 				(hide yes)
 			)
@@ -50,7 +50,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.mouser.com/datasheet/3/72/1/KEM_C1005_Y5V_SMD.pdf"
+			(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/658/CL10B104KB8NNWC_Spec.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -61,7 +61,7 @@
 					)
 				)
 			)
-			(property "Description" "CAP CER 0.1UF 16V Y5V 0603"
+			(property "Description" "CAP CER 0.1UF 50V X7R 0603"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -72,7 +72,7 @@
 					)
 				)
 			)
-			(property "MPN" "C0603C104Z4VACTU"
+			(property "MPN" "CL10B104KB8NNWC"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -105,7 +105,7 @@
 					)
 				)
 			)
-			(symbol "C_0.1uF_0-20V_0603_0_1"
+			(symbol "C_0.1uF_20-100V_0603_0_1"
 				(polyline
 					(pts
 						(xy -2.032 0.762) (xy 2.032 0.762)
@@ -131,7 +131,7 @@
 					)
 				)
 			)
-			(symbol "C_0.1uF_0-20V_0603_1_1"
+			(symbol "C_0.1uF_20-100V_0603_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 2.794)
@@ -503,7 +503,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "OEM:D_LED_Red_0805"
+		(symbol "OEM:D_LED_Green_0805"
 			(pin_numbers
 				(hide yes)
 			)
@@ -526,7 +526,7 @@
 					)
 				)
 			)
-			(property "Value" "D_Red_LED"
+			(property "Value" "D_Green_LED"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -547,7 +547,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C171KRKT.pdf"
+			(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C170KGKT.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -558,7 +558,7 @@
 					)
 				)
 			)
-			(property "Description" "LED RED CLEAR SMD"
+			(property "Description" "LED GREEN CLEAR SMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -569,7 +569,7 @@
 					)
 				)
 			)
-			(property "MPN" "LTST-C171KRKT"
+			(property "MPN" "LTST-C170KGKT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -613,7 +613,7 @@
 					)
 				)
 			)
-			(symbol "D_LED_Red_0805_0_1"
+			(symbol "D_LED_Green_0805_0_1"
 				(polyline
 					(pts
 						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
@@ -675,7 +675,7 @@
 					)
 				)
 			)
-			(symbol "D_LED_Red_0805_1_1"
+			(symbol "D_LED_Green_0805_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -2048,7 +2048,7 @@
 		(dnp no)
 		(uuid "2233fe8f-09d5-4fca-82cd-21dd5f7cc218")
 		(property "Reference" "C16"
-			(at 180.34 113.0299 0)
+			(at 183.515 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2059,7 +2059,7 @@
 			)
 		)
 		(property "Value" "C_22uF"
-			(at 180.34 115.5699 0)
+			(at 183.515 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2069,7 +2069,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 183.1848 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2113,17 +2113,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 184.15 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "7b6c55ee-235a-4ee3-9058-8900771ca612")
 		)
@@ -2134,6 +2123,84 @@
 			(project "lv_pdu"
 				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b/b38d43ea-a7cc-4608-a8cd-81bb88a8718a/184aa046-f559-410e-abf5-8a6622e1d918"
 					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 189.23 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "24c3dc90-6ee0-4d9f-ba25-953a147531ee")
+		(property "Reference" "#PWR053"
+			(at 189.23 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 189.23 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 189.23 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3d8bbd53-1319-47ae-bbbc-9cd72d168d6f")
+		)
+		(instances
+			(project "lv_pdu"
+				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b/b38d43ea-a7cc-4608-a8cd-81bb88a8718a/184aa046-f559-410e-abf5-8a6622e1d918"
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -2253,10 +2320,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2b961be6-7701-43f0-b522-c1002a35521d")
 		(property "Reference" "C17"
-			(at 102.87 104.1399 0)
+			(at 99.695 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2267,7 +2333,7 @@
 			)
 		)
 		(property "Value" "C_10uF"
-			(at 102.87 106.6799 0)
+			(at 99.695 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2311,17 +2377,6 @@
 			)
 		)
 		(property "MPN" "GRM188D71A106KA73D"
-			(at 99.06 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 99.06 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2670,84 +2725,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 208.28 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "77b87909-0d92-4abe-8d1f-e218e3483e6c")
-		(property "Reference" "#PWR056"
-			(at 208.28 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 208.28 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "OEM:D_0805_2012Metric"
-			(at 208.28 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 208.28 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6146e601-5720-4254-b05e-28eb9912de65")
-		)
-		(instances
-			(project "lv_pdu"
-				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b/b38d43ea-a7cc-4608-a8cd-81bb88a8718a/184aa046-f559-410e-abf5-8a6622e1d918"
-					(reference "#PWR056")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "OEM_mkvii:TP_Hook_SMD")
 		(at 209.55 102.87 270)
 		(unit 1)
@@ -3053,7 +3030,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:D_LED_Red_0805")
+		(lib_id "OEM:D_LED_Green_0805")
 		(at 208.28 116.84 90)
 		(unit 1)
 		(body_style 1)
@@ -3062,28 +3039,25 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b98e7f52-fab9-4f12-b1cb-39cef8447b93")
 		(property "Reference" "D12"
-			(at 212.09 117.1574 90)
+			(at 205.74 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "Green_LED"
-			(at 212.09 119.6974 90)
+		(property "Value" "D_Green_LED"
+			(at 210.82 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
@@ -3097,7 +3071,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C171KRKT.pdf"
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C170KGKT.pdf"
 			(at 208.28 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -3108,7 +3082,7 @@
 				)
 			)
 		)
-		(property "Description" "LED RED CLEAR SMD"
+		(property "Description" "LED GREEN CLEAR SMD"
 			(at 208.28 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -3130,18 +3104,7 @@
 				)
 			)
 		)
-		(property "MPN" "LTST-C171KRKT"
-			(at 208.28 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "LTST-C170KGKT"
 			(at 208.28 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -3168,84 +3131,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 189.23 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c10ba140-0ab5-4654-92ab-ded3dd063542")
-		(property "Reference" "#PWR053"
-			(at 189.23 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 189.23 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "OEM:C_0603_1608Metric"
-			(at 189.23 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 189.23 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 189.23 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "754dd739-d1d2-4a11-a039-4526bd9e6220")
-		)
-		(instances
-			(project "lv_pdu"
-				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b/b38d43ea-a7cc-4608-a8cd-81bb88a8718a/184aa046-f559-410e-abf5-8a6622e1d918"
-					(reference "#PWR053")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "OEM:C_22uF_20-100V_1206")
 		(at 194.31 114.3 0)
 		(unit 1)
@@ -3255,10 +3140,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "da3ecd40-28aa-4524-b6e3-caa67f090c29")
 		(property "Reference" "C32"
-			(at 198.12 113.0299 0)
+			(at 194.945 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3269,7 +3153,7 @@
 			)
 		)
 		(property "Value" "C_22uF"
-			(at 198.12 115.5699 0)
+			(at 194.945 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3279,7 +3163,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 195.2752 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -3323,17 +3207,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 194.31 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "e65a3aaf-eb70-4597-b7ab-da4eb65e344f")
 		)
@@ -3350,7 +3223,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:C_0.1uF_0-20V_0603")
+		(lib_id "OEM:C_0.1uF_20-100V_0603")
 		(at 153.67 91.44 90)
 		(unit 1)
 		(body_style 1)
@@ -3359,7 +3232,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "de6506a2-acc0-402f-ac8f-69fe9ae3abb5")
 		(property "Reference" "C33"
 			(at 153.67 83.82 90)
@@ -3372,13 +3244,14 @@
 			)
 		)
 		(property "Value" "C_0.1uF"
-			(at 153.67 86.36 90)
+			(at 156.21 90.805 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -3392,7 +3265,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/72/1/KEM_C1005_Y5V_SMD.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/658/CL10B104KB8NNWC_Spec.pdf"
 			(at 153.67 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3403,7 +3276,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 16V Y5V 0603"
+		(property "Description" "CAP CER 0.1UF 50V X7R 0603"
 			(at 153.67 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3414,18 +3287,7 @@
 				)
 			)
 		)
-		(property "MPN" "C0603C104Z4VACTU"
-			(at 153.67 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "CL10B104KB8NNWC"
 			(at 153.67 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3446,6 +3308,84 @@
 			(project "lv_pdu"
 				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b/b38d43ea-a7cc-4608-a8cd-81bb88a8718a/184aa046-f559-410e-abf5-8a6622e1d918"
 					(reference "C33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 208.28 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fdb0e65f-3175-4f71-babf-ee5eec740165")
+		(property "Reference" "#PWR056"
+			(at 208.28 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 208.28 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 208.28 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "81d62a99-cea0-4322-8651-2da49c77cec4")
+		)
+		(instances
+			(project "lv_pdu"
+				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b/b38d43ea-a7cc-4608-a8cd-81bb88a8718a/184aa046-f559-410e-abf5-8a6622e1d918"
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)

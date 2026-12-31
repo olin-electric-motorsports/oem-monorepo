@@ -404,218 +404,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "OEM:D_LED_Red_0805"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_Red_LED"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Diode_SMD:D_0805_2012Metric"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C171KRKT.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "LED RED CLEAR SMD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "LTST-C171KRKT"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=K 2=A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "LED diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_LED_Red_0805_0_1"
-				(polyline
-					(pts
-						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_LED_Red_0805_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "OEM:J_Ampseal_08_RA"
 			(pin_names
 				(offset 1.016)
@@ -1934,7 +1722,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "OEM:J_DSub-9"
+		(symbol "OEM:J_DE-9_RA"
 			(pin_names
 				(offset 1.016)
 			)
@@ -1954,7 +1742,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "J_DSub-9"
+			(property "Value" "J_DE-9"
 				(at -5.08 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1965,7 +1753,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "OEM:TE_5745781-4"
+			(property "Footprint" "OEM:J_DE-9_RA"
 				(at -8.89 13.97 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2012,7 +1800,7 @@
 					(justify left bottom)
 				)
 			)
-			(symbol "J_DSub-9_0_0"
+			(symbol "J_DE-9_RA_0_0"
 				(rectangle
 					(start -5.08 -7.62)
 					(end 5.08 7.62)
@@ -3745,6 +3533,10 @@
 	(no_connect
 		(at 44.45 114.3)
 		(uuid "ee2f1b36-ffaa-4eb7-b69d-d52998f03124")
+	)
+	(no_connect
+		(at 81.28 121.92)
+		(uuid "ee96d82d-0674-42a2-8461-caf37b5b2973")
 	)
 	(no_connect
 		(at 44.45 106.68)
@@ -6633,84 +6425,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 254 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "28491788-a209-4d26-8924-c6b9fff02ea6")
-		(property "Reference" "#PWR065"
-			(at 254 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 254 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "OEM:R_0603_1608Metric"
-			(at 254 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 254 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 254 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f3fe0a16-9f4b-4202-a9e2-0e55d2c1d903")
-		)
-		(instances
-			(project "lv_pdu"
-				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b"
-					(reference "#PWR065")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 34.29 209.55 0)
 		(unit 1)
@@ -7061,6 +6775,84 @@
 			(project "lv_pdu"
 				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b"
 					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 254 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "62e90069-7c8e-48f8-8ea1-2e50af556b00")
+		(property "Reference" "#PWR065"
+			(at 254 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 254 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 254 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 254 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "897ce783-3a2a-49a7-b046-941c64c72a41")
+		)
+		(instances
+			(project "lv_pdu"
+				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b"
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -7428,7 +7220,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:J_DSub-9")
+		(lib_id "OEM:J_DE-9_RA")
 		(at 203.2 130.81 0)
 		(unit 1)
 		(body_style 1)
@@ -7437,7 +7229,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "73023e90-b178-4ee3-bbcd-fb31c3a31e62")
 		(property "Reference" "J2"
 			(at 203.2 118.11 0)
@@ -7449,14 +7240,15 @@
 				)
 			)
 		)
-		(property "Value" "J_DSub-9"
-			(at 203.2 120.65 0)
+		(property "Value" "J_DE-9"
+			(at 198.12 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "OEM:J_DE-9_RA"
@@ -8560,7 +8352,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9cc7b37a-8f02-4f4d-a4c5-4468a3103360")
 		(property "Reference" "R17"
 			(at 256.54 93.9799 0)
@@ -8574,7 +8365,7 @@
 			)
 		)
 		(property "Value" "R_12k"
-			(at 256.54 96.5199 0)
+			(at 256.54 96.266 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8618,17 +8409,6 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT12K0"
-			(at 254 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 254 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -9451,7 +9231,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:D_LED_Red_0805")
+		(lib_id "OEM:D_LED_Green_0805")
 		(at 146.05 48.26 90)
 		(unit 1)
 		(body_style 1)
@@ -9460,7 +9240,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f5d19ceb-5cb5-4a44-8a13-2745db5d609d")
 		(property "Reference" "D2"
 			(at 149.86 48.5774 90)
@@ -9473,15 +9252,14 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Red_LED"
-			(at 149.86 51.1174 90)
+		(property "Value" "D_Green_LED"
+			(at 148.59 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
@@ -9495,7 +9273,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C171KRKT.pdf"
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C170KGKT.pdf"
 			(at 146.05 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9506,7 +9284,7 @@
 				)
 			)
 		)
-		(property "Description" "LED RED CLEAR SMD"
+		(property "Description" "LED GREEN CLEAR SMD"
 			(at 146.05 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9528,18 +9306,7 @@
 				)
 			)
 		)
-		(property "MPN" "LTST-C171KRKT"
-			(at 146.05 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "LTST-C170KGKT"
 			(at 146.05 48.26 0)
 			(hide yes)
 			(show_name no)

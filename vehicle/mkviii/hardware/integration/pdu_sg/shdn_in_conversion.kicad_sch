@@ -1657,16 +1657,6 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 115.57) (xy 82.55 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a16e9dbd-a66e-4ffe-969b-4955ba35a545")
-	)
-	(wire
-		(pts
 			(xy 227.33 99.06) (xy 227.33 100.33)
 		)
 		(stroke
@@ -1804,6 +1794,16 @@
 			(type default)
 		)
 		(uuid "c6a6b945-3903-460a-9ed1-857c2a674cad")
+	)
+	(wire
+		(pts
+			(xy 82.55 115.57) (xy 82.55 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7f8e52f-4e8c-48b9-bd3b-bf4c9d9c1143")
 	)
 	(wire
 		(pts
@@ -2314,7 +2314,7 @@
 		(dnp no)
 		(uuid "3258a7a3-3484-4e95-b87f-b581d210c2e0")
 		(property "Reference" "D31"
-			(at 77.47 123.19 0)
+			(at 77.47 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2323,8 +2323,8 @@
 				)
 			)
 		)
-		(property "Value" "Blue_LED"
-			(at 77.47 120.65 0)
+		(property "Value" "D_Blue_LED"
+			(at 77.47 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2388,17 +2388,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 77.47 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "857cabab-d5df-4398-bca6-9af788f9891f")
 		)
@@ -2417,6 +2406,7 @@
 	(symbol
 		(lib_id "OEM:R_100k_0.1W_0603")
 		(at 157.48 111.76 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2424,10 +2414,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "33c06c96-8f5b-4788-af4e-2c9cfe39d790")
 		(property "Reference" "R41"
-			(at 160.02 110.4899 0)
+			(at 154.94 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2438,7 +2427,7 @@
 			)
 		)
 		(property "Value" "R_100k"
-			(at 160.02 113.0299 0)
+			(at 154.94 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2449,7 +2438,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 155.702 111.76 90)
+			(at 159.258 111.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2521,6 +2510,7 @@
 	(symbol
 		(lib_id "OEM:R_100k_0.1W_0603")
 		(at 71.12 111.76 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2528,10 +2518,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "43bcd067-a6fa-46e7-b152-e291c55034e9")
 		(property "Reference" "R38"
-			(at 73.66 110.4899 0)
+			(at 68.58 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2542,7 +2531,7 @@
 			)
 		)
 		(property "Value" "R_100k"
-			(at 73.66 113.0299 0)
+			(at 68.58 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2553,7 +2542,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 69.342 111.76 90)
+			(at 72.898 111.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2729,6 +2718,7 @@
 	(symbol
 		(lib_id "OEM:R_100k_0.1W_0603")
 		(at 240.03 111.76 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2736,10 +2726,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "589825d7-6807-4bd3-a89e-7dad24d02b74")
 		(property "Reference" "R44"
-			(at 242.57 110.4899 0)
+			(at 237.49 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2750,7 +2739,7 @@
 			)
 		)
 		(property "Value" "R_100k"
-			(at 242.57 113.0299 0)
+			(at 237.49 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2761,7 +2750,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 238.252 111.76 90)
+			(at 241.808 111.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3187,7 +3176,7 @@
 		(dnp no)
 		(uuid "be08aa94-a9ec-4c10-b8ab-db755b7ac142")
 		(property "Reference" "D33"
-			(at 246.38 123.19 0)
+			(at 246.38 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3196,8 +3185,8 @@
 				)
 			)
 		)
-		(property "Value" "Blue_LED"
-			(at 246.38 120.65 0)
+		(property "Value" "D_Blue_LED"
+			(at 246.38 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3251,17 +3240,6 @@
 			)
 		)
 		(property "MPN" "LTST-C171TBKT"
-			(at 246.38 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 246.38 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -3559,7 +3537,7 @@
 		(dnp no)
 		(uuid "d0c8595e-9ee7-481a-a5bd-0a3c5c49f504")
 		(property "Reference" "D32"
-			(at 163.83 123.19 0)
+			(at 163.83 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3568,8 +3546,8 @@
 				)
 			)
 		)
-		(property "Value" "Blue_LED"
-			(at 163.83 120.65 0)
+		(property "Value" "D_Blue_LED"
+			(at 163.83 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3623,17 +3601,6 @@
 			)
 		)
 		(property "MPN" "LTST-C171TBKT"
-			(at 163.83 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 163.83 116.84 0)
 			(hide yes)
 			(show_name no)

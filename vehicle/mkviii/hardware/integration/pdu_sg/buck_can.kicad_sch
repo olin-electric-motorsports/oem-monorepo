@@ -503,7 +503,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "OEM:D_LED_Green_0805"
+		(symbol "OEM:D_LED_White_0805"
 			(pin_numbers
 				(hide yes)
 			)
@@ -526,7 +526,7 @@
 					)
 				)
 			)
-			(property "Value" "D_Green_LED"
+			(property "Value" "LED"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -547,7 +547,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C170KGKT.pdf"
+			(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -558,7 +558,7 @@
 					)
 				)
 			)
-			(property "Description" "LED GREEN CLEAR SMD"
+			(property "Description" "LED WHITE DIFFUSED 0805 SMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -569,7 +569,7 @@
 					)
 				)
 			)
-			(property "MPN" "LTST-C170KGKT"
+			(property "MPN" "QBLP631-IW"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -613,7 +613,7 @@
 					)
 				)
 			)
-			(symbol "D_LED_Green_0805_0_1"
+			(symbol "D_LED_White_0805_0_1"
 				(polyline
 					(pts
 						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
@@ -675,7 +675,7 @@
 					)
 				)
 			)
-			(symbol "D_LED_Green_0805_1_1"
+			(symbol "D_LED_White_0805_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -964,7 +964,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "OEM:R_200_0.1W_0603"
+		(symbol "OEM:R_100_0.1W_0603"
 			(pin_numbers
 				(hide yes)
 			)
@@ -986,7 +986,7 @@
 					)
 				)
 			)
-			(property "Value" "R_200"
+			(property "Value" "R_100"
 				(at 0 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1007,7 +1007,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.mouser.com/datasheet/3/317/1/ASC_WR.pdf"
+			(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1018,7 +1018,7 @@
 					)
 				)
 			)
-			(property "Description" "RES 200 OHM 1% 1/10W 0603"
+			(property "Description" "RES 100 OHM 1% 1/10W 0603"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1029,7 +1029,7 @@
 					)
 				)
 			)
-			(property "MPN" "WR06X2000FTL"
+			(property "MPN" "RMCF0603FT100R"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1062,7 +1062,7 @@
 					)
 				)
 			)
-			(symbol "R_200_0.1W_0603_0_1"
+			(symbol "R_100_0.1W_0603_0_1"
 				(rectangle
 					(start -1.016 -2.54)
 					(end 1.016 2.54)
@@ -1075,7 +1075,7 @@
 					)
 				)
 			)
-			(symbol "R_200_0.1W_0603_1_1"
+			(symbol "R_100_0.1W_0603_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -2207,7 +2207,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:R_200_0.1W_0603")
+		(lib_id "OEM:R_100_0.1W_0603")
 		(at 208.28 109.22 0)
 		(unit 1)
 		(body_style 1)
@@ -2216,28 +2216,25 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "260be8b1-bd23-4b8d-8895-d093ee3da81d")
 		(property "Reference" "R11"
-			(at 210.82 107.9499 0)
+			(at 210.312 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "R_200"
-			(at 210.82 110.4899 0)
+		(property "Value" "R_100"
+			(at 208.28 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -2251,7 +2248,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/317/1/ASC_WR.pdf"
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf"
 			(at 208.28 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -2262,7 +2259,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 200 OHM 1% 1/10W 0603"
+		(property "Description" "RES 100 OHM 1% 1/10W 0603"
 			(at 208.28 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -2273,18 +2270,7 @@
 				)
 			)
 		)
-		(property "MPN" "WR06X2000FTL"
-			(at 208.28 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "RMCF0603FT100R"
 			(at 208.28 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -3030,7 +3016,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:D_LED_Green_0805")
+		(lib_id "OEM:D_LED_White_0805")
 		(at 208.28 116.84 90)
 		(unit 1)
 		(body_style 1)
@@ -3050,7 +3036,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Green_LED"
+		(property "Value" "LED"
 			(at 210.82 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3071,7 +3057,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C170KGKT.pdf"
+		(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
 			(at 208.28 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -3082,7 +3068,7 @@
 				)
 			)
 		)
-		(property "Description" "LED GREEN CLEAR SMD"
+		(property "Description" "LED WHITE DIFFUSED 0805 SMD"
 			(at 208.28 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -3104,7 +3090,7 @@
 				)
 			)
 		)
-		(property "MPN" "LTST-C170KGKT"
+		(property "MPN" "QBLP631-IW"
 			(at 208.28 116.84 0)
 			(hide yes)
 			(show_name no)

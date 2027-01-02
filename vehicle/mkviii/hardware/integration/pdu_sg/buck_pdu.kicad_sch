@@ -503,7 +503,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "OEM:D_LED_Green_0805"
+		(symbol "OEM:D_LED_White_0805"
 			(pin_numbers
 				(hide yes)
 			)
@@ -526,7 +526,7 @@
 					)
 				)
 			)
-			(property "Value" "D_Green_LED"
+			(property "Value" "LED"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -547,7 +547,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C170KGKT.pdf"
+			(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -558,7 +558,7 @@
 					)
 				)
 			)
-			(property "Description" "LED GREEN CLEAR SMD"
+			(property "Description" "LED WHITE DIFFUSED 0805 SMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -569,7 +569,7 @@
 					)
 				)
 			)
-			(property "MPN" "LTST-C170KGKT"
+			(property "MPN" "QBLP631-IW"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -613,7 +613,7 @@
 					)
 				)
 			)
-			(symbol "D_LED_Green_0805_0_1"
+			(symbol "D_LED_White_0805_0_1"
 				(polyline
 					(pts
 						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
@@ -675,7 +675,7 @@
 					)
 				)
 			)
-			(symbol "D_LED_Green_0805_1_1"
+			(symbol "D_LED_White_0805_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -904,7 +904,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "OEM:R_60.4_0.1W_0603"
+		(symbol "OEM:R_100_0.1W_0603"
 			(pin_numbers
 				(hide yes)
 			)
@@ -926,7 +926,7 @@
 					)
 				)
 			)
-			(property "Value" "R_60.4"
+			(property "Value" "R_100"
 				(at 0 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -958,7 +958,7 @@
 					)
 				)
 			)
-			(property "Description" "RES 60.4 OHM 1% 1/10W 0603"
+			(property "Description" "RES 100 OHM 1% 1/10W 0603"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -969,7 +969,7 @@
 					)
 				)
 			)
-			(property "MPN" "RMCF0603FT60R4"
+			(property "MPN" "RMCF0603FT100R"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1002,7 +1002,7 @@
 					)
 				)
 			)
-			(symbol "R_60.4_0.1W_0603_0_1"
+			(symbol "R_100_0.1W_0603_0_1"
 				(rectangle
 					(start -1.016 -2.54)
 					(end 1.016 2.54)
@@ -1015,7 +1015,7 @@
 					)
 				)
 			)
-			(symbol "R_60.4_0.1W_0603_1_1"
+			(symbol "R_100_0.1W_0603_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -2184,7 +2184,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:D_LED_Green_0805")
+		(lib_id "OEM:D_LED_White_0805")
 		(at 209.55 106.68 90)
 		(unit 1)
 		(body_style 1)
@@ -2193,28 +2193,25 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "625a5e5f-f6d6-4f89-83d5-02a60baa6375")
 		(property "Reference" "D14"
-			(at 213.36 106.9974 90)
+			(at 207.01 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "Green_LED"
-			(at 213.36 109.5374 90)
+		(property "Value" "LED"
+			(at 212.09 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
@@ -2228,7 +2225,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C170KGKT.pdf"
+		(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
 			(at 209.55 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2239,7 +2236,7 @@
 				)
 			)
 		)
-		(property "Description" "LED GREEN CLEAR SMD"
+		(property "Description" "LED WHITE DIFFUSED 0805 SMD"
 			(at 209.55 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2261,18 +2258,7 @@
 				)
 			)
 		)
-		(property "MPN" "LTST-C170KGKT"
-			(at 209.55 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "QBLP631-IW"
 			(at 209.55 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2559,7 +2545,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:R_60.4_0.1W_0603")
+		(lib_id "OEM:R_100_0.1W_0603")
 		(at 209.55 99.06 0)
 		(unit 1)
 		(body_style 1)
@@ -2568,28 +2554,25 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8122ef28-8bd8-4265-94fa-cf9480988721")
 		(property "Reference" "R13"
-			(at 212.09 97.7899 0)
+			(at 211.582 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "R_60.4"
-			(at 212.09 100.3299 0)
+		(property "Value" "R_100"
+			(at 209.55 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -2614,7 +2597,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 60.4 OHM 1% 1/10W 0603"
+		(property "Description" "RES 100 OHM 1% 1/10W 0603"
 			(at 209.55 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -2625,18 +2608,7 @@
 				)
 			)
 		)
-		(property "MPN" "RMCF0603FT60R4"
-			(at 209.55 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "RMCF0603FT100R"
 			(at 209.55 99.06 0)
 			(hide yes)
 			(show_name no)

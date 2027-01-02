@@ -5,7 +5,7 @@
 	(uuid "8486b864-0435-4ea9-a8fa-7b677cb1b2d9")
 	(paper "A4")
 	(lib_symbols
-		(symbol "OEM:D_LED_White_0805"
+		(symbol "OEM:D_LED_Amber_0805"
 			(pin_numbers
 				(hide yes)
 			)
@@ -28,7 +28,7 @@
 					)
 				)
 			)
-			(property "Value" "LED"
+			(property "Value" "D_Amber_LED"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -49,7 +49,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
+			(property "Datasheet" "https://www.mouser.com/catalog/specsheets/ltstc171aktliteon.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -60,18 +60,7 @@
 					)
 				)
 			)
-			(property "Description" "LED WHITE DIFFUSED 0805 SMD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "QBLP631-IW"
+			(property "Description" "LED ORANGE CLEAR SMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -83,6 +72,17 @@
 				)
 			)
 			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" " LTST-C171AKT "
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -115,7 +115,7 @@
 					)
 				)
 			)
-			(symbol "D_LED_White_0805_0_1"
+			(symbol "D_LED_Amber_0805_0_1"
 				(polyline
 					(pts
 						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
@@ -177,7 +177,7 @@
 					)
 				)
 			)
-			(symbol "D_LED_White_0805_1_1"
+			(symbol "D_LED_Amber_0805_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -1024,6 +1024,157 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "OEM:R_100k_0.1W_0603"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_100k"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "RES 100K OHM 1% 1/10W 0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RMCF0603FT100K"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_100k_0.1W_0603_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_100k_0.1W_0603_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "OEM:R_10k_0.1W_0603"
 			(pin_numbers
 				(hide yes)
@@ -1326,6 +1477,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+5V"
 			(power global)
 			(pin_numbers
@@ -1583,7 +1873,7 @@
 	)
 	(rectangle
 		(start 196.85 69.85)
-		(end 257.81 142.24)
+		(end 274.955 147.955)
 		(stroke
 			(width 0)
 			(type default)
@@ -1628,74 +1918,86 @@
 		(uuid "dbcdc919-7f50-4e68-ab83-c8daf89467e3")
 	)
 	(junction
-		(at 97.79 110.49)
+		(at 105.41 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3eccfda8-f47a-44a2-ae1f-0e1e0528d370")
 	)
 	(junction
-		(at 140.97 104.14)
+		(at 140.97 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "62020daf-ff0d-4e88-a4cf-750c223008a4")
 	)
 	(junction
-		(at 36.83 88.9)
+		(at 30.48 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "711f06e8-00e9-4e4f-a7f8-8a17ff0edf77")
 	)
 	(junction
-		(at 86.36 102.87)
+		(at 93.98 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7370b626-3a08-4eb4-9ac1-39898708a284")
 	)
 	(junction
-		(at 231.14 123.19)
+		(at 245.11 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7db5c544-f5af-4a9c-974b-a56807d87172")
 	)
 	(junction
-		(at 231.14 91.44)
+		(at 233.68 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "813cb0ce-dd9c-4196-a9bd-5289965f2700")
 	)
 	(junction
-		(at 86.36 78.74)
+		(at 229.87 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "88ae3cab-2c20-4df1-aed4-552e8804c724")
+	)
+	(junction
+		(at 219.71 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "896ef7f5-9b08-4d4d-a817-40b8d1ee4a3c")
+	)
+	(junction
+		(at 93.98 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a7fc7fb6-9e4c-4f06-a59a-8d3ede695f11")
 	)
 	(junction
-		(at 135.89 104.14)
+		(at 135.89 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c4b4b28c-6859-4e45-8aa2-4801d8220c37")
 	)
 	(junction
-		(at 135.89 78.74)
+		(at 135.89 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c6cf3073-1718-446d-9fce-cf90df95e04c")
 	)
 	(junction
-		(at 157.48 111.76)
+		(at 157.48 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd7b8890-688c-4e31-9cd9-cf1f9cb57d25")
 	)
 	(junction
-		(at 54.61 88.9)
+		(at 48.26 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fdca25c6-a4e9-4614-852a-471c6106d4af")
 	)
 	(wire
 		(pts
-			(xy 97.79 110.49) (xy 97.79 120.65)
+			(xy 105.41 119.38) (xy 105.41 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1705,7 +2007,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 121.92) (xy 168.91 121.92)
+			(xy 167.64 129.54) (xy 168.91 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1715,7 +2017,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 78.74) (xy 135.89 93.98)
+			(xy 135.89 86.36) (xy 135.89 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1725,7 +2027,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 78.74) (xy 86.36 78.74)
+			(xy 48.26 86.36) (xy 135.89 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1735,7 +2037,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 110.49) (xy 97.79 110.49)
+			(xy 101.6 119.38) (xy 105.41 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1745,27 +2047,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 88.9) (xy 157.48 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b2308bd-7ed9-45c8-b883-4407a7a902a2")
-	)
-	(wire
-		(pts
-			(xy 252.73 100.33) (xy 251.46 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0cad3cdc-1c7f-41f3-b854-4760b60321b9")
-	)
-	(wire
-		(pts
-			(xy 97.79 100.33) (xy 97.79 110.49)
+			(xy 105.41 116.84) (xy 105.41 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1775,7 +2057,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 88.9) (xy 39.37 88.9)
+			(xy 30.48 96.52) (xy 33.02 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1785,7 +2067,17 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 116.84) (xy 146.05 119.38)
+			(xy 229.87 123.19) (xy 257.81 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b7eed6c-37c5-42a5-844c-ab274cc9d28b")
+	)
+	(wire
+		(pts
+			(xy 146.05 124.46) (xy 146.05 127)
 		)
 		(stroke
 			(width 0)
@@ -1795,7 +2087,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 123.19) (xy 231.14 123.19)
+			(xy 227.33 123.19) (xy 229.87 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1805,7 +2097,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 91.44) (xy 231.14 100.33)
+			(xy 233.68 91.44) (xy 233.68 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1815,7 +2107,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 88.9) (xy 36.83 87.63)
+			(xy 30.48 96.52) (xy 30.48 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1825,7 +2117,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 120.65) (xy 100.33 120.65)
+			(xy 105.41 129.54) (xy 107.95 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1835,17 +2127,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 78.74) (xy 135.89 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "309b1dd9-b948-4237-8ff1-527d8515d804")
-	)
-	(wire
-		(pts
-			(xy 135.89 101.6) (xy 135.89 104.14)
+			(xy 135.89 109.22) (xy 135.89 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1855,7 +2137,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 101.6) (xy 157.48 111.76)
+			(xy 157.48 118.11) (xy 157.48 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1865,17 +2147,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 120.65) (xy 231.14 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b21eab7-a922-48fa-ba70-df0156b51df7")
-	)
-	(wire
-		(pts
-			(xy 129.54 104.14) (xy 140.97 104.14)
+			(xy 129.54 111.76) (xy 140.97 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1885,17 +2157,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 100.33) (xy 86.36 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a20f74d-1839-42e7-a613-85f61991f130")
-	)
-	(wire
-		(pts
-			(xy 231.14 88.9) (xy 231.14 91.44)
+			(xy 233.68 88.9) (xy 233.68 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1905,7 +2167,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 104.14) (xy 146.05 104.14)
+			(xy 140.97 111.76) (xy 146.05 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1915,7 +2177,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 97.79) (xy 54.61 88.9)
+			(xy 48.26 105.41) (xy 48.26 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1925,17 +2187,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 91.44) (xy 231.14 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e52a761-96e4-42f6-abe6-29de3f97873d")
-	)
-	(wire
-		(pts
-			(xy 157.48 111.76) (xy 157.48 121.92)
+			(xy 157.48 119.38) (xy 157.48 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1945,17 +2197,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 100.33) (xy 231.14 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60ed0d90-63ca-41c6-b424-67fc3cbbc0c8")
-	)
-	(wire
-		(pts
-			(xy 86.36 115.57) (xy 86.36 118.11)
+			(xy 93.98 124.46) (xy 93.98 127)
 		)
 		(stroke
 			(width 0)
@@ -1965,17 +2207,17 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 87.63) (xy 97.79 92.71)
+			(xy 229.87 130.81) (xy 229.87 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6827f2d5-54fa-4e92-94ab-b1ede7511e36")
+		(uuid "6d68c501-4106-41b7-90c7-6eb8b23b59e0")
 	)
 	(wire
 		(pts
-			(xy 233.68 91.44) (xy 231.14 91.44)
+			(xy 234.95 91.44) (xy 233.68 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1985,7 +2227,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 78.74) (xy 171.45 78.74)
+			(xy 135.89 86.36) (xy 171.45 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1995,17 +2237,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 132.08) (xy 231.14 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7445649e-695b-4879-8d03-68be4eb3ab67")
-	)
-	(wire
-		(pts
-			(xy 85.09 102.87) (xy 86.36 102.87)
+			(xy 92.71 113.03) (xy 93.98 113.03)
 		)
 		(stroke
 			(width 0)
@@ -2015,7 +2247,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 120.65) (xy 120.65 123.19)
+			(xy 128.27 129.54) (xy 128.27 132.08)
 		)
 		(stroke
 			(width 0)
@@ -2025,7 +2257,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 120.65) (xy 109.22 120.65)
+			(xy 115.57 129.54) (xy 116.84 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2035,7 +2267,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 120.65) (xy 120.65 120.65)
+			(xy 124.46 129.54) (xy 128.27 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2045,17 +2277,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 76.2) (xy 39.37 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a3edc69-9628-4553-8ce6-6ec328b64257")
-	)
-	(wire
-		(pts
-			(xy 43.18 97.79) (xy 36.83 97.79)
+			(xy 36.83 105.41) (xy 30.48 105.41)
 		)
 		(stroke
 			(width 0)
@@ -2065,7 +2287,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 88.9) (xy 59.69 88.9)
+			(xy 48.26 96.52) (xy 60.96 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2075,23 +2297,23 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 97.79) (xy 54.61 97.79)
+			(xy 219.71 135.89) (xy 219.71 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fb84c13-1f2b-432c-867e-920569539cde")
+	)
+	(wire
+		(pts
+			(xy 44.45 105.41) (xy 48.26 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "8c17a075-cddd-4015-b870-4c0e336f7dd2")
-	)
-	(wire
-		(pts
-			(xy 231.14 132.08) (xy 231.14 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9537a590-eeb3-4367-95c6-2067d5c3ca92")
 	)
 	(wire
 		(pts
@@ -2105,7 +2327,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 111.76) (xy 157.48 111.76)
+			(xy 153.67 119.38) (xy 157.48 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2115,7 +2337,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 121.92) (xy 160.02 121.92)
+			(xy 157.48 129.54) (xy 160.02 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2125,7 +2347,17 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 104.14) (xy 146.05 106.68)
+			(xy 233.68 91.44) (xy 227.33 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa5f1b56-52dd-4646-a842-e4e47d6f8b39")
+	)
+	(wire
+		(pts
+			(xy 146.05 111.76) (xy 146.05 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2135,7 +2367,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 121.92) (xy 180.34 121.92)
+			(xy 176.53 129.54) (xy 180.34 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2145,7 +2377,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 88.9) (xy 36.83 97.79)
+			(xy 30.48 96.52) (xy 30.48 105.41)
 		)
 		(stroke
 			(width 0)
@@ -2155,7 +2387,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 121.92) (xy 180.34 124.46)
+			(xy 180.34 129.54) (xy 180.34 132.08)
 		)
 		(stroke
 			(width 0)
@@ -2165,7 +2397,17 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 111.76) (xy 157.48 111.76)
+			(xy 219.71 132.08) (xy 219.71 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be4c2835-4338-424b-878a-13b332fd2ff4")
+	)
+	(wire
+		(pts
+			(xy 160.02 119.38) (xy 157.48 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2175,27 +2417,17 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 132.08) (xy 251.46 132.08)
+			(xy 229.87 132.08) (xy 219.71 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c90a54e1-961b-4969-bb2c-c47207eb8a64")
+		(uuid "cfdee019-d741-41f7-abc3-5a1e7579e651")
 	)
 	(wire
 		(pts
-			(xy 140.97 90.17) (xy 140.97 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c937e361-4fc0-4e34-ab11-91d0ff8c136a")
-	)
-	(wire
-		(pts
-			(xy 86.36 102.87) (xy 86.36 105.41)
+			(xy 93.98 111.76) (xy 93.98 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2215,17 +2447,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 123.19) (xy 231.14 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eef4c503-6f82-4e1a-8225-329c15718cbe")
-	)
-	(wire
-		(pts
-			(xy 140.97 101.6) (xy 140.97 104.14)
+			(xy 140.97 109.22) (xy 140.97 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2235,17 +2457,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 93.98) (xy 67.31 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f6bab101-70ba-4077-afe6-1fc8989342a3")
-	)
-	(wire
-		(pts
-			(xy 86.36 78.74) (xy 86.36 92.71)
+			(xy 93.98 86.36) (xy 93.98 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2255,7 +2467,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 110.49) (xy 97.79 110.49)
+			(xy 107.95 119.38) (xy 105.41 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2265,7 +2477,7 @@
 	)
 	(hierarchical_label "12V_COOLING_IN"
 		(shape input)
-		(at 34.29 76.2 180)
+		(at 33.02 83.82 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2276,7 +2488,7 @@
 	)
 	(hierarchical_label "12V_COOLING_OUT"
 		(shape output)
-		(at 171.45 78.74 0)
+		(at 171.45 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2298,7 +2510,7 @@
 	)
 	(hierarchical_label "FAN_PWM"
 		(shape input)
-		(at 160.02 111.76 0)
+		(at 160.02 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2309,7 +2521,7 @@
 	)
 	(hierarchical_label "PUMP_PWM"
 		(shape input)
-		(at 100.33 110.49 0)
+		(at 107.95 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2331,7 +2543,7 @@
 	)
 	(hierarchical_label "COOLING_EN"
 		(shape input)
-		(at 68.58 93.98 0)
+		(at 68.58 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2342,7 +2554,7 @@
 	)
 	(hierarchical_label "TS_STAT_G_EN"
 		(shape input)
-		(at 233.68 123.19 0)
+		(at 257.81 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2353,7 +2565,7 @@
 	)
 	(hierarchical_label "SIG_FAN"
 		(shape output)
-		(at 129.54 104.14 180)
+		(at 129.54 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2364,7 +2576,7 @@
 	)
 	(hierarchical_label "SIG_PUMP"
 		(shape output)
-		(at 85.09 102.87 180)
+		(at 92.71 113.03 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2375,7 +2587,7 @@
 	)
 	(hierarchical_label "TS_STAT_R_EN"
 		(shape input)
-		(at 233.68 91.44 0)
+		(at 234.95 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2386,7 +2598,7 @@
 	)
 	(symbol
 		(lib_id "OEM:R_1k_0.1W_0603")
-		(at 163.83 121.92 90)
+		(at 163.83 129.54 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2396,7 +2608,7 @@
 		(dnp no)
 		(uuid "024ccbf7-d9b4-4343-a71a-b60a3704c016")
 		(property "Reference" "R52"
-			(at 163.83 119.888 90)
+			(at 163.83 127.508 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2406,7 +2618,7 @@
 			)
 		)
 		(property "Value" "R_1k"
-			(at 163.83 121.92 90)
+			(at 163.83 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2416,7 +2628,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 163.83 123.698 90)
+			(at 163.83 131.318 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2427,7 +2639,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf (or https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEYJ102V)"
-			(at 163.83 121.92 0)
+			(at 163.83 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2438,7 +2650,7 @@
 			)
 		)
 		(property "Description" "RES SMD 1K OHM 5% 1/10W 0603"
-			(at 163.83 121.92 0)
+			(at 163.83 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2449,7 +2661,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00 (or ERJ-3GEYJ102V)"
-			(at 163.83 121.92 0)
+			(at 163.83 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2476,7 +2688,7 @@
 	)
 	(symbol
 		(lib_id "OEM:D_Zener_18V_5W_DO214AA")
-		(at 46.99 97.79 0)
+		(at 40.64 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2486,7 +2698,7 @@
 		(dnp no)
 		(uuid "0bb7e867-42b2-493e-a067-6ed9b110cfbc")
 		(property "Reference" "D10"
-			(at 46.99 104.14 0)
+			(at 40.64 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2496,7 +2708,7 @@
 			)
 		)
 		(property "Value" "D_Zener_18V_5W"
-			(at 46.99 101.6 0)
+			(at 40.64 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2506,7 +2718,7 @@
 			)
 		)
 		(property "Footprint" "OEM:D_Zener_18V_5W_DO214AA - DIOM5336X262N"
-			(at 46.99 97.79 0)
+			(at 40.64 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2517,7 +2729,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mccsemi.com/pdf/Products/SMBJ5338B-SMBJ5388B(SMB).pdf"
-			(at 46.99 97.79 0)
+			(at 40.64 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2528,7 +2740,7 @@
 			)
 		)
 		(property "Description" "DIODE ZENER 18V 5W DO214AA"
-			(at 46.99 97.79 0)
+			(at 40.64 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2539,7 +2751,7 @@
 			)
 		)
 		(property "MPN" "SMBJ5355B-TP"
-			(at 46.99 97.79 0)
+			(at 40.64 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2566,7 +2778,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 231.14 81.28 0)
+		(at 233.68 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2577,7 +2789,7 @@
 		(fields_autoplaced yes)
 		(uuid "0cd8f9cc-3615-4ecf-a886-8802ee2eac86")
 		(property "Reference" "#PWR0113"
-			(at 231.14 85.09 0)
+			(at 233.68 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2588,7 +2800,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 231.14 76.2 0)
+			(at 233.68 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2598,7 +2810,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 231.14 81.28 0)
+			(at 233.68 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2609,7 +2821,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 81.28 0)
+			(at 233.68 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2620,7 +2832,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 231.14 81.28 0)
+			(at 233.68 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2643,8 +2855,86 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 245.11 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "10133c0d-8722-4c9a-8778-faacddfffed0")
+		(property "Reference" "#PWR0116"
+			(at 245.11 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 245.11 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 245.11 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 245.11 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5355e26f-a258-455f-9653-b47aa93fddff")
+		)
+		(instances
+			(project "lv_pdu"
+				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b/274f2a7d-9ef4-4697-bff3-5b66b8c117c6"
+					(reference "#PWR0116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "OEM:R_1k_0.1W_0603")
-		(at 240.03 132.08 270)
+		(at 245.11 127 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2654,7 +2944,7 @@
 		(dnp no)
 		(uuid "1c818d27-962f-4cbf-a625-a70862e5be41")
 		(property "Reference" "R62"
-			(at 240.03 134.112 90)
+			(at 243.078 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2664,7 +2954,7 @@
 			)
 		)
 		(property "Value" "R_1k"
-			(at 240.03 132.08 90)
+			(at 245.11 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2674,7 +2964,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 240.03 130.302 90)
+			(at 246.888 127 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2685,7 +2975,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf (or https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEYJ102V)"
-			(at 240.03 132.08 0)
+			(at 245.11 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2696,7 +2986,7 @@
 			)
 		)
 		(property "Description" "RES SMD 1K OHM 5% 1/10W 0603"
-			(at 240.03 132.08 0)
+			(at 245.11 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2707,7 +2997,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00 (or ERJ-3GEYJ102V)"
-			(at 240.03 132.08 0)
+			(at 245.11 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2733,8 +3023,101 @@
 		)
 	)
 	(symbol
+		(lib_id "OEM:R_100k_0.1W_0603")
+		(at 229.87 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2bbab45b-9b61-4bee-a9fa-acc971eb83ca")
+		(property "Reference" "R51"
+			(at 232.41 125.7299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R_100k"
+			(at 232.41 128.2699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 228.092 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf"
+			(at 229.87 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 100K OHM 1% 1/10W 0603"
+			(at 229.87 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT100K"
+			(at 229.87 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "65293382-b574-4c1f-8ec1-8516348850b6")
+		)
+		(pin "2"
+			(uuid "50ec63db-25a8-4e16-8a6c-b94b8875ea6c")
+		)
+		(instances
+			(project "lv_pdu"
+				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b/274f2a7d-9ef4-4697-bff3-5b66b8c117c6"
+					(reference "R51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "OEM:Q_NMOS_30V_6A_SOT-23F")
-		(at 88.9 110.49 0)
+		(at 96.52 119.38 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2745,7 +3128,7 @@
 		(dnp no)
 		(uuid "3cfbbb44-b7cf-4cc2-b184-f01ed02db9ba")
 		(property "Reference" "Q4"
-			(at 83.82 108.585 0)
+			(at 91.44 117.475 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2756,7 +3139,7 @@
 			)
 		)
 		(property "Value" "SSM3K333R,LF"
-			(at 83.82 110.49 0)
+			(at 91.44 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2767,7 +3150,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
-			(at 83.82 107.95 0)
+			(at 91.44 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2778,7 +3161,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/105/1/6D62190F2E76D58532DB25403AB4F650F25B6580F37A84A2AFAB7A89D257D933.pdf"
-			(at 88.9 110.49 0)
+			(at 96.52 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2789,7 +3172,7 @@
 			)
 		)
 		(property "Description" "MOSFET N CH 30V 6A 2-3Z1A"
-			(at 88.9 110.49 0)
+			(at 96.52 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2819,7 +3202,7 @@
 	)
 	(symbol
 		(lib_id "OEM:R_1k_0.1W_0603")
-		(at 240.03 100.33 270)
+		(at 233.68 97.79 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2829,7 +3212,7 @@
 		(dnp no)
 		(uuid "45df03bc-af50-4150-bc64-80a3f3ac2590")
 		(property "Reference" "R53"
-			(at 240.03 102.362 90)
+			(at 231.648 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2839,7 +3222,7 @@
 			)
 		)
 		(property "Value" "R_1k"
-			(at 240.03 100.33 90)
+			(at 233.68 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2849,7 +3232,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 240.03 98.552 90)
+			(at 235.458 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2860,7 +3243,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf (or https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEYJ102V)"
-			(at 240.03 100.33 0)
+			(at 233.68 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2871,7 +3254,7 @@
 			)
 		)
 		(property "Description" "RES SMD 1K OHM 5% 1/10W 0603"
-			(at 240.03 100.33 0)
+			(at 233.68 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2882,7 +3265,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00 (or ERJ-3GEYJ102V)"
-			(at 240.03 100.33 0)
+			(at 233.68 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2908,86 +3291,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 231.14 113.03 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "54294db4-3912-48e3-955c-f2fa71fced38")
-		(property "Reference" "#PWR0116"
-			(at 231.14 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 231.14 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 231.14 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 231.14 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 231.14 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "08ca7d93-d9ed-4758-9c1d-49ea3c895014")
-		)
-		(instances
-			(project "lv_pdu"
-				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b/274f2a7d-9ef4-4697-bff3-5b66b8c117c6"
-					(reference "#PWR0116")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "OEM:Q_NMOS_30V_6A_SOT-23F")
-		(at 148.59 111.76 0)
+		(at 148.59 119.38 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2998,7 +3303,7 @@
 		(dnp no)
 		(uuid "55b1ec58-b12e-49a5-9e96-068d67c94df1")
 		(property "Reference" "Q5"
-			(at 143.51 109.855 0)
+			(at 143.51 117.475 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3009,7 +3314,7 @@
 			)
 		)
 		(property "Value" "SSM3K333R,LF"
-			(at 143.51 111.76 0)
+			(at 143.51 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3020,7 +3325,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
-			(at 143.51 109.22 0)
+			(at 143.51 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3031,7 +3336,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/105/1/6D62190F2E76D58532DB25403AB4F650F25B6580F37A84A2AFAB7A89D257D933.pdf"
-			(at 148.59 111.76 0)
+			(at 148.59 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3042,7 +3347,7 @@
 			)
 		)
 		(property "Description" "MOSFET N CH 30V 6A 2-3Z1A"
-			(at 148.59 111.76 0)
+			(at 148.59 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3072,7 +3377,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 252.73 100.33 0)
+		(at 233.68 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3083,7 +3388,7 @@
 		(fields_autoplaced yes)
 		(uuid "5862fa98-573c-45f1-8707-d793f92d3474")
 		(property "Reference" "#PWR0114"
-			(at 252.73 106.68 0)
+			(at 233.68 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3094,7 +3399,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 252.73 105.41 0)
+			(at 233.68 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3104,7 +3409,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 252.73 100.33 0)
+			(at 233.68 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3115,7 +3420,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 252.73 100.33 0)
+			(at 233.68 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3126,7 +3431,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 252.73 100.33 0)
+			(at 233.68 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3150,7 +3455,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 146.05 119.38 0)
+		(at 146.05 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3161,7 +3466,7 @@
 		(fields_autoplaced yes)
 		(uuid "591befd9-99ec-4715-8465-9854e5df8e40")
 		(property "Reference" "#PWR0109"
-			(at 146.05 125.73 0)
+			(at 146.05 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3172,7 +3477,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 146.05 124.46 0)
+			(at 146.05 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3182,7 +3487,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 146.05 119.38 0)
+			(at 146.05 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3193,7 +3498,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 119.38 0)
+			(at 146.05 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3204,7 +3509,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 146.05 119.38 0)
+			(at 146.05 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3228,7 +3533,7 @@
 	)
 	(symbol
 		(lib_id "OEM:R_10k_0.1W_0603")
-		(at 157.48 97.79 0)
+		(at 157.48 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3239,7 +3544,7 @@
 		(fields_autoplaced yes)
 		(uuid "6513b9e6-a8e1-4337-8df7-f48b91cceb47")
 		(property "Reference" "R64"
-			(at 160.02 96.5199 0)
+			(at 160.02 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3250,7 +3555,7 @@
 			)
 		)
 		(property "Value" "R_10k"
-			(at 160.02 99.0599 0)
+			(at 160.02 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3261,7 +3566,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 155.702 97.79 90)
+			(at 155.702 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3272,7 +3577,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf"
-			(at 157.48 97.79 0)
+			(at 157.48 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3283,7 +3588,7 @@
 			)
 		)
 		(property "Description" "RES 10K OHM 1% 1/10W 0603"
-			(at 157.48 97.79 0)
+			(at 157.48 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3294,7 +3599,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT10K0"
-			(at 157.48 97.79 0)
+			(at 157.48 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3305,7 +3610,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 157.48 97.79 0)
+			(at 157.48 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3332,7 +3637,7 @@
 	)
 	(symbol
 		(lib_id "OEM:K_SPST-NO_10A_5V_TH")
-		(at 46.99 83.82 90)
+		(at 40.64 91.44 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3342,7 +3647,7 @@
 		(dnp no)
 		(uuid "696298d6-255d-43b2-b0bd-962c4028ca75")
 		(property "Reference" "K1"
-			(at 43.18 72.39 0)
+			(at 36.83 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3353,7 +3658,7 @@
 			)
 		)
 		(property "Value" "K_10A_5V"
-			(at 45.72 72.39 0)
+			(at 39.37 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3364,7 +3669,7 @@
 			)
 		)
 		(property "Footprint" "OEM:G5Q1A4DC5 (K_SPST-NO_10A_5V_TH - G5Q-1A4-DC5)"
-			(at 48.26 72.39 0)
+			(at 41.91 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3376,7 +3681,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/39/1/J155-E1.pdf"
-			(at 46.99 83.82 0)
+			(at 40.64 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3387,7 +3692,7 @@
 			)
 		)
 		(property "Description" "RELAY GEN PURPOSE SPST 10A 5V"
-			(at 46.99 83.82 0)
+			(at 40.64 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3398,7 +3703,7 @@
 			)
 		)
 		(property "MPN" "G5Q-1A4 DC5"
-			(at 46.99 83.82 0)
+			(at 40.64 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3431,7 +3736,7 @@
 	)
 	(symbol
 		(lib_id "OEM:R_1k_0.1W_0603")
-		(at 86.36 96.52 0)
+		(at 93.98 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3441,7 +3746,7 @@
 		(dnp no)
 		(uuid "7035e4d1-41cd-4a27-8165-bc9ac0c2fda3")
 		(property "Reference" "R47"
-			(at 88.392 96.52 90)
+			(at 96.012 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3451,7 +3756,7 @@
 			)
 		)
 		(property "Value" "R_1k"
-			(at 86.36 96.52 90)
+			(at 93.98 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3461,7 +3766,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 84.582 96.52 90)
+			(at 92.202 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3472,7 +3777,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf (or https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEYJ102V)"
-			(at 86.36 96.52 0)
+			(at 93.98 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3483,7 +3788,7 @@
 			)
 		)
 		(property "Description" "RES SMD 1K OHM 5% 1/10W 0603"
-			(at 86.36 96.52 0)
+			(at 93.98 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3494,7 +3799,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00 (or ERJ-3GEYJ102V)"
-			(at 86.36 96.52 0)
+			(at 93.98 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3521,7 +3826,7 @@
 	)
 	(symbol
 		(lib_id "OEM:R_1k_0.1W_0603")
-		(at 104.14 120.65 90)
+		(at 111.76 129.54 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3531,7 +3836,7 @@
 		(dnp no)
 		(uuid "713b74fa-bcff-4a40-ba0d-85636938ba5e")
 		(property "Reference" "R49"
-			(at 104.14 118.618 90)
+			(at 111.76 127.508 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3541,7 +3846,7 @@
 			)
 		)
 		(property "Value" "R_1k"
-			(at 104.14 120.65 90)
+			(at 111.76 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3551,7 +3856,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 104.14 122.428 90)
+			(at 111.76 131.318 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3562,7 +3867,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf (or https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEYJ102V)"
-			(at 104.14 120.65 0)
+			(at 111.76 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3573,7 +3878,7 @@
 			)
 		)
 		(property "Description" "RES SMD 1K OHM 5% 1/10W 0603"
-			(at 104.14 120.65 0)
+			(at 111.76 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3584,7 +3889,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00 (or ERJ-3GEYJ102V)"
-			(at 104.14 120.65 0)
+			(at 111.76 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3610,8 +3915,8 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:D_LED_White_0805")
-		(at 247.65 100.33 180)
+		(lib_id "OEM:D_LED_Amber_0805")
+		(at 233.68 105.41 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3621,7 +3926,7 @@
 		(dnp no)
 		(uuid "73812ff2-bc32-4345-82fe-531a9b551632")
 		(property "Reference" "D36"
-			(at 247.65 95.25 0)
+			(at 231.14 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3630,8 +3935,8 @@
 				)
 			)
 		)
-		(property "Value" "LED"
-			(at 247.65 97.79 0)
+		(property "Value" "D_Amber_LED"
+			(at 236.22 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3641,7 +3946,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
-			(at 247.65 100.33 0)
+			(at 233.68 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3651,8 +3956,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
-			(at 247.65 100.33 0)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/ltstc171aktliteon.pdf"
+			(at 233.68 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3662,8 +3967,8 @@
 				)
 			)
 		)
-		(property "Description" "LED WHITE DIFFUSED 0805 SMD"
-			(at 247.65 100.33 0)
+		(property "Description" "LED ORANGE CLEAR SMD"
+			(at 233.68 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3674,7 +3979,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 247.65 100.33 0)
+			(at 233.68 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3684,19 +3989,8 @@
 				)
 			)
 		)
-		(property "MPN" "QBLP631-IW"
-			(at 247.65 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 247.65 100.33 0)
+		(property "MPN" " LTST-C171AKT "
+			(at 233.68 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3716,84 +4010,6 @@
 			(project "lv_pdu"
 				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b/274f2a7d-9ef4-4697-bff3-5b66b8c117c6"
 					(reference "D36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 97.79 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "781b10c1-1078-4424-a01c-643190a356f4")
-		(property "Reference" "#PWR0108"
-			(at 97.79 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 97.79 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 97.79 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 97.79 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4d7f2ba5-fdff-4ada-81d2-6fec86bf5f54")
-		)
-		(instances
-			(project "lv_pdu"
-				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b/274f2a7d-9ef4-4697-bff3-5b66b8c117c6"
-					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -3878,8 +4094,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 36.83 87.63 0)
+		(lib_id "power:+3V3")
+		(at 105.41 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3887,9 +4103,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "7ce89ded-bac8-4d8e-9a86-0cdc0f377235")
-		(property "Reference" "#PWR0119"
-			(at 36.83 91.44 0)
+		(fields_autoplaced yes)
+		(uuid "7ac112d2-737a-4f1e-8d87-b253514ea338")
+		(property "Reference" "#PWR0108"
+			(at 105.41 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3899,8 +4116,8 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
-			(at 37.211 83.2358 0)
+		(property "Value" "+3V3"
+			(at 105.41 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3910,7 +4127,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 36.83 87.63 0)
+			(at 105.41 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3921,7 +4138,84 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.83 87.63 0)
+			(at 105.41 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 105.41 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "677195d0-2ecb-4813-bcd6-705e78073a25")
+		)
+		(instances
+			(project "lv_pdu"
+				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b/274f2a7d-9ef4-4697-bff3-5b66b8c117c6"
+					(reference "#PWR0108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 30.48 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7ce89ded-bac8-4d8e-9a86-0cdc0f377235")
+		(property "Reference" "#PWR0119"
+			(at 30.48 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 30.861 90.8558 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3932,7 +4226,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 36.83 87.63 0)
+			(at 30.48 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3956,7 +4250,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 120.65 123.19 0)
+		(at 128.27 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3967,7 +4261,7 @@
 		(fields_autoplaced yes)
 		(uuid "86be7c07-ad26-4ddc-a944-4c0910799ab3")
 		(property "Reference" "#PWR0107"
-			(at 120.65 129.54 0)
+			(at 128.27 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3978,7 +4272,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 128.27 0)
+			(at 128.27 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3988,7 +4282,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 123.19 0)
+			(at 128.27 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3999,7 +4293,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 123.19 0)
+			(at 128.27 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4010,7 +4304,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 120.65 123.19 0)
+			(at 128.27 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4034,7 +4328,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 219.71 128.27 0)
+		(at 219.71 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4045,7 +4339,7 @@
 		(fields_autoplaced yes)
 		(uuid "86dd365d-69e8-4a9f-9a09-290d8f249a82")
 		(property "Reference" "#PWR0115"
-			(at 219.71 134.62 0)
+			(at 219.71 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4056,7 +4350,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 219.71 133.35 0)
+			(at 219.71 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4066,7 +4360,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 128.27 0)
+			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4077,7 +4371,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 128.27 0)
+			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4088,7 +4382,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 219.71 128.27 0)
+			(at 219.71 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4111,8 +4405,8 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:D_LED_White_0805")
-		(at 113.03 120.65 180)
+		(lib_id "OEM:D_LED_Amber_0805")
+		(at 120.65 129.54 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4122,7 +4416,7 @@
 		(dnp no)
 		(uuid "890bb960-1e22-4cc6-b35e-e9b26ff9fd49")
 		(property "Reference" "D34"
-			(at 113.03 123.952 0)
+			(at 120.65 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4131,8 +4425,8 @@
 				)
 			)
 		)
-		(property "Value" "LED"
-			(at 113.03 126.492 0)
+		(property "Value" "D_Amber_LED"
+			(at 120.65 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4142,7 +4436,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
-			(at 113.03 120.65 0)
+			(at 120.65 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4152,8 +4446,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
-			(at 113.03 120.65 0)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/ltstc171aktliteon.pdf"
+			(at 120.65 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4163,8 +4457,8 @@
 				)
 			)
 		)
-		(property "Description" "LED WHITE DIFFUSED 0805 SMD"
-			(at 113.03 120.65 0)
+		(property "Description" "LED ORANGE CLEAR SMD"
+			(at 120.65 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4175,7 +4469,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 113.03 120.65 0)
+			(at 120.65 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4185,19 +4479,8 @@
 				)
 			)
 		)
-		(property "MPN" "QBLP631-IW"
-			(at 113.03 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 113.03 120.65 0)
+		(property "MPN" " LTST-C171AKT "
+			(at 120.65 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4223,8 +4506,8 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:D_LED_White_0805")
-		(at 172.72 121.92 180)
+		(lib_id "OEM:D_LED_Amber_0805")
+		(at 172.72 129.54 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4234,7 +4517,7 @@
 		(dnp no)
 		(uuid "8bd57ea0-b216-4490-993c-32f56c96dc8a")
 		(property "Reference" "D35"
-			(at 172.72 125.222 0)
+			(at 172.72 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4243,8 +4526,8 @@
 				)
 			)
 		)
-		(property "Value" "LED"
-			(at 172.72 127.762 0)
+		(property "Value" "D_Amber_LED"
+			(at 172.72 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4254,7 +4537,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
-			(at 172.72 121.92 0)
+			(at 172.72 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4264,8 +4547,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
-			(at 172.72 121.92 0)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/ltstc171aktliteon.pdf"
+			(at 172.72 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4275,8 +4558,8 @@
 				)
 			)
 		)
-		(property "Description" "LED WHITE DIFFUSED 0805 SMD"
-			(at 172.72 121.92 0)
+		(property "Description" "LED ORANGE CLEAR SMD"
+			(at 172.72 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4287,7 +4570,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 172.72 121.92 0)
+			(at 172.72 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4297,19 +4580,8 @@
 				)
 			)
 		)
-		(property "MPN" "QBLP631-IW"
-			(at 172.72 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 172.72 121.92 0)
+		(property "MPN" " LTST-C171AKT "
+			(at 172.72 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4335,112 +4607,8 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:R_10k_0.1W_0603")
-		(at 231.14 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8d926b34-a04b-4d3b-aa2a-e7439d8d6e36")
-		(property "Reference" "R61"
-			(at 233.68 115.5699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R_10k"
-			(at 233.68 118.1099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 229.362 116.84 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf"
-			(at 231.14 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RES 10K OHM 1% 1/10W 0603"
-			(at 231.14 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RMCF0603FT10K0"
-			(at 231.14 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 231.14 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c469b88e-4b28-449b-a21d-ea068f027ae9")
-		)
-		(pin "2"
-			(uuid "d141093a-433f-4819-b533-eb1df17540c3")
-		)
-		(instances
-			(project "lv_pdu"
-				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b/274f2a7d-9ef4-4697-bff3-5b66b8c117c6"
-					(reference "R61")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 59.69 99.06 0)
+		(at 60.96 106.68 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4451,7 +4619,7 @@
 		(dnp no)
 		(uuid "9278e00a-6b52-4639-a8f4-5c0fae1965bc")
 		(property "Reference" "#PWR0120"
-			(at 59.69 105.41 0)
+			(at 60.96 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4462,7 +4630,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 59.563 103.4542 0)
+			(at 60.833 111.0742 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4472,7 +4640,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 99.06 0)
+			(at 60.96 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4483,7 +4651,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 99.06 0)
+			(at 60.96 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4494,7 +4662,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 59.69 99.06 0)
+			(at 60.96 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4603,7 +4771,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 86.36 118.11 0)
+		(at 93.98 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4614,7 +4782,7 @@
 		(fields_autoplaced yes)
 		(uuid "a03d729c-a801-4567-ac07-592613f54c40")
 		(property "Reference" "#PWR0106"
-			(at 86.36 124.46 0)
+			(at 93.98 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4625,7 +4793,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 86.36 123.19 0)
+			(at 93.98 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4635,7 +4803,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 118.11 0)
+			(at 93.98 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4646,7 +4814,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 118.11 0)
+			(at 93.98 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4657,7 +4825,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 86.36 118.11 0)
+			(at 93.98 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4680,86 +4848,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 157.48 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a7ab0189-6926-4df9-9687-0de5e24ce042")
-		(property "Reference" "#PWR0110"
-			(at 157.48 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 157.48 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 157.48 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 157.48 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c665d17a-1007-4f47-bd08-a416c2b995e5")
-		)
-		(instances
-			(project "lv_pdu"
-				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b/274f2a7d-9ef4-4697-bff3-5b66b8c117c6"
-					(reference "#PWR0110")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "OEM:R_10k_0.1W_0603")
-		(at 231.14 85.09 0)
+		(at 233.68 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4770,7 +4860,7 @@
 		(fields_autoplaced yes)
 		(uuid "b4c0acae-e9f3-4fc7-a78d-458f51553e57")
 		(property "Reference" "R60"
-			(at 233.68 83.8199 0)
+			(at 236.22 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4781,7 +4871,7 @@
 			)
 		)
 		(property "Value" "R_10k"
-			(at 233.68 86.3599 0)
+			(at 236.22 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4792,7 +4882,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 229.362 85.09 90)
+			(at 231.902 85.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4803,7 +4893,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf"
-			(at 231.14 85.09 0)
+			(at 233.68 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4814,7 +4904,7 @@
 			)
 		)
 		(property "Description" "RES 10K OHM 1% 1/10W 0603"
-			(at 231.14 85.09 0)
+			(at 233.68 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4825,7 +4915,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT10K0"
-			(at 231.14 85.09 0)
+			(at 233.68 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4836,7 +4926,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 231.14 85.09 0)
+			(at 233.68 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4863,7 +4953,7 @@
 	)
 	(symbol
 		(lib_id "OEM:R_1k_0.1W_0603")
-		(at 140.97 97.79 0)
+		(at 140.97 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4873,7 +4963,7 @@
 		(dnp no)
 		(uuid "b7ba3c52-4d7d-460d-9dd4-d83c76c7251b")
 		(property "Reference" "R63"
-			(at 143.002 97.79 90)
+			(at 143.002 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4883,7 +4973,7 @@
 			)
 		)
 		(property "Value" "R_1k"
-			(at 140.97 97.79 90)
+			(at 140.97 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4893,7 +4983,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 139.192 97.79 90)
+			(at 139.192 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4904,7 +4994,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf (or https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEYJ102V)"
-			(at 140.97 97.79 0)
+			(at 140.97 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4915,7 +5005,7 @@
 			)
 		)
 		(property "Description" "RES SMD 1K OHM 5% 1/10W 0603"
-			(at 140.97 97.79 0)
+			(at 140.97 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4926,7 +5016,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00 (or ERJ-3GEYJ102V)"
-			(at 140.97 97.79 0)
+			(at 140.97 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4953,7 +5043,7 @@
 	)
 	(symbol
 		(lib_id "OEM:R_1k_0.1W_0603")
-		(at 97.79 96.52 0)
+		(at 105.41 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4963,7 +5053,7 @@
 		(dnp no)
 		(uuid "c06aeb8b-bd75-45d1-8a28-4ba9f7b520c8")
 		(property "Reference" "R48"
-			(at 99.822 96.52 90)
+			(at 107.442 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4973,7 +5063,7 @@
 			)
 		)
 		(property "Value" "R_1k"
-			(at 97.79 96.52 90)
+			(at 105.41 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4983,7 +5073,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 96.012 96.52 90)
+			(at 103.632 113.03 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4994,7 +5084,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf (or https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEYJ102V)"
-			(at 97.79 96.52 0)
+			(at 105.41 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5005,7 +5095,7 @@
 			)
 		)
 		(property "Description" "RES SMD 1K OHM 5% 1/10W 0603"
-			(at 97.79 96.52 0)
+			(at 105.41 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5016,7 +5106,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00 (or ERJ-3GEYJ102V)"
-			(at 97.79 96.52 0)
+			(at 105.41 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5042,8 +5132,8 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:D_LED_White_0805")
-		(at 247.65 132.08 180)
+		(lib_id "OEM:D_LED_Amber_0805")
+		(at 245.11 134.62 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5053,7 +5143,7 @@
 		(dnp no)
 		(uuid "c0c26342-7b3d-4085-b3f7-275f67299095")
 		(property "Reference" "D37"
-			(at 247.65 127.254 0)
+			(at 242.57 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5062,8 +5152,8 @@
 				)
 			)
 		)
-		(property "Value" "LED"
-			(at 247.65 129.794 0)
+		(property "Value" "D_Amber_LED"
+			(at 247.65 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5073,7 +5163,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
-			(at 247.65 132.08 0)
+			(at 245.11 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5083,8 +5173,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
-			(at 247.65 132.08 0)
+		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/ltstc171aktliteon.pdf"
+			(at 245.11 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5094,8 +5184,8 @@
 				)
 			)
 		)
-		(property "Description" "LED WHITE DIFFUSED 0805 SMD"
-			(at 247.65 132.08 0)
+		(property "Description" "LED ORANGE CLEAR SMD"
+			(at 245.11 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5106,7 +5196,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 247.65 132.08 0)
+			(at 245.11 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5116,19 +5206,8 @@
 				)
 			)
 		)
-		(property "MPN" "QBLP631-IW"
-			(at 247.65 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 247.65 132.08 0)
+		(property "MPN" " LTST-C171AKT "
+			(at 245.11 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5155,7 +5234,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 180.34 124.46 0)
+		(at 180.34 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5166,7 +5245,7 @@
 		(fields_autoplaced yes)
 		(uuid "cb3a32da-85e4-4dee-9c69-4c6c5ac88ab9")
 		(property "Reference" "#PWR0111"
-			(at 180.34 130.81 0)
+			(at 180.34 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5177,7 +5256,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 180.34 129.54 0)
+			(at 180.34 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5187,7 +5266,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 180.34 124.46 0)
+			(at 180.34 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5198,7 +5277,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 124.46 0)
+			(at 180.34 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5209,7 +5288,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 180.34 124.46 0)
+			(at 180.34 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5232,8 +5311,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 252.73 132.08 0)
+		(lib_id "power:+3V3")
+		(at 157.48 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5242,9 +5321,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "dbe9d457-eace-4318-b24f-52cf47f6bb6f")
-		(property "Reference" "#PWR0117"
-			(at 252.73 138.43 0)
+		(uuid "de41894a-4b64-47c6-8863-807b996344f7")
+		(property "Reference" "#PWR0110"
+			(at 157.48 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5254,8 +5333,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 252.73 137.16 0)
+		(property "Value" "+3V3"
+			(at 157.48 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5265,7 +5344,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 252.73 132.08 0)
+			(at 157.48 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5276,7 +5355,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 252.73 132.08 0)
+			(at 157.48 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5286,8 +5365,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 252.73 132.08 0)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 157.48 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5298,12 +5377,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "33347980-5e8d-4e4f-b7a0-bbaf3bb736e6")
+			(uuid "823393f7-cbd7-47e0-bf08-1b45298f3530")
 		)
 		(instances
 			(project "lv_pdu"
 				(path "/b54112f2-5a8c-4f44-84e1-ee3234409d0b/274f2a7d-9ef4-4697-bff3-5b66b8c117c6"
-					(reference "#PWR0117")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -5311,7 +5390,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 140.97 90.17 0)
+		(at 140.97 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5322,7 +5401,7 @@
 		(fields_autoplaced yes)
 		(uuid "e08c6cd7-a94d-49a4-81f9-69950c9f27a0")
 		(property "Reference" "#PWR0118"
-			(at 140.97 93.98 0)
+			(at 140.97 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5333,7 +5412,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 140.97 85.09 0)
+			(at 140.97 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5343,7 +5422,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 140.97 90.17 0)
+			(at 140.97 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5354,7 +5433,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 90.17 0)
+			(at 140.97 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5365,7 +5444,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 140.97 90.17 0)
+			(at 140.97 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5389,7 +5468,7 @@
 	)
 	(symbol
 		(lib_id "OEM:Q_NMOS_30V_6A_SOT-23F")
-		(at 62.23 93.98 0)
+		(at 63.5 101.6 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5400,7 +5479,7 @@
 		(dnp no)
 		(uuid "ed791528-31b3-4080-b1fe-01c655747cbc")
 		(property "Reference" "Q8"
-			(at 57.15 92.075 0)
+			(at 58.42 99.695 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5411,7 +5490,7 @@
 			)
 		)
 		(property "Value" "SSM3K333R,LF"
-			(at 57.15 93.98 0)
+			(at 58.42 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5422,7 +5501,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
-			(at 57.15 91.44 0)
+			(at 58.42 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5433,7 +5512,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/105/1/6D62190F2E76D58532DB25403AB4F650F25B6580F37A84A2AFAB7A89D257D933.pdf"
-			(at 62.23 93.98 0)
+			(at 63.5 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5444,7 +5523,7 @@
 			)
 		)
 		(property "Description" "MOSFET N CH 30V 6A 2-3Z1A"
-			(at 62.23 93.98 0)
+			(at 63.5 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5474,7 +5553,7 @@
 	)
 	(symbol
 		(lib_id "OEM:R_1k_0.1W_0603")
-		(at 135.89 97.79 0)
+		(at 135.89 105.41 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5485,7 +5564,7 @@
 		(dnp no)
 		(uuid "efeae8d0-e713-469c-bd35-dae06c3cc2a4")
 		(property "Reference" "R50"
-			(at 133.858 97.79 90)
+			(at 133.858 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5495,7 +5574,7 @@
 			)
 		)
 		(property "Value" "R_1k"
-			(at 135.89 97.79 90)
+			(at 135.89 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5505,7 +5584,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 137.668 97.79 90)
+			(at 137.668 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5516,7 +5595,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.com/datasheet/3/1099/1/SEI-RMCF_RMCP.pdf (or https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3GEYJ102V)"
-			(at 135.89 97.79 0)
+			(at 135.89 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5527,7 +5606,7 @@
 			)
 		)
 		(property "Description" "RES SMD 1K OHM 5% 1/10W 0603"
-			(at 135.89 97.79 0)
+			(at 135.89 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5538,7 +5617,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00 (or ERJ-3GEYJ102V)"
-			(at 135.89 97.79 0)
+			(at 135.89 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -1,13 +1,13 @@
 (footprint "H_MountingHole"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "U$2"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "a181fb03-930e-45ee-a02b-3397c7b446ea")
+		(uuid "3cafc712-6927-4d92-97f2-daf45424b98b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19,7 +19,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "d5a40925-e26d-4e4d-b388-75bf3cb77893")
+		(uuid "94ec3127-80e4-42b3-a747-0b9feb61b70b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5fb87079-9a50-4825-98bb-86381d773cec")
+		(uuid "14c9318f-8bc9-457c-88e8-731b0e148042")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -43,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "20c573b4-c983-47cd-b774-c431fff5eaea")
+		(uuid "da350542-a8ee-4afd-8564-a9c6b6d1c88d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,6 +53,7 @@
 	)
 	(zone_connect 2)
 	(attr through_hole exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start 10.499999 0.016)
 		(end -10.499999 0.016)
@@ -61,25 +62,25 @@
 			(type solid)
 		)
 		(layer "Dwgs.User")
-		(uuid "0e6b8a2b-da63-4e92-b1f0-c630d06d00da")
+		(uuid "3303a7a7-41c6-4371-8a56-063098c42118")
 	)
 	(pad "1" thru_hole circle
-		(at 0 0.016)
+		(at 0 0)
 		(size 5.499999 5.499999)
 		(drill 3.500001)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(solder_mask_margin 0.1016)
 		(zone_connect 2)
-		(uuid "688e521f-9e1d-4d7d-958a-2a7585cbeccb")
+		(uuid "c70a7c8b-dca6-490b-9387-df0181c16da4")
 	)
 	(pad "1" smd circle
-		(at 0 1.016)
+		(at 0 0)
 		(size 7.249998 7.249998)
 		(layers "B.Cu" "B.Mask")
 		(solder_mask_margin 0.1016)
 		(zone_connect 2)
-		(uuid "1de6627e-481f-4d84-8b7f-1c0781a8c361")
+		(uuid "bcebee1f-dfc1-4cb5-882a-c5af330e7e9c")
 	)
 	(embedded_fonts no)
 )

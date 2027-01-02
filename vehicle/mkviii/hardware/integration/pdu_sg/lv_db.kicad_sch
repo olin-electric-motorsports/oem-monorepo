@@ -171,7 +171,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "OEM:D_LED"
+		(symbol "OEM:D_LED_White_0805"
 			(pin_numbers
 				(hide yes)
 			)
@@ -204,207 +204,6 @@
 					)
 				)
 			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "TEMPLATE - Light emitting diode [Digikey Description]"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=K 2=A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "LED diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_LED_0_1"
-				(polyline
-					(pts
-						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_LED_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "OEM:D_LED_Green_0805"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_Green_LED"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Footprint" "Diode_SMD:D_0805_2012Metric"
 				(at 0 0 0)
 				(show_name no)
@@ -416,7 +215,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C170KGKT.pdf"
+			(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -427,7 +226,7 @@
 					)
 				)
 			)
-			(property "Description" "LED GREEN CLEAR SMD"
+			(property "Description" "LED WHITE DIFFUSED 0805 SMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -438,7 +237,7 @@
 					)
 				)
 			)
-			(property "MPN" "LTST-C170KGKT"
+			(property "MPN" "QBLP631-IW"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -482,7 +281,7 @@
 					)
 				)
 			)
-			(symbol "D_LED_Green_0805_0_1"
+			(symbol "D_LED_White_0805_0_1"
 				(polyline
 					(pts
 						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
@@ -544,7 +343,7 @@
 					)
 				)
 			)
-			(symbol "D_LED_Green_0805_1_1"
+			(symbol "D_LED_White_0805_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -996,157 +795,6 @@
 				)
 			)
 			(symbol "R_12k_0.1W_0603_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "OEM:R_200_0.1W_0603"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R_200"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.mouser.com/datasheet/3/317/1/ASC_WR.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "RES 200 OHM 1% 1/10W 0603"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "WR06X2000FTL"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_200_0.1W_0603_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_200_0.1W_0603_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -4124,7 +3772,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:D_LED")
+		(lib_id "OEM:D_LED_White_0805")
 		(at 176.53 45.72 90)
 		(unit 1)
 		(body_style 1)
@@ -4135,25 +3783,23 @@
 		(dnp no)
 		(uuid "194d52a5-19e6-485d-a2df-1c08eb4a3819")
 		(property "Reference" "D6"
-			(at 180.086 44.45 90)
+			(at 173.99 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "LED"
-			(at 180.086 46.99 90)
+			(at 179.07 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
@@ -4167,7 +3813,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
 			(at 176.53 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -4178,7 +3824,7 @@
 				)
 			)
 		)
-		(property "Description" "TEMPLATE - Light emitting diode [Digikey Description]"
+		(property "Description" "LED WHITE DIFFUSED 0805 SMD"
 			(at 176.53 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -4200,7 +3846,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "QBLP631-IW"
 			(at 176.53 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -4645,7 +4291,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:D_LED")
+		(lib_id "OEM:D_LED_White_0805")
 		(at 176.53 93.98 90)
 		(unit 1)
 		(body_style 1)
@@ -4654,28 +4300,25 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "304b3091-15af-4317-b471-a6c290c11020")
 		(property "Reference" "D7"
-			(at 180.34 94.2974 90)
+			(at 173.99 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "LED"
-			(at 180.34 96.8374 90)
+			(at 179.07 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
@@ -4689,7 +4332,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
 			(at 176.53 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -4700,7 +4343,7 @@
 				)
 			)
 		)
-		(property "Description" "TEMPLATE - Light emitting diode [Digikey Description]"
+		(property "Description" "LED WHITE DIFFUSED 0805 SMD"
 			(at 176.53 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -4722,7 +4365,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "QBLP631-IW"
 			(at 176.53 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5101,7 +4744,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:D_LED_Green_0805")
+		(lib_id "OEM:D_LED_White_0805")
 		(at 83.82 161.29 90)
 		(unit 1)
 		(body_style 1)
@@ -5110,28 +4753,25 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "445ff8c8-21d8-4774-bce1-64facf334c01")
 		(property "Reference" "D13"
-			(at 87.63 161.6074 90)
+			(at 81.28 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "Green_LED"
-			(at 87.63 164.1474 90)
+		(property "Value" "LED"
+			(at 86.36 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
@@ -5145,7 +4785,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C170KGKT.pdf"
+		(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
 			(at 83.82 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -5156,7 +4796,7 @@
 				)
 			)
 		)
-		(property "Description" "LED GREEN CLEAR SMD"
+		(property "Description" "LED WHITE DIFFUSED 0805 SMD"
 			(at 83.82 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -5178,18 +4818,7 @@
 				)
 			)
 		)
-		(property "MPN" "LTST-C170KGKT"
-			(at 83.82 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "QBLP631-IW"
 			(at 83.82 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -6063,7 +5692,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:D_LED")
+		(lib_id "OEM:D_LED_White_0805")
 		(at 107.95 106.68 90)
 		(unit 1)
 		(body_style 1)
@@ -6072,28 +5701,25 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "679acd43-15f2-429e-90d6-fb6423820a74")
 		(property "Reference" "D8"
-			(at 111.76 106.9974 90)
+			(at 105.41 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "LED"
-			(at 111.76 109.5374 90)
+			(at 110.49 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
@@ -6107,7 +5733,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
 			(at 107.95 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -6118,7 +5744,7 @@
 				)
 			)
 		)
-		(property "Description" "TEMPLATE - Light emitting diode [Digikey Description]"
+		(property "Description" "LED WHITE DIFFUSED 0805 SMD"
 			(at 107.95 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -6140,7 +5766,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "QBLP631-IW"
 			(at 107.95 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -6744,7 +6370,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:D_LED")
+		(lib_id "OEM:D_LED_White_0805")
 		(at 176.53 135.89 90)
 		(unit 1)
 		(body_style 1)
@@ -6753,28 +6379,25 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "704066be-5138-48a2-b012-af46fa917106")
 		(property "Reference" "D9"
-			(at 180.34 136.2074 90)
+			(at 173.99 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "LED"
-			(at 180.34 138.7474 90)
+			(at 179.07 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
@@ -6788,7 +6411,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
 			(at 176.53 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -6799,7 +6422,7 @@
 				)
 			)
 		)
-		(property "Description" "TEMPLATE - Light emitting diode [Digikey Description]"
+		(property "Description" "LED WHITE DIFFUSED 0805 SMD"
 			(at 176.53 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -6821,7 +6444,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "QBLP631-IW"
 			(at 176.53 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7281,7 +6904,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:R_200_0.1W_0603")
+		(lib_id "OEM:R_499_0.1W_0603")
 		(at 176.53 86.36 0)
 		(unit 1)
 		(body_style 1)
@@ -7290,28 +6913,25 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8c36b315-119b-46d4-a1ea-e7ec11236740")
 		(property "Reference" "R7"
-			(at 179.07 85.0899 0)
+			(at 178.562 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "R_200"
-			(at 179.07 87.6299 0)
+		(property "Value" "R_499"
+			(at 176.53 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -7325,7 +6945,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/317/1/ASC_WR.pdf"
+		(property "Datasheet" "https://www.yageogroup.com/browse/products?search=PYu-RC_Group_51_RoHS_L_12.pdf"
 			(at 176.53 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7336,7 +6956,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 200 OHM 1% 1/10W 0603"
+		(property "Description" "RES 499 OHM 1% 1/10W 0603"
 			(at 176.53 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7347,18 +6967,7 @@
 				)
 			)
 		)
-		(property "MPN" "WR06X2000FTL"
-			(at 176.53 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "RC0603FR-10499RL"
 			(at 176.53 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7385,7 +6994,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:R_200_0.1W_0603")
+		(lib_id "OEM:R_499_0.1W_0603")
 		(at 176.53 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -7396,25 +7005,23 @@
 		(dnp no)
 		(uuid "8d8a044e-9ab5-44ff-bf22-8d86c1869df4")
 		(property "Reference" "R9"
-			(at 171.958 126.746 0)
+			(at 178.562 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "R_200"
-			(at 168.656 129.286 0)
+		(property "Value" "R_499"
+			(at 176.53 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -7428,7 +7035,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/317/1/ASC_WR.pdf"
+		(property "Datasheet" "https://www.yageogroup.com/browse/products?search=PYu-RC_Group_51_RoHS_L_12.pdf"
 			(at 176.53 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -7439,7 +7046,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 200 OHM 1% 1/10W 0603"
+		(property "Description" "RES 499 OHM 1% 1/10W 0603"
 			(at 176.53 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -7450,18 +7057,7 @@
 				)
 			)
 		)
-		(property "MPN" "WR06X2000FTL"
-			(at 176.53 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "RC0603FR-10499RL"
 			(at 176.53 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -7735,7 +7331,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:R_200_0.1W_0603")
+		(lib_id "OEM:R_499_0.1W_0603")
 		(at 107.95 54.61 0)
 		(mirror y)
 		(unit 1)
@@ -7747,25 +7343,23 @@
 		(dnp no)
 		(uuid "979bb8b1-31c2-4876-a60e-91137d7d32b3")
 		(property "Reference" "R5"
-			(at 105.41 53.3399 0)
+			(at 105.918 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "R_200"
-			(at 105.41 55.8799 0)
+		(property "Value" "R_499"
+			(at 107.95 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -7779,7 +7373,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/317/1/ASC_WR.pdf"
+		(property "Datasheet" "https://www.yageogroup.com/browse/products?search=PYu-RC_Group_51_RoHS_L_12.pdf"
 			(at 107.95 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7790,7 +7384,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 200 OHM 1% 1/10W 0603"
+		(property "Description" "RES 499 OHM 1% 1/10W 0603"
 			(at 107.95 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7801,18 +7395,7 @@
 				)
 			)
 		)
-		(property "MPN" "WR06X2000FTL"
-			(at 107.95 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "RC0603FR-10499RL"
 			(at 107.95 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8193,7 +7776,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:D_LED")
+		(lib_id "OEM:D_LED_White_0805")
 		(at 33.02 105.41 90)
 		(unit 1)
 		(body_style 1)
@@ -8202,28 +7785,25 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c477768d-ffa0-4f11-b6c3-80a9c98af125")
 		(property "Reference" "D4"
-			(at 36.83 105.7274 90)
+			(at 30.48 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "LED"
-			(at 36.83 108.2674 90)
+			(at 35.56 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
@@ -8237,7 +7817,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
 			(at 33.02 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -8248,7 +7828,7 @@
 				)
 			)
 		)
-		(property "Description" "TEMPLATE - Light emitting diode [Digikey Description]"
+		(property "Description" "LED WHITE DIFFUSED 0805 SMD"
 			(at 33.02 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -8270,7 +7850,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "QBLP631-IW"
 			(at 33.02 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -8297,7 +7877,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:R_200_0.1W_0603")
+		(lib_id "OEM:R_499_0.1W_0603")
 		(at 176.53 38.1 180)
 		(unit 1)
 		(body_style 1)
@@ -8308,25 +7888,23 @@
 		(dnp no)
 		(uuid "c4c94c34-c9d9-4cec-b6e1-97da37822474")
 		(property "Reference" "R6"
-			(at 173.99 39.3701 0)
+			(at 174.498 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "R_200"
-			(at 173.99 36.8301 0)
+		(property "Value" "R_499"
+			(at 176.53 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -8340,7 +7918,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/317/1/ASC_WR.pdf"
+		(property "Datasheet" "https://www.yageogroup.com/browse/products?search=PYu-RC_Group_51_RoHS_L_12.pdf"
 			(at 176.53 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -8351,7 +7929,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 200 OHM 1% 1/10W 0603"
+		(property "Description" "RES 499 OHM 1% 1/10W 0603"
 			(at 176.53 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -8362,18 +7940,7 @@
 				)
 			)
 		)
-		(property "MPN" "WR06X2000FTL"
-			(at 176.53 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "RC0603FR-10499RL"
 			(at 176.53 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -8400,7 +7967,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:D_LED_Green_0805")
+		(lib_id "OEM:D_LED_White_0805")
 		(at 102.87 185.42 90)
 		(unit 1)
 		(body_style 1)
@@ -8409,28 +7976,25 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ca0b7a40-da28-479f-a336-67bf373dc50a")
 		(property "Reference" "D11"
-			(at 106.68 185.7374 90)
+			(at 100.33 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "Green_LED"
-			(at 106.68 188.2774 90)
+		(property "Value" "LED"
+			(at 105.41 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
@@ -8444,7 +8008,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Lite-On-LTST-C170KGKT.pdf"
+		(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
 			(at 102.87 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -8455,7 +8019,7 @@
 				)
 			)
 		)
-		(property "Description" "LED GREEN CLEAR SMD"
+		(property "Description" "LED WHITE DIFFUSED 0805 SMD"
 			(at 102.87 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -8477,18 +8041,7 @@
 				)
 			)
 		)
-		(property "MPN" "LTST-C170KGKT"
-			(at 102.87 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "QBLP631-IW"
 			(at 102.87 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -8515,7 +8068,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:R_200_0.1W_0603")
+		(lib_id "OEM:R_499_0.1W_0603")
 		(at 107.95 99.06 0)
 		(unit 1)
 		(body_style 1)
@@ -8524,28 +8077,25 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "cce6e313-e88c-4d9c-9035-1b8c8470d85d")
 		(property "Reference" "R8"
-			(at 110.49 97.7899 0)
+			(at 109.982 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "R_200_0.1W"
-			(at 110.49 100.3299 0)
+		(property "Value" "R_499"
+			(at 107.95 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -8559,7 +8109,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/317/1/ASC_WR.pdf"
+		(property "Datasheet" "https://www.yageogroup.com/browse/products?search=PYu-RC_Group_51_RoHS_L_12.pdf"
 			(at 107.95 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8570,7 +8120,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 200 OHM 1% 1/10W 0603"
+		(property "Description" "RES 499 OHM 1% 1/10W 0603"
 			(at 107.95 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8581,18 +8131,7 @@
 				)
 			)
 		)
-		(property "MPN" "WR06X2000FTL"
-			(at 107.95 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "RC0603FR-10499RL"
 			(at 107.95 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -9574,7 +9113,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OEM:D_LED")
+		(lib_id "OEM:D_LED_White_0805")
 		(at 107.95 62.23 90)
 		(unit 1)
 		(body_style 1)
@@ -9583,28 +9122,25 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ef4cb543-d86b-4f25-8582-057d48245d90")
 		(property "Reference" "D5"
-			(at 111.76 62.5474 90)
+			(at 105.41 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "LED"
-			(at 111.76 65.0874 90)
+			(at 110.49 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
@@ -9618,7 +9154,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.qt-brightek.com/datasheet/QBLP631_series.pdf"
 			(at 107.95 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9629,7 +9165,7 @@
 				)
 			)
 		)
-		(property "Description" "TEMPLATE - Light emitting diode [Digikey Description]"
+		(property "Description" "LED WHITE DIFFUSED 0805 SMD"
 			(at 107.95 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9651,7 +9187,7 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "QBLP631-IW"
 			(at 107.95 62.23 0)
 			(hide yes)
 			(show_name no)
